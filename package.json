@@ -1,0 +1,14 @@
+{
+  "name": "josnin.dev",
+  "version": "1.0.0",
+  "description": "Personal site repository! This is where I showcase my projects, share blog posts, etc.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "josnin",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  }
+}

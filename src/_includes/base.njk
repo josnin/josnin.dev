@@ -1,0 +1,28 @@
+---
+title: Josnin.dev
+content: This is the main content.
+year: 2024
+author: josnin
+---
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="/assets/css/styles.css"> </head>
+<body>
+  <header>
+    <h1>{{ title }}</h1>
+    <nav>
+      <a href="/blog">Blog</a>
+  </header>
+
+  <main>
+    {{ content | safe }} 
+  </main>
+
+  <footer>
+    <p>&copy; {{ year }} {{ author }}</p>
+  </footer>
+</body>
+</html>
+

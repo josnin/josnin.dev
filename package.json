@@ -11,6 +11,7 @@
   "author": "josnin",
   "license": "MIT",
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.1"
+    "@11ty/eleventy": "^2.0.1",
+    "sass": "^1.69.7"
   }
 }

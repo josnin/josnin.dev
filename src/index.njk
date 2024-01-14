@@ -3,11 +3,12 @@ layout: base
 title: Projects
 ---
 
-<h1>Hi There!</h1>
 
-<p>I'm Josnin, a developer passionate about crafting cool projects. Check out a glimpse of my work:</p>
+<h1 class="layout__main__header">Hi There!</h1>
 
-<section class="projects">
+<p class="layout__main__info">I'm Josnin, a developer passionate about crafting cool projects. Check out a glimpse of my work:</p>
+
+<section class="layout__main__projects">
     {% for project in projects %}
     <article class="project">
         <img src="{{ project.image }}" alt="{{ project.title }}">

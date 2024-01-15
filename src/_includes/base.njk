@@ -1,25 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>{{ title }}</title>
-  <link rel="stylesheet" href="/styles.css"> </head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
 <body>
-  <div class="layout">
-    <header class="layout__header">
-      <h1 class="layout__header__logo">Josnin.dev</h1>
-      <nav class="layout__header__blog">
-        <a href="/blog">Blog</a>
-      </nav>
+    <header>
+        <h1><a href="/">Josnin.dev</a></h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/posts">Blog</a>
+        </nav>
     </header>
-
-    <main class="layout__main">
-      {{ content | safe }} 
+    <main>
+        {{ content | safe }}
     </main>
-
-    <footer class="layout__footer" >
-      <p>&copy; {{ site.year }} {{ site.author }}</p>
+    <footer>
+        &copy; {{ site.year }} {{ site.author }}
     </footer>
-  </div>
 </body>
 </html>
-

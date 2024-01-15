@@ -1,79 +1,50 @@
-*, *:before, *:after {
-    box-sizing: border-box; 
-  }
-  
-  
-  html, body {
-    margin: 0;  
-    padding: 0;
-    font-family: "Roboto","Helvetica Neue Light","Helvetica Neue",Helvetica,Arial,"Lucida Grande",sans-serif;
-    font-size: 1rem;
-    color:#292929;
-  }  
-  
-  a {
-    color: gray;
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #1e1e1e; /* Dark background */
+    color: #d4d4d4; /* Light text */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin-right: 10px;
     text-decoration: none;
-    outline: none;
-  }
-  
-  a:hover {
+    color: #d4d4d4;
+    font-weight: bold;
+}
+
+main {
+    margin-top: 20px;
+}
+
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #d4d4d4;
+}
+
+a {
+    color: #58a6ff; /* GitHub blue color for links */
+}
+
+a:hover {
     text-decoration: underline;
-  }
-
-  .layout {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-areas: "header"
-                         "main"
-                         "footer";
-    /*gap:1rem; */
-    &__header {
-      grid-area: header;
-      display: grid;
-      grid-template-columns: 200px 1fr;
-
-      &__logo {
-        padding:1rem;
-      }
-
-      &__blog {
-        padding:1rem;
-        justify-self:right;
-        align-self: center;
-      }
-
-    }
-
-    &__main {
-      grid-area: main;
-      /*justify-items: center;*/
-      width:100%;
-      display:grid;
-
-      &__header {
-        padding:1rem;
-      }
-
-      &__info {
-        padding:1rem;
-        font-size:1.2rem;
-      }
-
-      &__projects {
-        padding:1rem;
-      }
-
-    }
-
-    &__footer {
-      grid-area: footer;
-      display:grid;
-      justify-items:center;
-    }
-  
-  }
-
-
-
-
+}

@@ -7,6 +7,14 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addTemplateFormats("scss");
 
+   // Add posts collection
+   eleventyConfig.addCollection("posts", function(collection) {
+    return collection
+      .getFilteredByGlob("src/posts/*.md")
+      .reverse(); // Reverse the order to display the latest post first
+  });
+
+
   // Creates the extension for use
   eleventyConfig.addExtension("scss", {
     outputFileExtension: "css", // optional, default: "html"

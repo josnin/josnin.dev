@@ -2,8 +2,7 @@
 const sass = require("sass");
 
 module.exports = function(eleventyConfig) {
-  eleventyConfig.addPassthroughCopy("src/*.css");
-  eleventyConfig.addPassthroughCopy("src/*.scss");
+  eleventyConfig.addPassthroughCopy("src/*.css");  
 
   eleventyConfig.addTemplateFormats("scss");
 

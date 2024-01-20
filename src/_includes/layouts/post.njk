@@ -2,7 +2,6 @@
 layout: layouts/base
 ---
 
-<article>
   <h1>{{ title }}</h1>
   <span class="published-date">Published on: {{ date.toLocaleString("en-SG", { month: "long", day: "numeric", year: "numeric" }) }}</span>
 
@@ -15,5 +14,4 @@ layout: layouts/base
 
   <p>{{ content | safe }}</p>
 
-</article>
 

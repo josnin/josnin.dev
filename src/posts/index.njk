@@ -1,4 +1,8 @@
 ---
+pagination:
+  data: collections.posts
+  size: 3
+  addAllPagesToCollections: true
 layout: layouts/base
 title: Blog
 ---
@@ -6,5 +10,7 @@ title: Blog
 {% include "tag-list.njk" %}
 
 
+{% set posts = pagination.items %}
 {% include "post-list.njk" %}
+{% include "pagination.njk" %}
 

@@ -1,13 +1,9 @@
 ---
 pagination:
-  data: collections
+  data: collections.tagList
   size: 1
   alias: tag
   addAllPagesToCollections: true
-  filter:
-    - all
-    - posts
-    - tagList
 layout: layouts/base
 permalink: /tags/{{tag | slugify }}/
 ---
@@ -15,6 +11,8 @@ permalink: /tags/{{tag | slugify }}/
 
 <h2>Tag: {{ tag }}</h2>
 
+{% set posts = collections.posts %}
 {% include "post-list.njk" %}
+
 
 <p>See <a href="/tags/">all tags</a>.</p>

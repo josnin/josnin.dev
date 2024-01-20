@@ -1,0 +1,19 @@
+---
+layout: layouts/base
+---
+
+<article>
+  <h1>{{ title }}</h1>
+  <span class="published-date">Published on: {{ date.toLocaleString("en-SG", { month: "long", day: "numeric", year: "numeric" }) }}</span>
+
+  {% if tags %}
+    <p class="tags">Tags: {% for tag in tags %}
+      <a href="/tags/{{ tag | slugify }}">{{ tag }}</a>
+      {% if not loop.last %}, {% endif %}{% endfor %}
+    </p>
+  {% endif %}
+
+  <p>{{ content | safe }}</p>
+
+</article>
+

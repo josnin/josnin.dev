@@ -48,3 +48,28 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
+article {
+    margin: 0 auto;
+    padding: 10px;
+  } 
+
+
+  .published-date {
+    color: #999;
+  }
+
+  .tags {
+    margin-top: 10px;
+    color: #ccc;
+  }
+
+  .author {
+    color: #999;
+  }
+
+
+
+  .description {
+    color: #777;
+  }

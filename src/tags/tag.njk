@@ -1,0 +1,19 @@
+---
+pagination:
+  data: collections
+  size: 1
+  alias: tag
+  addAllPagesToCollections: true
+  filter:
+    - all
+    - posts
+    - tagList
+layout: layouts/base
+permalink: /tags/{{tag | slugify }}/
+---
+
+
+<h2>Tag: {{ tag }}</h2>
+
+{% include "post-list.njk" %}
+

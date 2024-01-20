@@ -1,0 +1,7 @@
+
+<h2>
+    <p class="tags">Tags: {% for tag in collections.tagList %}
+      <a href="/tags/{{ tag | slugify }}">{{ tag }}</a>
+      {% if not loop.last %}, {% endif %}{% endfor %}
+    </p>
+</h2>

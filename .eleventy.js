@@ -1,7 +1,9 @@
 // Don’t forget to `npm install sass`!
 const sass = require("sass");
+const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight");
 
 module.exports = function(eleventyConfig) {
+  eleventyConfig.addPlugin(syntaxHighlight);
   eleventyConfig.addPassthroughCopy("src/*.css");  
 
   eleventyConfig.addTemplateFormats("scss");
@@ -27,6 +29,18 @@ module.exports = function(eleventyConfig) {
         return result.css;
       };
     }
+  });
+
+  eleventyConfig.addCollection("tagList", function(collection) {
+    const tagSet = new Set();
+    collection.getAll().forEach(function(item) {
+      if ("tags" in item.data) {
+        item.data.tags.forEach(function(tag) {
+          tagSet.add(tag);
+        });
+      }
+    });
+    return [...tagSet];
   });
 
   return {

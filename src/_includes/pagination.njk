@@ -1,4 +1,4 @@
-{% if pagination %}
+{% if pagination.pageNumber > 0 %}
   <div class="pagination">
     <span class="pagination__previous">{% if pagination.href.previous %}<a href="{{ pagination.href.previous }}">Previous</a>{% else %}Previous{% endif %}</span>
     <span class="pagination__next">{% if pagination.href.next %}<a href="{{ pagination.href.next }}">Next</a>{% else %}Next{% endif %}</span>

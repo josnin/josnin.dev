@@ -19,7 +19,7 @@ Explore a few projects I've worked on:
 
 - **[RATS](https://github.com/rest2stream/rest2stream)**: RATS turns Rest APIs into real-time data streams. (Vue/FastApi)
 
-- **[redgin](https://github.com/josnin/redgin)**: A lightweight (~5.3kb) library for building Web Components. (Typescript)
+- **[RedGin](https://github.com/josnin/redgin)**: A lightweight (~5.3kb) library for building Web Components. (Typescript)
 
 - **[jong-router](https://github.com/josnin/jong-router):** A lightweight and simple-to-use web components router in Vanilla JavaScript. (Typescript)
 

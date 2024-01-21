@@ -11,9 +11,9 @@ I'm a passionate full-stack developer based in Singapore. Welcome to my corner o
 
 Explore a few projects I've worked on:
 
-- **[Sfayn](https://github.com/sfayn2/sfayn):** Shop for all your needs - E-commerce Web Application. (Angular/GraphQL/Django / In Progress)
+- **[Sfayn](https://github.com/sfayn2/sfayn):** Shop for all your needs - E-commerce Web Application. (Angular/GraphQL/Django)
 
-- **[Sfayn_gqlserver*](https://github.com/sfayn2/sfayn_gqlserver)**: Basic GraphQL Api for creating Ecommerce site. (GraphQL/Django/Python)]
+- **[Sfayn_gqlserver](https://github.com/sfayn2/sfayn_gqlserver)**: Basic GraphQL Api for creating Ecommerce site. (GraphQL/Django/Python)]
 
 - **[Django Whatsapp Clone](https://github.com/codingelle/django-whatsapp-web-clone)**: A WhatsApp Web Clone Chat Application. (Javascript/Django)]
 

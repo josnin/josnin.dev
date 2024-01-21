@@ -10,7 +10,7 @@
 </head>
 <body>
     <header>
-        <h1><a href="/">Josnin.dev</a></h1>
+        <h1><a href="{{ metadata.url }}">{{ metadata.title }}</a></h1>
         <nav>
             <a href="/">Home</a>
             <a href="/posts/">Blog</a>
@@ -20,7 +20,7 @@
         {{ content | safe }}
     </main>
     <footer>
-        &copy; {{ site.year }} {{ site.author }}
+        &copy; {{ metadata.year }} {{ metadata.author }}
     </footer>
 </body>
 </html>

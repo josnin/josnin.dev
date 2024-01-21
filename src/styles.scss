@@ -1,4 +1,8 @@
-body {
+*, *:before, *:after {
+    box-sizing: border-box; 
+  }
+
+  body {
     font-family: 'Arial', sans-serif;
     line-height: 1.6;
     margin: 0;
@@ -20,10 +24,14 @@ nav {
 
 nav a {
     margin-right: 10px;
-    text-decoration: none;
     color: #d4d4d4;
     font-weight: bold;
 }
+
+a {
+    text-decoration: none;
+}
+
 
 main {
     margin-top: 20px;
@@ -72,4 +80,41 @@ article {
 
   .description {
     color: #777;
+  }
+
+
+  .tag-name {
+    background-color: #cc6600;
+    color: white;
+    padding:.5rem;
+    margin-right:.2rem;
+
+  }
+
+
+  .pagination {
+    padding:1rem;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap:1rem;
+
+    &__previous {
+        background-color: #737373;
+        justify-content: center;
+        align-content: center;
+        justify-items: left;
+        display:grid;
+        padding:.3rem;
+        width:100px;
+    }
+
+    &__next {
+        justify-self: end;
+        background-color: #737373;
+        width:100px;
+        padding:.3rem;
+        justify-content: center;
+        display:grid;
+    }
   }

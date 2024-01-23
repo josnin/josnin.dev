@@ -4,7 +4,7 @@ permalink: /sitemap.xml
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {% for page in collections.sitemap %}
     <url>
-      <loc>{{ page.url | url }}</loc>
+      <loc>{{ metadata.url }}{{ page.url | url }}</loc>
       <changefreq>{{ page.changefreq }}</changefreq>
       <priority>{{ page.priority }}</priority>
     </url>

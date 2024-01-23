@@ -43,6 +43,14 @@ module.exports = function(eleventyConfig) {
     return [...tagSet];
   });
 
+  eleventyConfig.addCollection('sitemap', function(collection) {
+    return collection.getAll().map(page => ({
+      url: page.url,
+      changefreq: 'monthly', // Set your preferred changefreq
+      priority: 0.8, // Set your preferred priority
+    }));
+  });
+
   return {
     passthroughFileCopy: true,
     markdownTemplateEngine: "njk",

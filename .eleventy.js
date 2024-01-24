@@ -45,13 +45,10 @@ module.exports = function(eleventyConfig) {
   });
 
   eleventyConfig.addCollection('sitemap', function(collection) {
-    return collection.getAll().filter(item => {
-      // Exclude sitemap.xml and style.css
-      return !item.url.includes('/sitemap.xml') && !item.url.includes('/styles.css');
-    }).map(page => ({
+    return collection.getAll().map(page => ({
       url: page.url,
-      changefreq: 'monthly',
-      priority: 0.8,
+      changefreq: 'monthly', // Set your preferred changefreq
+      priority: 0.8, // Set your preferred priority
     }));
   });
 

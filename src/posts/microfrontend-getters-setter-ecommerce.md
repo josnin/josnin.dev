@@ -1,6 +1,6 @@
 ---
 title: "Maximizing Micro Frontends: Harnessing the Power of Getter and Setter Methods in E-commerce"
-description: "Discover the power of custom HTML elements and events in web development. Learn how to create modular and reusable components, enhance communication between elements, and follow best practices for building scalable web applications."
+description: "Discover the potential of Micro Frontends in e-commerce development. Learn how to employ getter and setter methods to seamlessly share data among independent components, enhancing flexibility, maintainability, and scalability in your Micro Frontend architecture"
 date: 2024-01-25
 tags: ["web components", "custom elements", "javascript", "microfrontends", "ecommerce"]
 ---

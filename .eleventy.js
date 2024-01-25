@@ -52,6 +52,10 @@ module.exports = function(eleventyConfig) {
     }));
   });
 
+  eleventyConfig.addFilter("postsByTag", function (posts, tagName) {
+    return posts.filter((post) => post.data.tags && post.data.tags.includes(tagName));
+  });
+
   return {
     passthroughFileCopy: true,
     markdownTemplateEngine: "njk",

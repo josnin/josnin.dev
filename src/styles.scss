@@ -12,6 +12,10 @@
     transition: background-color 0.3s, color 0.3s;
 }
 
+h1 {
+  margin-bottom:5px;
+}
+
 header {
     background-color: #333;
     color: #fff;
@@ -46,7 +50,7 @@ footer {
 }
 
 h1, h2 {
-    color: #d4d4d4;
+  color: #d4d4d4;
 }
 
 a {
@@ -57,39 +61,40 @@ a:hover {
     text-decoration: underline;
 }
 
-article {
-    margin: 0 auto;
-    padding: 10px;
-  } 
+.published-date {
+  color: #999;
+}
 
+.tags {
+  margin-top: 10px;
+  color: #999;
+}
 
-  .published-date {
-    color: #999;
+.author {
+  color: #999;
+}
+
+.pst-container {
+  display:grid;
+  gap:2rem;
+
+  &__post {
+    &__header {
+      margin:0;
+    }
+
+    &__desc {
+      color: #777;
+      margin: 0;
+    }
   }
 
-  .tags {
-    margin-top: 10px;
-    color: #999;
-  }
 
-  .author {
-    color: #999;
-  }
+}
 
 
 
-  .description {
-    color: #777;
-  }
 
-
-  /* .tag-name {
-    background-color: #cc6600;
-    color: white;
-    padding:.5rem;
-    margin-right:.2rem;
-
-  } */
 
 
   .pagination {
@@ -118,3 +123,7 @@ article {
         display:grid;
     }
   }
+
+.blog-content {
+  margin-top:30px;
+}

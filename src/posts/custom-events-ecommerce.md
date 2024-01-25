@@ -1,10 +1,10 @@
 ---
 title: "Harnessing the Power of Custom Events in HTML Custom Elements"
-description: "Harnessing the Power of Custom Events in HTML Custom Elements"
+description: "Discover the power of custom HTML elements and events in web development. Learn how to create modular and reusable components, enhance communication between elements, and follow best practices for building scalable web applications."
 date: 2024-01-24
-tags: ["web components", "custom elements", "library", "custom events", "ecommerce"]
+tags: ["web components", "custom elements", "javascript", "custom events", "ecommerce"]
 ---
-# Harnessing the Power of Custom Events in HTML Custom Elements
+
 In the world of web development, HTML custom elements bring modularity and reusability to the forefront. They allow developers to encapsulate functionality within custom components. However, when it comes to orchestrating communication between these components, custom events play a pivotal role.
 
 ## Defining Custom Elements
@@ -40,6 +40,8 @@ Custom events provide a means for these custom elements to communicate and react
 ```javascript
 // ProductList.js
 class ProductList extends HTMLElement {
+  #products = [];
+
   connectedCallback() {
     this.render();
 
@@ -58,6 +60,15 @@ class ProductList extends HTMLElement {
 
   render() {
     // Render product list HTML
+     this.innerHTML = `
+      <h2>Product List</h2>
+      <ul>
+        ${this.#products.map(product => `
+          <li>
+            ${product.name} - $${product.price}
+            <button class="addToCart" data-id="${product.id}">Add to Cart</button>
+          </li>`).join('')}
+      </ul>`;
   }
 }
 
@@ -68,6 +79,7 @@ customElements.define('product-list', ProductList);
 ```javascript
 // ShoppingCart.js
 class ShoppingCart extends HTMLElement {
+  #cartItems = [];
   connectedCallback() {
     // Listen for addToCart event from ProductList
     document.addEventListener('addToCart', (event) => {
@@ -81,12 +93,22 @@ class ShoppingCart extends HTMLElement {
   }
 
   addToCart(productId) {
+    // Fetch product details based on productId (replace with your logic)
+    const product = { id: productId, name: `Product ${productId}`, price: 19.99 };
+
     // Add the product to the shopping cart
-    // ...
+    this.#cartItems.push(product);
   }
 
   render() {
     // Render shopping cart HTML
+    this.innerHTML = `
+      <h2>Shopping Cart</h2>
+      <ul>
+        ${this.#cartItems.length === 0 ? '<li>Empty Cart</li>' :
+          this.#cartItems.map(item => `<li>${item.name} - $${item.price}</li>`).join('')
+        }
+      </ul>`;
   }
 }
 

@@ -5,8 +5,6 @@ date: 2024-01-25
 tags: ["web components", "custom elements", "javascript", "microfrontends", "ecommerce"]
 ---
 
-# Maximizing Micro Frontends: Harnessing the Power of Getter and Setter Methods in E-commerce
-
 Micro Frontends have emerged as a powerful architectural pattern, allowing developers to build scalable and maintainable applications. In this blog post, we'll explore how to leverage getter and setter methods for effective data sharing in a Micro Frontend setup, using an e-commerce scenario as our guiding example.
 
 ## The Micro Frontend Landscape

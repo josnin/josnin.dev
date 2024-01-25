@@ -86,6 +86,13 @@ a:hover {
     &__desc {
       color: #777;
       margin: 0;
+
+      // truncate & replace w ellipss
+      width: 600px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+
     }
   }
 

@@ -1,11 +1,10 @@
 ---
-title: "Tutorial: Redgin with TypeScript – Elevate Your Web Components Game"
-description: "Tutorial: Redgin with TypeScript – Elevate Your Web Components Game"
+title: "Redgin with TypeScript – Elevate Your Web Components Game"
+description: "Dive into the world of powerful web components with RedGin and TypeScript. Elevate your web development game as this tutorial guides you through harnessing the synergy between RedGin and TypeScript for seamless, type-safe, and efficient web components. Unleash the full potential of your projects with this essential combination"
 date: 2024-01-21
-tags: ["RedGin", "web components", "custom elements", "library"]
+tags: ["RedGin", "web components", "custom elements", "library", "javascript"]
 ---
 
-# Tutorial: Redgin with TypeScript – Elevate Your Web Components Game
 
 Hello developers! Today, we're diving into the realm of **RedGin**, a dynamic JavaScript library that seamlessly integrates with TypeScript. RedGin empowers you to craft enchanting web components with the expressive power of TypeScript. Let's explore how to elevate your web components game with RedGin and TypeScript.
 

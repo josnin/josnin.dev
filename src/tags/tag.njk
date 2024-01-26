@@ -9,7 +9,7 @@ permalink: /tags/{{tag | slugify }}/
 ---
 
 
-<h2>Tag: {{ tag }}</h2>
+<h2>Filtered by tag: {{ tag }}</h2>
 
 {% set posts = collections.posts | postsByTag(tag) %}
 {% include "post-list.njk" %}

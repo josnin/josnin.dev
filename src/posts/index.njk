@@ -7,11 +7,9 @@ layout: layouts/base
 title: Technical Blogs | Share Insights, Tutorials, and Innovations
 ---
 
-{% set tagList = collections.tagList %}
-{% include "tag-list.njk" %}
-
 
 {% set posts = pagination.items %}
 {% include "post-list.njk" %}
 {% include "pagination.njk" %}
+
 

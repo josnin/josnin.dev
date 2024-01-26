@@ -1,5 +1,12 @@
 
-<h1>{{ title }}</h1>
+
+
+{% if title %}
+  <h1>{{ title }}</h1>
+{# if title and "Filter by tag" not in title #}
+  {% set tagList = collections.tagList %}
+  {% include "tag-list.njk" %}
+{% endif %}
 
 <div class="pst-container">
   {% for post in posts %}

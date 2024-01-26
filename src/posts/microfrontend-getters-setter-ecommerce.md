@@ -1,6 +1,7 @@
 ---
 title: "Maximizing Micro Frontends: Harnessing the Power of Getter and Setter Methods in E-commerce"
 description: "Discover the potential of Micro Frontends in e-commerce development. Learn how to employ getter and setter methods to seamlessly share data among independent components, enhancing flexibility, maintainability, and scalability in your Micro Frontend architecture"
+image: "/assets/img/microfrontend-getters-setter.JPG"
 date: 2024-01-25
 tags: ["web components", "custom elements", "javascript", "microfrontends", "ecommerce"]
 ---

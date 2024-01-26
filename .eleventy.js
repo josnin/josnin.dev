@@ -6,6 +6,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPlugin(syntaxHighlight);
   eleventyConfig.addPassthroughCopy("src/*.css");  
   eleventyConfig.addPassthroughCopy("src/robots.txt");  
+  eleventyConfig.addPassthroughCopy("src/assets");
 
   eleventyConfig.addTemplateFormats("scss");
 

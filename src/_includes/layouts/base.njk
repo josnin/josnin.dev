@@ -6,7 +6,7 @@
 	<meta name="description" content="{{ description or metadata.description }}">
     <meta property="og:title" content="{{ title or metadata.title }}">
     <meta property="og:description" content="{{ description or metadata.description }}">
-    <!--<meta property="og:image" content="URL to a featured image">-->
+    <meta property="og:image" content="{{ metadata.url }}{{ image }}">
     <meta property="og:url" content="{{ metadata.url }}{{ page.url | url }}">
 
     <link rel="canonical" href="{{ metadata.url }}{{ page.url | url }}">

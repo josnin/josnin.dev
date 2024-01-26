@@ -1,9 +1,11 @@
 ---
 title: "Harnessing the Power of Custom Events in HTML Custom Elements"
 description: "Discover the power of custom HTML elements and events in web development. Learn how to create modular and reusable components, enhance communication between elements, and follow best practices for building scalable web applications."
+image: "/assets/img/power-custom-events.png"
 date: 2024-01-24
 tags: ["web components", "custom elements", "javascript", "custom events", "ecommerce"]
 ---
+
 
 In the world of web development, HTML custom elements bring modularity and reusability to the forefront. They allow developers to encapsulate functionality within custom components. However, when it comes to orchestrating communication between these components, custom events play a pivotal role.
 

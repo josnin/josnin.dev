@@ -1,6 +1,7 @@
 ---
 title: "Unleashing the Power of RedGin – Your Plug-and-Play JavaScript Companion"
 description: "Explore the endless possibilities of web development with RedGin, your plug-and-play JavaScript companion. This tutorial dives into the power of RedGin, offering insights into creating modular, efficient, and dynamic web applications. Unleash your coding potential with RedGin and elevate your JavaScript development experience."
+image: "/assets/img/power-redgin.png"
 date: 2024-01-21
 tags: ["RedGin", "web components", "custom elements", "library", "javascript"]
 ---

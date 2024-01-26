@@ -1,6 +1,6 @@
 ---
 layout: layouts/base
-title: Home
+title: "Open Source Projects and Technical Blogs"
 ---
 
 # Hi, I'm Josnin!

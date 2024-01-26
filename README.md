@@ -1,5 +1,5 @@
 # josnin.dev
-Personal site repository! This is where I showcase my projects, share blog posts, etc.
+This is my GitHub repository for my personal site! Here, I showcase my projects, share blog posts, etc. The site is designed based on minimalist principles, focusing on simplicity and clean aesthetics to provide a streamlined and user-friendly experience
 
 ## Technology Stack
 

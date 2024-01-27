@@ -57,6 +57,25 @@ module.exports = function(eleventyConfig) {
     return posts.filter((post) => post.data.tags && post.data.tags.includes(tagName));
   });
 
+  eleventyConfig.addFilter("formatDate", function (dateObj) {
+    if (!dateObj) return;
+    return new Date(dateObj).toLocaleDateString(undefined, {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+    });
+  });
+
+  eleventyConfig.addFilter("estimateReadTime", (content) => {
+    const wordCount = content.split(/\s+/g).length;
+
+    // Assume an average reading speed of 200 words per minute
+    const wordsPerMinute = 200;
+    const readingTimeMinutes = Math.ceil(wordCount / wordsPerMinute);
+
+    return `${readingTimeMinutes} min read`;
+  });
+
   return {
     passthroughFileCopy: true,
     markdownTemplateEngine: "njk",

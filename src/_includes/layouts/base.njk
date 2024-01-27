@@ -25,7 +25,13 @@
         {{ content | safe }}
     </main>
     <footer>
-        &copy; {{ metadata.year }} {{ metadata.author }}
+        <div class="ft-container">
+            <div class="ft-container__other">
+                <a class="ft-container__other__policy" href="/privacy-policy/">Privacy Policy</a>
+                <a class="ft-container__other__terms-svc" href="/terms-service/">Terms of Service</a>
+            </div>
+            <span class="ft-container__copyright">&copy; {{ metadata.year }} {{ metadata.author }}</span>
+        </div>
     </footer>
 </body>
 </html>

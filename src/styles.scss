@@ -43,10 +43,38 @@ main {
 
 footer {
     margin-top: 20px;
-    padding: 10px;
+    padding: 1rem;
     background-color: #333;
     color: #fff;
-    text-align: center;
+}
+
+
+.ft-container {
+    display:grid;
+    gap:.8rem;
+
+    grid-template-columns: 1fr;
+    justify-items: center;
+
+    &__other {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      &__policy {
+        align-self: center;
+        font-size:.85rem;
+      }
+
+      &__terms-svc {
+        align-self: center;
+        font-size:.85rem;
+      }
+    }
+
+
+    /* &__copyright {
+      align-self: center;
+    } */
+
 }
 
 h1, h2 {

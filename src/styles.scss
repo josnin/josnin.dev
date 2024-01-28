@@ -22,14 +22,23 @@ header {
     padding: 1em;
 }
 
-nav {
-    margin-top: 10px;
-}
 
-nav a {
-    margin-right: 10px;
-    color: #d4d4d4;
-    font-weight: bold;
+
+.nav-ctnr {
+  display:grid;
+  grid-template-columns: 95px 1fr;
+  padding:0;
+  gap:.5rem;
+
+  &__home {
+    justify-self: left;
+//    color:gray;
+  }
+
+  &__blog {
+    justify-self: left;
+  }
+
 }
 
 a {
@@ -49,7 +58,7 @@ footer {
 }
 
 
-.ft-container {
+.ft-ctnr {
     display:grid;
     gap:.8rem;
 
@@ -71,9 +80,9 @@ footer {
     }
 
 
-    /* &__copyright {
-      align-self: center;
-    } */
+    &__copyright {
+      color:gray;
+    } 
 
 }
 
@@ -106,7 +115,7 @@ a:hover {
   color: #999;
 }
 
-.pst-container {
+.pst-ctnr {
   display:grid;
   gap:2rem;
 

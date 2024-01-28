@@ -36,6 +36,11 @@ You have control over the content you post on GitHub and share from {{ metadata.
 
 We may update our Privacy Policy to reflect changes in our practices or for other operational, legal, or regulatory reasons. The most recent version will be posted on this page.
 
+## Governing Law
+
+This site and its associated terms are governed by and construed in accordance with the laws of Singapore. Any disputes arising under or in connection with the use of this site shall be subject to the exclusive jurisdiction of the courts of Singapore.
+
+
 ## Contact Us
 
 If you have any questions or concerns about our Privacy Policy, please contact us at {{ metadata.email }}.

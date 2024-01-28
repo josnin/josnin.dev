@@ -8,11 +8,11 @@
   {% include "tag-list.njk" %}
 {% endif %}
 
-<div class="pst-container">
+<div class="pst-ctnr">
   {% for post in posts %}
-    <div class="pst-container__post">
-      <h2 class="pst-container__post__header"><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
-      <p class="pst-container__post__desc">{{ post.data.description }}</p>
+    <div class="pst-ctnr__post">
+      <h2 class="pst-ctnr__post__header"><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+      <p class="pst-ctnr__post__desc">{{ post.data.description }}</p>
     </div>
   {% endfor %}
 </div>

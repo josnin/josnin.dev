@@ -16,21 +16,21 @@
 </head>
 <body>
     <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/posts/">Blog</a>
+        <nav class="nav-ctnr">
+            <a class="nav-ctnr__home" href="/">Josnin.dev</a>
+            <a class="nav-ctnr__blog" href="/posts/">Blog</a>
         </nav>
     </header>
     <main>
         {{ content | safe }}
     </main>
     <footer>
-        <div class="ft-container">
-            <div class="ft-container__other">
-                <a class="ft-container__other__policy" href="/privacy-policy/">Privacy Policy</a>
-                <a class="ft-container__other__terms-svc" href="/terms-service/">Terms of Service</a>
+        <div class="ft-ctnr">
+            <div class="ft-ctnr__other">
+                <a class="ft-ctnr__other__policy" href="/privacy-policy/">Privacy Policy</a>
+                <a class="ft-ctnr__other__terms-svc" href="/terms-service/">Terms of Service</a>
             </div>
-            <span class="ft-container__copyright">&copy; {{ metadata.year }} {{ metadata.author }}</span>
+            <span class="ft-ctnr__copyright">&copy; {{ metadata.year }} {{ metadata.author }}</span>
         </div>
     </footer>
 </body>

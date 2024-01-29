@@ -20,7 +20,7 @@ Feel free to share your thoughts, ideas, and experiences by contributing blog po
    
 ### Moderation
 
-All blog posts are subject to moderation. After approval, they will be displayed on the [blog page](https://josnin.dev/posts).
+All blog posts are subject to moderation. After approval, they will be displayed on the [blog page](https://josnin.dev/posts/).
 
 ## Technology Stack
 

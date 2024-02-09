@@ -35,4 +35,3 @@ Dive into my blog where I share insights, tips, and thoughts on web development,
 
 Feel free to browse around, and don't hesitate to get in touch!
 
-Happy coding!

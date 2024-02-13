@@ -15,23 +15,25 @@
     <title>{{ title }} | {{ metadata.site }}</title>
 </head>
 <body>
-    <header>
-        <nav class="nav-ctnr">
-            <a class="nav-ctnr__home" href="/">Josnin.dev</a>
-            <a class="nav-ctnr__blog" href="/posts/">Blog</a>
-        </nav>
-    </header>
-    <main>
-        {{ content | safe }}
-    </main>
-    <footer>
-        <div class="ft-ctnr">
-            <div class="ft-ctnr__other">
-                <a class="ft-ctnr__other__policy" href="/privacy-policy/">Privacy Policy</a>
-                <a class="ft-ctnr__other__terms-svc" href="/terms-service/">Terms of Service</a>
+    <div class="page-animate">
+        <header>
+            <nav class="nav-ctnr">
+                <a class="nav-ctnr__home" href="/">Josnin.dev</a>
+                <a class="nav-ctnr__blog" href="/posts/">Blog</a>
+            </nav>
+        </header>
+        <main>
+            {{ content | safe }}
+        </main>
+        <footer>
+            <div class="ft-ctnr">
+                <div class="ft-ctnr__other">
+                    <a class="ft-ctnr__other__policy" href="/privacy-policy/">Privacy Policy</a>
+                    <a class="ft-ctnr__other__terms-svc" href="/terms-service/">Terms of Service</a>
+                </div>
+                <span class="ft-ctnr__copyright">&copy; {{ metadata.year }} {{ metadata.author }}</span>
             </div>
-            <span class="ft-ctnr__copyright">&copy; {{ metadata.year }} {{ metadata.author }}</span>
-        </div>
-    </footer>
+        </footer>
+    </div>
 </body>
 </html>

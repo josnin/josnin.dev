@@ -12,10 +12,10 @@ tags: ["python"]
 Asynchronous programming has become increasingly important in modern software development, allowing developers to write highly efficient and scalable applications. In Python, asynchronous programming is made possible by the Async IO framework, which provides a powerful set of tools for managing asynchronous operations. In this tutorial, we'll explore the fundamentals of asynchronous programming in Python with Async IO and learn how to write asynchronous code that is efficient and maintainable.
 
 # What is Async IO?
-Async IO is a built-in Python library that enables asynchronous programming using the async and await keywords introduced in Python 3.5. It allows developers to write non-blocking code that can perform multiple operations concurrently, making it ideal for I/O-bound and high-concurrency applications.
+Async IO is a built-in Python library that enables asynchronous programming using the async and await keywords introduced in [Python 3.5](https://docs.python.org/3.5/). It allows developers to write non-blocking code that can perform multiple operations concurrently, making it ideal for I/O-bound and high-concurrency applications.
 
 # Getting Started with Async IO:
-To begin using Async IO, we first need to understand the basic concepts of asynchronous programming in Python. This includes understanding coroutines, event loops, tasks, and futures. Here's a simple example of how to define and run an asynchronous function with Async IO:
+To begin using Async IO, we first need to understand the basic concepts of asynchronous programming in [Python](https://docs.python.org/3.11/). This includes understanding coroutines, event loops, tasks, and futures. Here's a simple example of how to define and run an asynchronous function with Async IO:
 
 ```python
 import asyncio

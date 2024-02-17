@@ -1,7 +1,7 @@
 ---
 title: "An Introduction to Asynchronous Programming in Python with Async IO"
 description: "Learn the fundamentals of asynchronous programming in Python with Async IO in this comprehensive guide. Explore how Async IO enables non-blocking code execution, concurrency, and parallelism, making it ideal for I/O-bound and high-concurrency applications. Dive into real-world examples and use cases, including asynchronous web scraping and file I/O operations, and discover best practices for writing efficient and maintainable asynchronous code. Whether you're a beginner or an experienced Python developer, this tutorial will equip you with the knowledge and skills to leverage the power of Async IO in your Python applications."
-image: "/assets/img/introduction-asynchronous-programming-python-asyncio2.jpg"
+image: "/assets/img/introduction-asynchronous-programming-python-asyncio.jpg"
 date: 2024-02-14
 tags: ["python"]
 ---

@@ -29,7 +29,7 @@ name, age = data.values()
 
 ## Using List Comprehensions
 
-[List comprehensions](https://docs.python.org/2/tutorial/datastructures.html#list-comprehensions) provide a concise way to create lists in Python. They are often more readable and efficient than traditional looping techniques.
+[List comprehensions](https://docs.python.org/3.12/tutorial/datastructures.html#list-comprehensions) provide a concise way to create lists in Python. They are often more readable and efficient than traditional looping techniques.
 
 ```python
 # Traditional looping

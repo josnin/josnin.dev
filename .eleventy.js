@@ -1,6 +1,7 @@
 // Don’t forget to `npm install sass`!
 const sass = require("sass");
 const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight");
+require('dotenv').config();
 
 module.exports = function(eleventyConfig) {
   eleventyConfig.addPlugin(syntaxHighlight);

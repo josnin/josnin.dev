@@ -12,6 +12,15 @@
     <link rel="canonical" href="{{ metadata.url }}{{ page.url | url }}">
     <link rel="stylesheet" href="/styles.css">
     <link href="/prism-okaidia.css" rel="stylesheet">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{env.GTM_CONTAINER_ID}}"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', '{{ env.GTM_CONTAINER_ID }}');
+    </script>
     <title>{{ title }} | {{ metadata.site }}</title>
 </head>
 <body>

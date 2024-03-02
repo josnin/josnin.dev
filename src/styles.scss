@@ -1,10 +1,15 @@
+/* Define font families */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
 *, *:before, *:after {
     box-sizing: border-box; 
     transition: all 0.3s ease;
   }
 
 body {
-    font-family: 'Arial', sans-serif;
+    font-family: 'Roboto', sans-serif;
+    font-size:1.06rem;
     line-height: 1.6;
     margin: 0;
     padding: 0;
@@ -70,7 +75,7 @@ header {
 
 .nav-ctnr {
   display:grid;
-  grid-template-columns: 95px 1fr;
+  grid-template-columns:110px 1fr;
   padding:0;
   gap:.5rem;
 
@@ -146,7 +151,6 @@ h1, h2 {
 
 .published-date {
   color: #999;
-  font-size:.95rem;
 }
 
 .tag-container {
@@ -158,7 +162,6 @@ h1, h2 {
 
   background-color: #28a745; 
   color: #ccc; 
-  font-size: 14px; 
   font-weight: bold; 
   border-radius: 20px; 
   padding: 5px 10px; 
@@ -248,4 +251,21 @@ img {
   aspect-ratio: 3 / 2;
 
   object-fit: cover;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+h2 {
+  font-size: 28px;
 }

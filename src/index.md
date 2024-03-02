@@ -11,6 +11,8 @@ I'm a passionate full-stack developer based in Singapore. Welcome to my corner o
 
 Explore a few projects I've worked on:
 
+- **[PyJan26](https://github.com/josnin/pyjan26):**  Static site generator written in Python (Python)
+
 - **[Sfayn](https://github.com/sfayn2/sfayn):** Shop for all your needs - E-commerce Web Application. (Angular/GraphQL/Django)
 
 - **[Sfayn_gqlserver](https://github.com/sfayn2/sfayn_gqlserver)**: Basic GraphQL Api for creating Ecommerce site. (GraphQL/Django/Python)]

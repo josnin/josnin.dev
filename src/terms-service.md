@@ -38,6 +38,6 @@ By using {{ metadata.site }} (the "Site"), you agree to the following terms:
 - We may update these terms. Continued use after changes constitutes acceptance.
 
 
-For questions, contact us at {{ metadata.email }}.
+For questions, contact us at [{{ metadata.email }}](mailto:{{ metadata.email }}).
 
 Last updated: {{ date | formatDate }}.

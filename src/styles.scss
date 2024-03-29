@@ -253,9 +253,9 @@ img {
   object-fit: cover;
 }
 
-h1, h2, h3, h4, h5, h6 {
+/* h1, h2, h3, h4, h5, h6 {
   font-family: 'Poppins', sans-serif;
-}
+}*/
 
 p {
   font-size: 16px;
@@ -269,3 +269,27 @@ h1 {
 h2 {
   font-size: 28px;
 }
+
+
+
+/* Define a class for the disclaimer */
+.disclaimer {
+  background-color: rgba(255, 255, 255, 0.1); /* Semi-transparent white background */
+  border-radius: 5px; 
+  padding: 10px 15px; 
+  margin-bottom: 10px; 
+  color: #ccc; 
+}
+
+/* Give emphasis to the disclaimer text */
+.disclaimer em {
+  font-weight: bold; 
+}
+
+/* Style for the disclaimer header */
+.disclaimer h2 {
+  margin-top: 0; 
+  font-size: 1em; 
+  color: #ccc; 
+}
+

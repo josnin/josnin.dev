@@ -33,7 +33,5 @@ Explore a few projects I've worked on:
 
 ## Blogging Journey
 
-Dive into my blog where I share insights, tips, and thoughts on web development, design, and the tech industry. Whether you're a developer or just curious, I hope you find something interesting.
-
-Feel free to browse around, and don't hesitate to get in touch!
+Explore insights, tips, and thoughts on web development, design, and tech. Some content is AI-generated and reviewed for accuracy. Dive in and feel free to reach out with questions or feedback at [{{ metadata.email }}](mailto:{{ metadata.email }})!
 

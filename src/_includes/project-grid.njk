@@ -1,67 +1,13 @@
 
 <div class="project-grid">
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/sfayn.png" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/sfayn2/sfayn">Sfayn</a>: Shop for all your needs - E-commerce Web Application. (Angular / GraphQL / Django)</div>
-    </div>
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/sfayn_gqlserver.png" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/sfayn2/sfayn_gqlserver">Sfayn_GQLServer</a> Basic GraphQL Api for creating Ecommerce site. (GraphQL / Django / Python)]</div>
-    </div>
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/django_whatsapp.gif" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/codingelle/django-whatsapp-web-clone">Django Whatsapp Web Clone</a> A WhatsApp Web Clone Chat Application. (Javascript/Django)]</div>
-    </div>
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/rats.png" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/rest2stream/rest2stream">RATS</a> turns Rest APIs into real-time data streams. (Vue/FastApi)</div>
-    </div>
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/redgin.JPG" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/josnin/redgin">RedGin</a>: A lightweight (~5.3kb) library for building Web Components. (Typescript)</div>
-    </div>
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/jong-router.JPG" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/josnin/jong-router">jong-router</a>: A lightweight and simple-to-use web components router in Vanilla JavaScript. (Typescript)</div>
-    </div>
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/pao-form.JPG" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/josnin/pao-form">pao-form</a>: Create dynamic and interactive forms effortlessly! (Typescript)</div>
-    </div>
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/carpark.png" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/josnin/ng-carpark">ng-carpark</a>: SG Carpark, Display Car Park in Map (Angular)</div>
-    </div>
-    <div class="project-grid__items">
-        <div class="project-grid__items__img">
-            <img src="assets/img/PyJan26.JPG" alt="Project item">
-        </div>
-        <div class="project-grid__items__title"><a href="https://github.com/josnin/pyjan26">PyJan26</a>: Static site generator written in Python (Python)</div>
-    </div>
-
-   <!--   {% for project in projects.projects %}
+   {%- for project in projects.projects %}
         <div class="project-grid__items">
             <div class="project-grid__items__img">
                 <img src="{{ project.img }}" alt="Project item">
             </div>
-            <div class="project-grid__items__title">{{ project.title }}</div>
+            <div class="project-grid__items__title"><a href="{{ project.url }}">{{ project.title }}</a></div>
+            <div class="project-grid__items__desc">{{ project.desc }}</div>
         </div>
-    {% endfor %} -->
+    {%- endfor %}
 </div>
 

@@ -25,7 +25,7 @@
 </head>
 <body>
     <div class="page-animate">
-        <header>
+        <header id="myheader">
             <nav class="nav-ctnr">
                 <a class="nav-ctnr__home" href="/">Josnin.dev</a>
                 <a class="nav-ctnr__blog" href="/posts/">Blog</a>
@@ -44,5 +44,28 @@
             </div>
         </footer>
     </div>
+    <script>
+        const gridItems = document.querySelectorAll('.project-grid__items');
+        window.addEventListener('scroll', function() {
+            var navbar = document.getElementById('myheader');
+            if (window.scrollY > 0) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            gridItems.forEach((item) => {
+                const itemTop = item.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+
+                if (itemTop < windowHeight * 0.75) { // Adjust threshold as needed
+                    item.classList.add('fade-up');
+                } else {
+                    item.classList.remove('fade-up');
+                }
+            });
+        });
+
+    </script>
 </body>
 </html>

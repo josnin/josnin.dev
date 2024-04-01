@@ -9,7 +9,7 @@
 
 body {
     font-family: 'Roboto', sans-serif;
-    font-size:1.06rem;
+    //font-size:1.06rem;
     line-height: 1.6;
     margin: 0;
     padding: 0;
@@ -64,11 +64,18 @@ h1 {
 }
 
 header {
-    background-color: #333;
+    //background-color: #333;
+    opacity: 40%;
     color: #fff;
-    padding: 1em;
+    padding: .5em;
     position: sticky; top: 0;
+    font-size:32px;
+    transition: background-color 0.3s ease; /* Smooth transition effect */
     z-index: 9999;
+}
+
+header.scrolled {
+  background-color: #333; /* Change to your desired background color */
 }
 
 
@@ -86,7 +93,7 @@ header {
   }
 
   &__blog {
-    justify-self: left;
+    justify-self: right;
   }
 
 }
@@ -111,8 +118,9 @@ main {
 footer {
     margin-top: 20px;
     padding: 1rem;
-    background-color: #333;
+    //background-color: #333;
     color: #fff;
+    font-size:1.5rem;
 }
 
 
@@ -128,12 +136,12 @@ footer {
       grid-template-columns: 1fr 1fr;
       &__policy {
         align-self: center;
-        font-size:.85rem;
+        //font-size:.85rem;
       }
 
       &__terms-svc {
         align-self: center;
-        font-size:.85rem;
+        //font-size:.85rem;
       }
     }
 
@@ -252,7 +260,7 @@ img {
   aspect-ratio: 3 / 2;
 
   object-fit: cover;
-  border-radius: 5px;
+//  border-radius: 5px;
 
 
 
@@ -264,16 +272,16 @@ img {
 }*/
 
 p {
-  font-size: 16px;
+  font-size: 1.25rem;
   line-height: 1.5;
 }
 
 h1 {
-  font-size: 32px;
+  font-size: 2.5rem;
 }
 
 h2 {
-  font-size: 28px;
+  font-size: 1.875rem;
 }
 
 
@@ -299,21 +307,41 @@ h2 {
   color: #ccc; 
 }
 
+.fade-up {
+  animation: fadeInUp 0.5s forwards; /* Animation duration and fill mode */
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px); /* Start from slightly below */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); /* End at original position */
+  }
+}
+
 
 .project-grid {
   display:grid;
-  gap: 1.5rem;
+  gap: 2.5rem;
   //row-gap:2.5rem;
   width:100%;
   justify-items: center;
 
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); 
+  grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr)); 
+
+  transform: translateY(20px); /* Initial position */
+  transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
+
 
   &__items {
     display: grid;
     align-self:start;
     background-color: rgba(255, 255, 255, 0.1); /* Semi-transparent white background */
-    border-radius: 5px;
+    //border-radius: 5px;
+
 
 
     &__img {
@@ -321,24 +349,25 @@ h2 {
       //opacity: 0.7;
       height:fit-content;
 
-      img {
+      /*img {
         border-bottom-left-radius: 0;
         border-bottom-right-radius: 0;
-      }
+      }*/
       //transform: skewY(+1deg); /* Skew the image along the Y-axis to create a slope effect */
     }
 
     &__title {
       width:100%;
       //height:120px;
-      padding:.5rem;
+      //padding:.5rem;
       //font-size:1.5rem;
+      padding-left: .5rem;
     }
 
     &__desc {
       width:100%;
       //height:120px;
-      font-size:.80rem;
+      //font-size:.90rem;
       padding:0 .5rem .5rem .5rem;
     }
 

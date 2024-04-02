@@ -65,7 +65,6 @@ h1 {
 
 header {
     //background-color: #333;
-    opacity: 40%;
     color: #fff;
     padding: .5em;
     position: sticky; top: 0;
@@ -75,6 +74,7 @@ header {
 }
 
 header.scrolled {
+  opacity: 40%;
   background-color: #333; /* Change to your desired background color */
 }
 
@@ -112,7 +112,7 @@ a:hover {
 
 main {
     //margin-top: 20px;
-    padding:8px 20px;
+    padding:8px 2rem;
 }
 
 footer {
@@ -272,7 +272,7 @@ img {
 }*/
 
 p {
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   line-height: 1.5;
 }
 
@@ -308,13 +308,14 @@ h2 {
 }
 
 .fade-up {
-  animation: fadeInUp 0.5s forwards; /* Animation duration and fill mode */
+  //animation: fadeInUp2 1s forwards; /* Animation duration and fill mode */
+  animation: fadeInUp2 0.5s ease-out forwards;
 }
 
-@keyframes fadeInUp {
+@keyframes fadeInUp2 {
   from {
     opacity: 0;
-    transform: translateY(20px); /* Start from slightly below */
+    transform: translateY(60px); /* Start from slightly below */
   }
   to {
     opacity: 1;
@@ -326,23 +327,21 @@ h2 {
 .project-grid {
   display:grid;
   gap: 2.5rem;
-  //row-gap:2.5rem;
   width:100%;
   justify-items: center;
 
   grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr)); 
 
-  transform: translateY(20px); /* Initial position */
-  transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
 
 
   &__items {
     display: grid;
     align-self:start;
     background-color: rgba(255, 255, 255, 0.1); /* Semi-transparent white background */
-    //border-radius: 5px;
+    font-size:1.5rem;
 
-
+    transform: translateY(60px); /* Initial position */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
 
     &__img {
       width:100%;

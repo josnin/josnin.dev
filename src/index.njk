@@ -1,0 +1,38 @@
+---
+layout: layouts/page.njk
+title: Josnin.Dev — Full-Stack Tech Lead
+description: Josnin.Dev, Full-Stack Tech Lead building open-source frameworks, systems, and technical writing.
+permalink: /index.html
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-main">
+    <p class="eyebrow">&gt; FULL-STACK TECH LEAD / OPEN SOURCE / 2026 EDITION</p>
+    <h1 class="hero-title" id="hero-title">Staying hands-on.<br /><span>Building to understand.</span></h1>
+    <p class="hero-copy">I’m a Tech Lead who builds alongside teams, exploring architecture through frameworks, tools, and systems.</p>
+    <div class="hero-tags"><span>Plain JavaScript</span><span>/</span><span>Reactive systems</span><span>/</span><span>Architecture in practice</span></div>
+    <a class="hero-cta" href="#scalpel">Explore projects <span aria-hidden="true">↓</span></a>
+  </div>
+  <aside class="hero-index" aria-label="Project areas">
+    <p class="eyebrow">Explore / Index</p>
+    <nav aria-label="Project areas">
+      <a href="#scalpel"><span>01</span><span>ScalpelJS ecosystem</span></a>
+      <a href="#ai"><span>02</span><span>AI exploration</span></a>
+      <a href="#static"><span>03</span><span>Static site generation</span></a>
+      <a href="#systems"><span>04</span><span>E-commerce &amp; systems</span></a>
+    </nav>
+  </aside>
+</section>
+
+{% from "components/project-section.njk" import projectSection %}
+{% from "components/post-list.njk" import postList %}
+{{ projectSection(collections.projects, 'scalpel', '01', 'ScalpelJS & Reactivity Ecosystem', 'A cohesive suite of reactive Web Component libraries built around surgical updates and plain JavaScript.') }}
+<div class="dual-grid">
+  {{ projectSection(collections.projects, 'ai', '02', 'AI Exploration', 'Experiments with local models and retrieval augmented generation.', true) }}
+  {{ projectSection(collections.projects, 'static', '03', 'Static Site Generation', 'A Python-based generator and its extensible plugin ecosystem.', true) }}
+</div>
+{{ projectSection(collections.projects, 'systems', '04', 'E-commerce & Distributed Systems', 'Application and backend explorations across commerce, APIs, and realtime messaging.') }}
+
+<section class="writing-section" aria-labelledby="writing-title">
+  <div class="writing-heading"><div><p class="eyebrow">05 / FIELD NOTES</p><h2 id="writing-title">Writing &amp; Research</h2></div><a class="all-posts" href="/blog/">All posts <span aria-hidden="true">↗</span></a></div>
+  {{ postList(collections.posts) }}
+</section>

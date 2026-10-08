@@ -1,0 +1,40 @@
+{% macro projectStatus(project) %}<span class="project-status{% if project.data.readiness == 'production-ready' %} is-ready{% endif %}"><i aria-hidden="true"></i>{{ 'Production ready' if project.data.readiness == 'production-ready' else 'Personal exploration' }}</span>{% endmacro %}
+{% macro projectAction(project) %}{% if project.data.repo %}<a class="project-repo" href="{{ project.data.repo }}" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>{% else %}<span class="project-repo is-unavailable">Repository link not configured</span>{% endif %}{% endmacro %}
+{% macro projectSection(projects, category, number, title, description, compact=false) %}
+{% set sectionProjects = projects | projectCategory(category) %}
+<section class="project-section{% if compact %} compact-section{% endif %}" aria-labelledby="{{ category }}-heading" id="{{ category }}">
+  <div class="section-heading">
+    <div><p class="eyebrow"><span>{{ number }}</span> / {{ title | upper }}</p><h2 id="{{ category }}-heading">{{ title }}</h2></div>
+    {% if description %}<p class="section-description">{{ description }}</p>{% endif %}
+  </div>
+  <div class="project-showcases">
+    {% for project in sectionProjects %}
+      {% if project.data.featured %}
+      <article class="project-feature">
+        <div class="project-feature-copy">
+          <p class="feature-kicker"><span>FEATURED</span><span> / {{ project.data.order }}</span></p>
+          <h3>{{ project.data.title }}</h3>
+          <p class="project-description">{{ project.data.description }}</p>
+          <div class="project-feature-meta">{{ projectStatus(project) }}{{ projectAction(project) }}</div>
+        </div>
+        {% if project.data.image %}<img class="project-image" src="{{ project.data.image }}" data-light-src="{{ project.data.image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" loading="lazy" decoding="async" />{% endif %}
+      </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <div class="project-index">
+    {% for project in sectionProjects %}
+      {% if not project.data.featured %}
+      <article class="project-row">
+        {% if project.data.image %}<img class="project-image" src="{{ project.data.image }}" data-light-src="{{ project.data.image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" loading="lazy" decoding="async" />{% endif %}
+        <div class="project-row-copy">
+          <div class="project-row-heading"><span class="project-order">{{ project.data.order }}</span><h3>{{ project.data.title }}</h3></div>
+          <p class="project-description">{{ project.data.description }}</p>
+          <div class="project-row-meta">{{ projectStatus(project) }}{{ projectAction(project) }}</div>
+        </div>
+      </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endmacro %}

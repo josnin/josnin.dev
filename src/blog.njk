@@ -1,0 +1,16 @@
+---
+layout: layouts/page.njk
+title: Writing & Research — Josnin.Dev
+description: Technical notes from Josnin.Dev on reactive frameworks, project scaffolding, and static site generation.
+navSection: blog
+permalink: /blog/index.html
+---
+{% from "components/post-list.njk" import postList %}
+<section class="listing-page" aria-labelledby="blog-title">
+  <header class="publication-header">
+    <p class="eyebrow">Field notes / Writing</p>
+    <div class="publication-intro"><div><h1 id="blog-title">Writing &amp; Research</h1><p>Notes from building frameworks, tools, and production systems.</p></div><a class="all-posts" href="/">← Projects</a></div>
+    <p class="publication-count"><span>{{ collections.posts | length }}</span> articles <i aria-hidden="true"></i> Newest first</p>
+  </header>
+  {{ postList(collections.posts) }}
+</section>

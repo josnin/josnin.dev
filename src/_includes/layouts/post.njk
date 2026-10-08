@@ -1,0 +1,11 @@
+---
+layout: layouts/base.njk
+---
+<article class="post-page">
+  <a class="back-link" href="/blog/">← All posts</a>
+  <h1>{{ title }}</h1>
+  <p class="post-deck">{{ description }}</p>
+  <p class="eyebrow post-meta"><span>{{ tags | join(' / ') | upper }}</span><span aria-hidden="true">/</span><time datetime="{{ date | dateIso }}">{{ date | dateDisplay }}</time></p>
+  {% if image %}<img class="post-cover" src="{{ image }}" data-light-src="{{ image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" decoding="async" />{% endif %}
+  <div class="markdown-content">{{ content | safe }}</div>
+</article>

@@ -1,7 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#f1f3ef"/>
-<path d="M80 568H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="m394 387 151-151 124 124-151 151z" fill="#dce8df" stroke="#8b9c90" stroke-width="3"/><path d="m545 236 151 151 124-124-151-151z" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/><path d="m518 361 151-151 151 151-151 151z" fill="#087f5b"/><path d="m518 361 151 151 151-151" fill="none" stroke="#f1f3ef" stroke-width="3"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#087f5b" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-pyjan26-light desc-pyjan26-light">
+  <title id="title-pyjan26-light">Pyjan26 — Static Web Page Specimen (Light Mode)</title>
+  <desc id="desc-pyjan26-light">Tangible editorial illustration of a fast, clean static HTML web page generated from source templates and Markdown.</desc>
+
+  <defs>
+    <!-- Studio Working Desk Grid -->
+    <pattern id="pyjan-desk-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#e0deda" stroke-width="1"/>
+      <circle cx="48" cy="48" r="1.5" fill="#c8c4bf"/>
+    </pattern>
+
+    <!-- Natural Soft Drop Shadows -->
+    <filter id="shadow-page-light" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#363432" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-card-light" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#363432" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Warm Paper Studio Canvas -->
+  <rect width="1200" height="700" fill="#fbfbfa"/>
+  <rect x="80" y="50" width="1040" height="600" rx="16" fill="#f4f3f0" stroke="#dcd9d4" stroke-width="2"/>
+  <rect x="96" y="66" width="1008" height="568" rx="12" fill="url(#pyjan-desk-grid-light)"/>
+
+  <!-- Static Web Page Specimen Document (Centered on Desk) -->
+  <g filter="url(#shadow-page-light)" transform="translate(180, 80)">
+    <!-- Browser / Document Window Shell -->
+    <rect width="840" height="540" rx="12" fill="#ffffff" stroke="#dcd9d4" stroke-width="2"/>
+
+    <!-- Browser Header / Navigation Bar -->
+    <rect width="840" height="44" rx="12" fill="#f4f3f0"/>
+    <rect y="32" width="840" height="12" fill="#f4f3f0"/>
+    <line x1="0" y1="44" x2="840" y2="44" stroke="#dcd9d4" stroke-width="1.5"/>
+
+    <!-- Window Control Dots -->
+    <circle cx="28" cy="22" r="5.5" fill="#a33f2d"/>
+    <circle cx="46" cy="22" r="5.5" fill="#c8c4bf"/>
+    <circle cx="64" cy="22" r="5.5" fill="#e0deda"/>
+
+    <!-- URL Address Pill -->
+    <rect x="220" y="10" width="400" height="24" rx="12" fill="#ffffff" stroke="#c8c4bf" stroke-width="1"/>
+    <circle cx="236" cy="22" r="3.5" fill="#a33f2d"/>
+    <text x="250" y="26" font-family="ui-monospace, monospace" font-size="11" fill="#625e5a">https://localhost:8080/pyjan26/index.html</text>
+
+    <!-- Static Page Canvas Interior -->
+    <rect x="1" y="45" width="838" height="494" rx="0" fill="#ffffff"/>
+
+    <!-- Static Webpage Header & Nav -->
+    <g transform="translate(48, 70)">
+      <!-- Site Logo Wordmark -->
+      <text x="0" y="24" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#191817">Pyjan26</text>
+      <circle cx="92" cy="14" r="3.5" fill="#a33f2d"/>
+
+      <!-- Static Site Nav Links -->
+      <text x="490" y="22" font-family="ui-monospace, monospace" font-size="12" fill="#a33f2d">Home</text>
+      <text x="550" y="22" font-family="ui-monospace, monospace" font-size="12" fill="#625e5a">Docs</text>
+      <text x="610" y="22" font-family="ui-monospace, monospace" font-size="12" fill="#625e5a">Plugins</text>
+      <text x="685" y="22" font-family="ui-monospace, monospace" font-size="12" fill="#625e5a">Archive</text>
+
+      <line x1="0" y1="40" x2="744" y2="40" stroke="#e4e2df" stroke-width="1.5"/>
+    </g>
+
+    <!-- Page Content Section (Editorial Layout) -->
+    <g transform="translate(48, 135)">
+      <!-- Category Eyebrow / Kicker -->
+      <rect x="0" y="0" width="140" height="20" rx="4" fill="#f4e8e4"/>
+      <text x="8" y="14" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#a33f2d">PYTHON SSG CORE</text>
+
+      <!-- Main Headline (Editorial Display) -->
+      <text x="0" y="48" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#191817">Deterministic static generation</text>
+      <text x="0" y="80" font-family="Georgia, serif" font-size="28" font-style="italic" fill="#a33f2d">with zero runtime overhead.</text>
+
+      <!-- Dateline & Static Meta -->
+      <text x="0" y="108" font-family="ui-monospace, monospace" font-size="11" fill="#94908b">Published 2026-09-14 · Build time: 0.04s · Status: 100% Static HTML</text>
+      <line x1="0" y1="124" x2="744" y2="124" stroke="#e4e2df" stroke-width="1"/>
+
+      <!-- Left Column: Article Body Lines -->
+      <g transform="translate(0, 142)">
+        <rect x="0" y="0" width="380" height="8" rx="2" fill="#191817"/>
+        <rect x="0" y="16" width="360" height="8" rx="2" fill="#625e5a"/>
+        <rect x="0" y="32" width="370" height="8" rx="2" fill="#625e5a"/>
+        <rect x="0" y="48" width="320" height="8" rx="2" fill="#625e5a"/>
+
+        <!-- Indented Editorial Blockquote -->
+        <rect x="0" y="72" width="3" height="42" fill="#a33f2d"/>
+        <rect x="16" y="78" width="340" height="8" rx="2" fill="#191817"/>
+        <rect x="16" y="96" width="280" height="8" rx="2" fill="#625e5a"/>
+
+        <rect x="0" y="132" width="380" height="8" rx="2" fill="#625e5a"/>
+        <rect x="0" y="148" width="340" height="8" rx="2" fill="#625e5a"/>
+        <rect x="0" y="164" width="260" height="8" rx="2" fill="#625e5a"/>
+      </g>
+
+      <!-- Right Column: Static Compilation Specimen Card -->
+      <g filter="url(#shadow-card-light)" transform="translate(424, 142)">
+        <rect width="320" height="195" rx="8" fill="#fcfbf9" stroke="#e0deda" stroke-width="1.5"/>
+        
+        <!-- Card Header -->
+        <rect width="320" height="30" rx="8" fill="#f4f3f0"/>
+        <rect y="22" width="320" height="8" fill="#f4f3f0"/>
+        <line x1="0" y1="30" x2="320" y2="30" stroke="#e0deda" stroke-width="1"/>
+        <circle cx="16" cy="15" r="3" fill="#a33f2d"/>
+        <text x="26" y="19" font-family="ui-monospace, monospace" font-size="10" fill="#625e5a">pyjan26::build_output</text>
+        <rect x="235" y="6" width="75" height="18" rx="9" fill="#f4e8e4"/>
+        <text x="245" y="18" font-family="ui-monospace, monospace" font-size="9" font-weight="bold" fill="#a33f2d">SUCCESS</text>
+
+        <!-- Formatted Output -->
+        <g transform="translate(16, 45)" font-family="ui-monospace, monospace" font-size="10">
+          <text x="0" y="12" fill="#a33f2d">[src/] content.md + layout.html</text>
+          <text x="0" y="32" fill="#625e5a">└── pyjan26.compile()</text>
+          <text x="0" y="52" fill="#191817">    ├── _site/index.html (2.4kb)</text>
+          <text x="0" y="72" fill="#191817">    ├── _site/style.css (1.1kb)</text>
+          <text x="0" y="92" fill="#191817">    └── _site/assets/image.svg</text>
+          
+          <line x1="0" y1="108" x2="288" y2="108" stroke="#e0deda" stroke-width="1"/>
+          <text x="0" y="126" fill="#a33f2d">Output: pure static files (0 JS)</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Static Page Bottom Status Bar / Footer -->
+    <g transform="translate(48, 500)">
+      <line x1="0" y1="0" x2="744" y2="0" stroke="#e4e2df" stroke-width="1"/>
+      <text x="0" y="20" font-family="ui-monospace, monospace" font-size="10" fill="#94908b">Josnin.Dev :: Pyjan26 Static Compiler :: Zero client runtime</text>
+      <text x="630" y="20" font-family="ui-monospace, monospace" font-size="10" fill="#a33f2d">Fast · Simple · Static</text>
+    </g>
+  </g>
 </svg>

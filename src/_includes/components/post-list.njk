@@ -1,6 +1,7 @@
-{% macro postList(posts) %}
-<div class="publication-list">
+{% macro postList(posts, skipFirst=false, presentation='archive') %}
+<div class="publication-list publication-list--{{ presentation }}">
   {% for post in posts %}
+    {% if not (skipFirst and loop.first) %}
     <article class="publication-entry">
       <div class="publication-meta">
         <time datetime="{{ post.date | dateIso }}">{{ post.date | dateDisplay }}</time>
@@ -13,6 +14,7 @@
       </div>
       {% if post.data.image %}<img class="publication-image" src="{{ post.data.image }}" data-light-src="{{ post.data.image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" loading="lazy" decoding="async" />{% endif %}
     </article>
+    {% endif %}
   {% endfor %}
 </div>
 {% endmacro %}

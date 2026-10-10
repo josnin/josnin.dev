@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f1f2ec" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#111713" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#090b0a" />
     <meta name="description" content="Drawing a practical boundary between a generator core and its plugin ecosystem." />
     <title>A static generator with room to grow</title>
+    <link rel="icon" href="/images/brand/favicon.svg" type="image/svg+xml" />
     <script>
       try {
         const theme = localStorage.getItem('site-theme');
@@ -20,28 +20,31 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-layout">
       <header class="site-header">
-        <a class="brand" href="/" aria-label="Josnin.Dev, home"><span class="brand-mark" aria-hidden="true">J<span>.</span>D</span><span class="brand-copy"><strong>Josnin.Dev</strong><span>Full-Stack Tech Lead / Engineering Notes</span></span></a>
+        <a class="brand" href="/" aria-label="Josnin.DEV, home"><img class="brand-mark" src="/images/brand/mark.svg" data-light-src="/images/brand/mark-light.svg" alt="" width="48" height="48" /><span class="brand-copy"><strong>Josnin.DEV</strong><span>Independent Engineering Lab</span></span></a>
         <span class="site-status"><i aria-hidden="true"></i>Building in the open</span>
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="/">Projects</a>
           <a href="/blog/" aria-current="page">Blog</a>
-          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode"><span data-theme-icon aria-hidden="true">◐</span><span data-theme-label>Theme</span></button>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode"><span data-theme-icon aria-hidden="true">☼</span><span data-theme-label>Dark</span></button>
           <a class="nav-connect" href="#connect">Connect <span aria-hidden="true">↗</span></a>
         </nav>
       </header>
       <main id="main-content" class="main-content">
-        <aside class="notice notice-compact" aria-label="Project notice">
-          <p class="notice-label"><span class="accent">Notice</span> / Project status</p>
-          <p>Notice: The following projects are part of my personal technical exploration to experiment with architecture and stay updated; they are not actively maintained production utilities.</p>
-          <p class="notice-detail">The ScalpelJS &amp; Reactivity Ecosystem and Pyjan26 suite are production-ready.</p>
-        </aside>
         <article class="post-page">
-  <a class="back-link" href="/blog/">← All posts</a>
-  <h1>A static generator with room to grow</h1>
-  <p class="post-deck">Drawing a practical boundary between a generator core and its plugin ecosystem.</p>
-  <p class="eyebrow post-meta"><span>PYJAN26 / STATIC SITES</span><span aria-hidden="true">/</span><time datetime="2026-09-14">Sep 14, 2026</time></p>
+  <header class="post-header">
+    <a class="back-link" href="/blog/">← Back to field notes</a>
+    <p class="eyebrow post-meta"><span>Field notes</span><span aria-hidden="true">/</span><time datetime="2026-09-14">Sep 14, 2026</time></p>
+    <h1>A static generator with room to grow</h1>
+    <p class="post-deck">Drawing a practical boundary between a generator core and its plugin ecosystem.</p>
+  </header>
   <img class="post-cover" src="/images/blog/a-static-generator-with-room-to-grow.svg" data-light-src="/images/blog/a-static-generator-with-room-to-grow-light.svg" alt="" width="1200" height="700" decoding="async" />
-  <div class="markdown-content"><p>A static site generator has a straightforward job: turn source content and templates into files that can be served efficiently. The harder part is deciding what belongs in the core and what should remain optional.</p>
+  <div class="post-reading-layout">
+    <aside class="post-sidebar" aria-label="Article details">
+      <p class="eyebrow">Filed under</p>
+      <ul><li>Pyjan26</li><li>Static Sites</li></ul>
+      <a class="post-sidebar-link" href="/blog/">All articles <span aria-hidden="true">↗</span></a>
+    </aside>
+    <div class="markdown-content"><p>A static site generator has a straightforward job: turn source content and templates into files that can be served efficiently. The harder part is deciding what belongs in the core and what should remain optional.</p>
 <h2>Keep the common path direct</h2>
 <p>The core should make the simplest useful site easy to build and preview. Configuration, error messages, and output should stay predictable so that contributors can understand what happened without tracing a hidden pipeline.</p>
 <p>Pyjan26 is a Python-based static site generator with an official plugin ecosystem. Plugins give projects room to add behavior without making every installation carry every possible feature.</p>
@@ -49,6 +52,7 @@
 <p>An extension system is useful only when its boundaries are clear. Plugin authors need stable inputs and outputs, understandable failure behavior, and a way to test their work independently.</p>
 <p>The aim is to keep the generator small enough to reason about while letting real site requirements grow around it. That balance is ongoing engineering work, not a one-time architecture diagram.</p>
 </div>
+  </div>
 </article>
 
       </main>

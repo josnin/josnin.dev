@@ -1,7 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#f1f3ef"/>
-<path d="M80 568H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M420 366h166m0 0-75-75m75 75-75 75M586 366h90m0 0-60-60m60 60-60 60M676 366h104" fill="none" stroke="#8b9c90" stroke-width="5"/><circle cx="420" cy="366" r="29" fill="#087f5b"/><circle cx="586" cy="366" r="20" fill="#dce8df" stroke="#8b9c90" stroke-width="3"/><circle cx="676" cy="366" r="16" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/><path d="M780 331v70" stroke="#087f5b" stroke-width="8"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#087f5b" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-jong-router-light desc-jong-router-light">
+  <title id="title-jong-router-light">jong-router — Navigational Compass &amp; Route Selector (Light Mode)</title>
+  <desc id="desc-jong-router-light">Tangible editorial illustration of a polished brass navigational compass and mechanical track switch lever resting on a folded route chart.</desc>
+
+  <defs>
+    <pattern id="router-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#e0deda" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-compass-light" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#363432" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-lever-light" x="-20%" y="-20%" width="140%" height="150%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="10" dy="16" stdDeviation="14" flood-color="#363432" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Warm Paper Studio Canvas -->
+  <rect width="1200" height="700" fill="#fbfbfa"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#f4f3f0" stroke="#dcd9d4" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#router-grid-light)"/>
+
+  <!-- Folded Navigational Route Chart Paper -->
+  <g filter="url(#shadow-compass-light)" transform="translate(180, 100)">
+    <rect width="840" height="480" rx="12" fill="#ffffff" stroke="#e4e2df" stroke-width="2"/>
+    <line x1="420" y1="0" x2="420" y2="480" stroke="#f1f0ee" stroke-width="2"/>
+
+    <!-- Navigational Rhumb Lines -->
+    <path d="M 120 400 Q 280 340 380 240 T 720 160" stroke="#c8c4bf" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+    <path d="M 380 240 Q 520 280 740 380" stroke="#a33f2d" stroke-width="3" fill="none"/>
+    
+    <circle cx="120" cy="400" r="8" fill="#c8c4bf"/>
+    <circle cx="380" cy="240" r="10" fill="#a33f2d"/>
+    <circle cx="380" cy="240" r="4" fill="#ffffff"/>
+    <circle cx="720" cy="160" r="8" fill="#c8c4bf"/>
+    <circle cx="740" cy="380" r="12" fill="#f4e8e4" stroke="#a33f2d" stroke-width="2"/>
+    <circle cx="740" cy="380" r="6" fill="#a33f2d"/>
+
+    <g transform="translate(380, 240)">
+      <circle cx="0" cy="0" r="140" stroke="#e4e2df" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="0" cy="0" r="100" stroke="#a33f2d" stroke-width="1" stroke-opacity="0.4"/>
+    </g>
+  </g>
+
+  <!-- Heavy Polished Brass Navigational Pocket Compass -->
+  <g filter="url(#shadow-compass-light)" transform="translate(420, 320)">
+    <circle cx="0" cy="0" r="130" fill="#eedcd0" stroke="#caa890" stroke-width="4"/>
+    <circle cx="0" cy="0" r="118" fill="#ffffff" stroke="#be987c" stroke-width="2"/>
+
+    <!-- Engraved Degree Dial Ring -->
+    <circle cx="0" cy="0" r="104" fill="#fcf8f4" stroke="#caa890" stroke-width="1.5"/>
+    <path d="M 0 -104 V -92 M 0 104 V 92 M -104 0 H -92 M 104 0 H 92 M 73 -73 L 64 -64 M -73 73 L -64 64 M -73 -73 L -64 -64 M 73 73 L 64 64" stroke="#a33f2d" stroke-width="2"/>
+
+    <polygon points="0,-90 -6,-72 6,-72" fill="#a33f2d"/>
+    <polygon points="0,90 -5,76 5,76" fill="#94908b"/>
+    <polygon points="90,0 76,-5 76,5" fill="#94908b"/>
+    <polygon points="-90,0 -76,-5 -76,5" fill="#94908b"/>
+
+    <!-- Precision Magnetic Needle -->
+    <g transform="rotate(38)">
+      <polygon points="0,0 -10,-12 0,-84 10,-12" fill="#a33f2d" stroke="#ffffff" stroke-width="1"/>
+      <polygon points="0,0 -10,12 0,84 10,12" fill="#625e5a" stroke="#363432" stroke-width="1"/>
+      <circle cx="0" cy="0" r="14" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="0" cy="0" r="5" fill="#ffffff"/>
+    </g>
+
+    <path d="M -20 -130 C -20 -155, 20 -155, 20 -130" stroke="#caa890" stroke-width="5" fill="none"/>
+  </g>
+
+  <!-- Mechanical Brass Railway Track Switch Lever -->
+  <g filter="url(#shadow-lever-light)" transform="translate(820, 260)">
+    <rect x="-40" y="100" width="80" height="90" rx="8" fill="#eae8e4" stroke="#c8c4bf" stroke-width="2"/>
+    <circle cx="-20" cy="170" r="4" fill="#a33f2d"/>
+    <circle cx="20" cy="170" r="4" fill="#a33f2d"/>
+
+    <path d="M -50 110 A 120 120 0 0 1 50 110" stroke="#a33f2d" stroke-width="6" fill="none"/>
+    <rect x="-8" y="44" width="16" height="12" rx="2" fill="#a33f2d"/>
+
+    <g transform="rotate(24)">
+      <line x1="0" y1="120" x2="0" y2="-120" stroke="#363432" stroke-width="8" stroke-linecap="round"/>
+      <line x1="0" y1="120" x2="0" y2="-120" stroke="#a33f2d" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="0" cy="-120" r="22" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="0" cy="-120" r="8" fill="#ffffff"/>
+    </g>
+  </g>
 </svg>

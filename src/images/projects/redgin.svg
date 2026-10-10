@@ -1,7 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#111713"/>
-<path d="M80 568H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M333 363c68-2 69-111 137-111s69 111 137 111 69-111 137-111 69 111 137 111" fill="none" stroke="#516457" stroke-width="34"/><path d="M333 363c68-2 69-111 137-111s69 111 137 111 69-111 137-111 69 111 137 111" fill="none" stroke="#72d69c" stroke-width="8"/><circle cx="470" cy="252" r="12" fill="#72d69c"/><circle cx="607" cy="363" r="12" fill="#72d69c"/><circle cx="744" cy="252" r="12" fill="#72d69c"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#72d69c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-redgin desc-redgin">
+  <title id="title-redgin">redgin — Featherweight Mechanical Escapement</title>
+  <desc id="desc-redgin">Tangible editorial illustration of a precision watchmaker's escapement balance wheel and jewel bearing on a horologist's bench.</desc>
+
+  <defs>
+    <pattern id="watch-grid-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#242428" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-gear-dark" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="shadow-tweezers-dark" x="-20%" y="-20%" width="140%" height="150%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="12" dy="20" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Warm Studio Canvas -->
+  <rect width="1200" height="700" fill="#111112"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#18181a" stroke="#2e2e32" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#watch-grid-dark)"/>
+
+  <!-- Horologist's Green Suede Working Pad / Watchmaker's Cushion -->
+  <g filter="url(#shadow-gear-dark)" transform="translate(320, 100)">
+    <rect width="560" height="500" rx="24" fill="#1d221f" stroke="#2a362f" stroke-width="2"/>
+    <rect x="16" y="16" width="528" height="468" rx="18" fill="#171c19" stroke="#242e28" stroke-width="1.5"/>
+
+    <!-- Circular Watch Movement Baseplate (Brushed German Silver) -->
+    <circle cx="280" cy="250" r="190" fill="#222226" stroke="#3e3e46" stroke-width="3"/>
+    <circle cx="280" cy="250" r="170" fill="#1c1c1f" stroke="#323238" stroke-width="1.5"/>
+
+    <!-- Polished Beveled Escape Wheel with Ratchet Teeth (Bottom Right Layer) -->
+    <g transform="translate(370, 310)">
+      <circle cx="0" cy="0" r="64" fill="#28282e" stroke="#50505a" stroke-width="1.5"/>
+      <!-- Ratchet teeth -->
+      <path d="M 0 -64 L 12 -58 L 6 -52 M 45 -45 L 54 -32 L 44 -30 M 64 0 L 58 12 L 52 6 M 45 45 L 32 54 L 30 44 M 0 64 L -12 58 L -6 52 M -45 45 L -54 32 L -44 30 M -64 0 L -58 -12 L -52 -6 M -45 -45 L -32 -54 L -30 -44" stroke="#ff9b78" stroke-width="2.5" fill="none"/>
+      <circle cx="0" cy="0" r="16" fill="#ff9b78" fill-opacity="0.2" stroke="#ff9b78" stroke-width="2"/>
+      <circle cx="0" cy="0" r="5" fill="#f8f7f5"/>
+    </g>
+
+    <!-- The Precision Balance Wheel Assembly (Central Core) -->
+    <!-- Two-Spoke Slender Balance Rim -->
+    <g transform="translate(260, 230)">
+      <!-- Outer Weight Rim with Gold/Brass Regulating Screws -->
+      <circle cx="0" cy="0" r="110" fill="none" stroke="#e0deda" stroke-width="6"/>
+      <!-- Tiny regulating screws around the rim perimeter -->
+      <circle cx="0" cy="-110" r="4" fill="#ff9b78"/>
+      <circle cx="78" cy="-78" r="4" fill="#ff9b78"/>
+      <circle cx="110" cy="0" r="4" fill="#ff9b78"/>
+      <circle cx="78" cy="78" r="4" fill="#ff9b78"/>
+      <circle cx="0" cy="110" r="4" fill="#ff9b78"/>
+      <circle cx="-78" cy="78" r="4" fill="#ff9b78"/>
+      <circle cx="-110" cy="0" r="4" fill="#ff9b78"/>
+      <circle cx="-78" cy="-78" r="4" fill="#ff9b78"/>
+
+      <!-- Slender Cross Spokes -->
+      <line x1="-110" y1="0" x2="110" y2="0" stroke="#e0deda" stroke-width="4"/>
+      <line x1="0" y1="-110" x2="0" y2="110" stroke="#e0deda" stroke-width="4"/>
+
+      <!-- Fine Coiled Balance Hairspring (Spiral of pure elasticity) -->
+      <path d="M 0 0 
+               C 8 0, 12 8, 10 14 
+               C 8 22, -10 24, -18 16 
+               C -28 6, -26 -16, -14 -26 
+               C 2 -38, 28 -34, 40 -18 
+               C 54 2, 48 38, 24 54 
+               C -6 72, -48 64, -66 34 
+               C -86 0, -74 -56, -38 -80 
+               C 4 -106, 72 -92, 98 -48" stroke="#ff9b78" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+      <!-- Center Ruby Jewel Bearing & Shock-Absorbing Spring -->
+      <circle cx="0" cy="0" r="26" fill="#36363e" stroke="#50505a" stroke-width="2"/>
+      <!-- Deep Red/Coral Synthetic Ruby -->
+      <circle cx="0" cy="0" r="18" fill="#a33f2d" stroke="#ff9b78" stroke-width="2"/>
+      <circle cx="0" cy="0" r="8" fill="#ff9b78"/>
+      <!-- Polished Brass Chatons Ring -->
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#f8f7f5" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- Watchmaker's Precision Tweezers (Holding Over the Balance Assembly) -->
+  <g filter="url(#shadow-tweezers-dark)" transform="translate(620, 80) rotate(42)">
+    <!-- Slender Matte Steel Tweezer Legs -->
+    <path d="M 12 0 L 30 0 L 26 380 L 16 380 Z" fill="#3a3a42" stroke="#545460" stroke-width="1.5"/>
+    <path d="M 30 0 L 48 0 L 32 380 L 22 380 Z" fill="#464650" stroke="#60606e" stroke-width="1.5"/>
+    <!-- Anti-Magnetic Finger Grips -->
+    <rect x="18" y="140" width="22" height="60" rx="3" fill="#242428" stroke="#50505a" stroke-width="1"/>
+    <line x1="20" y1="155" x2="38" y2="155" stroke="#ff9b78" stroke-width="1.5"/>
+    <line x1="20" y1="170" x2="38" y2="170" stroke="#ff9b78" stroke-width="1.5"/>
+    <line x1="20" y1="185" x2="38" y2="185" stroke="#ff9b78" stroke-width="1.5"/>
+    <!-- Precision Tweezer Tips contacting jewel -->
+    <polygon points="18,380 20,410 22,380" fill="#f8f7f5"/>
+    <polygon points="26,380 28,410 30,380" fill="#f8f7f5"/>
+  </g>
 </svg>

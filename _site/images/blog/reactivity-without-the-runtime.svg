@@ -1,7 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#111713"/>
-<path d="M80 568H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M345 384c76 0 76-120 152-120s76 120 152 120 76-120 152-120 76 120 152 120" fill="none" stroke="#516457" stroke-width="30"/><path d="M345 384c76 0 76-120 152-120s76 120 152 120 76-120 152-120 76 120 152 120" fill="none" stroke="#72d69c" stroke-width="6"/><path d="M497 264v-52m152 172v-58m152-62v-52m152 172v-58" stroke="#829589" stroke-width="3"/><circle cx="649" cy="384" r="17" fill="#1b241e" stroke="#72d69c" stroke-width="5"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#72d69c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-blog-reactivity desc-blog-reactivity">
+  <title id="title-blog-reactivity">Reactivity Without the Runtime — Direct Bell-Crank Linkage</title>
+  <desc id="desc-blog-reactivity">Tangible editorial illustration of a direct mechanical bell-crank linkage transmitting instantaneous motion with zero intermediate gearbox.</desc>
+
+  <defs>
+    <pattern id="link-grid-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#242426" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-link-dark" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Warm Studio Canvas -->
+  <rect width="1200" height="700" fill="#111112"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#18181a" stroke="#2e2e32" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#link-grid-dark)"/>
+
+  <!-- Solid Oiled Oak Machinery Baseplate -->
+  <g filter="url(#shadow-link-dark)" transform="translate(160, 110)">
+    <rect width="880" height="470" rx="16" fill="#201b18" stroke="#3c322c" stroke-width="3"/>
+    <rect x="14" y="14" width="852" height="442" rx="10" fill="#181412" stroke="#2c2420" stroke-width="2"/>
+
+    <!-- Left: Primary Input Trigger Lever (The Direct Signal) -->
+    <g transform="translate(140, 240)">
+      <!-- Heavy Cast Pivot Bracket -->
+      <rect x="-24" y="-30" width="48" height="60" rx="6" fill="#322822" stroke="#ff9b78" stroke-width="2"/>
+      <circle cx="0" cy="0" r="14" fill="#ff9b78" stroke="#f8f7f5" stroke-width="2"/>
+      <circle cx="0" cy="0" r="4" fill="#181412"/>
+
+      <!-- Input Lever Arm (Pull handle pointing down) -->
+      <line x1="0" y1="0" x2="-60" y2="150" stroke="#ff9b78" stroke-width="12" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="-60" y2="150" stroke="#f8f7f5" stroke-width="3" stroke-linecap="round"/>
+      <!-- Turned Hardwood Ball Grip -->
+      <circle cx="-60" cy="150" r="24" fill="#ff9b78" stroke="#f8f7f5" stroke-width="2"/>
+      <circle cx="-60" cy="150" r="8" fill="#a33f2d"/>
+
+      <!-- Upright Connecting Extension Pin -->
+      <line x1="0" y1="0" x2="30" y2="-75" stroke="#bbb7b1" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="30" cy="-75" r="8" fill="#ff9b78"/>
+    </g>
+
+    <!-- Center: Polished Stainless Connecting Push-Rod -->
+    <g transform="translate(170, 165)">
+      <!-- Main Horizontal Linkage Rod -->
+      <line x1="0" y1="0" x2="340" y2="0" stroke="#f8f7f5" stroke-width="8" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="340" y2="0" stroke="#ff9b78" stroke-width="2.5" stroke-linecap="round"/>
+
+      <!-- Precision Heim Ball Joints at each rod end -->
+      <circle cx="0" cy="0" r="12" fill="#ff9b78" stroke="#181412" stroke-width="2"/>
+      <circle cx="340" cy="0" r="12" fill="#ff9b78" stroke="#181412" stroke-width="2"/>
+
+      <!-- Rod Guide Bushing / Collar -->
+      <rect x="140" y="-18" width="60" height="36" rx="6" fill="#2c2420" stroke="#504238" stroke-width="2"/>
+      <circle cx="170" cy="0" r="6" fill="#ff9b78"/>
+    </g>
+
+    <!-- Right: 90-Degree Bell-Crank Rocker Pivot Assembly -->
+    <g transform="translate(510, 165)">
+      <!-- Heavy Triangular Bell-Crank Plate -->
+      <polygon points="0,0 0,90 90,0" fill="#2e2620" stroke="#ff9b78" stroke-width="3"/>
+      <!-- Central Fulcrum Bearing Pin -->
+      <circle cx="25" cy="25" r="18" fill="#ff9b78" stroke="#f8f7f5" stroke-width="2"/>
+      <circle cx="25" cy="25" r="6" fill="#181412"/>
+
+      <!-- Vertical Output Push-Rod (Connecting down to indicator target) -->
+      <line x1="0" y1="90" x2="0" y2="180" stroke="#f8f7f5" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="0" cy="180" r="12" fill="#ff9b78" stroke="#181412" stroke-width="2"/>
+    </g>
+
+    <!-- Target Output Indicator: Instant Reactive Semaphore Shutter -->
+    <g transform="translate(450, 345)">
+      <!-- Precision Target Shutter Housing -->
+      <rect width="240" height="90" rx="10" fill="#28221e" stroke="#ff9b78" stroke-width="2"/>
+      <rect x="12" y="12" width="216" height="66" rx="6" fill="#181412" stroke="#3c3028" stroke-width="1.5"/>
+
+      <!-- Mechanical Display Shutter (Instantly tripped to active status) -->
+      <rect x="25" y="24" width="70" height="42" rx="4" fill="#ff9b78"/>
+      <circle cx="60" cy="45" r="10" fill="#181412"/>
+      <circle cx="60" cy="45" r="4" fill="#f8f7f5"/>
+
+      <!-- Indicator Flag Bar -->
+      <rect x="110" y="32" width="115" height="12" rx="3" fill="#f8f7f5"/>
+      <rect x="110" y="52" width="80" height="8" rx="2" fill="#ff9b78"/>
+    </g>
+  </g>
 </svg>

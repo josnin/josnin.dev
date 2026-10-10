@@ -1,7 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#111713"/>
-<path d="M80 568H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M372 245h456v64H372zM372 337h294v64H372zM372 429h375v64H372z" fill="#1b241e" stroke="#516457" stroke-width="3"/><path d="M392 269h116M392 361h77M392 453h142" stroke="#829589" stroke-width="5"/><circle cx="787" cy="277" r="13" fill="#72d69c"/><circle cx="625" cy="369" r="13" fill="#72d69c"/><circle cx="707" cy="461" r="13" fill="#72d69c"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#72d69c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-pao-form desc-pao-form">
+  <title id="title-pao-form">pao-form — Artisan's Form Ledger &amp; Drafting Pencil</title>
+  <desc id="desc-pao-form">Tangible editorial illustration of a leather-bound survey ledger with checkbox schema and a knurled mechanical drafting pencil.</desc>
+
+  <defs>
+    <pattern id="form-grid-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#242426" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-ledger-dark" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="shadow-pencil-dark" x="-20%" y="-20%" width="140%" height="150%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="12" dy="22" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Warm Studio Canvas -->
+  <rect width="1200" height="700" fill="#111112"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#18181a" stroke="#2e2e32" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#form-grid-dark)"/>
+
+  <!-- Physical Leather-Bound Ledger Book (Open Flat) -->
+  <g filter="url(#shadow-ledger-dark)" transform="translate(200, 100)">
+    <!-- Heavy Leather Binder Outer Wrap (Deep Saddle Brown) -->
+    <rect width="800" height="490" rx="18" fill="#1c1614" stroke="#362a24" stroke-width="3"/>
+
+    <!-- Left & Right Paper Pages (Off-white / Warm Gray) -->
+    <!-- Left Page -->
+    <rect x="25" y="20" width="365" height="450" rx="6" fill="#242220" stroke="#3a3632" stroke-width="1.5"/>
+    <!-- Right Page -->
+    <rect x="410" y="20" width="365" height="450" rx="6" fill="#242220" stroke="#3a3632" stroke-width="1.5"/>
+
+    <!-- Center Stitched Spine & Shadow Crease -->
+    <rect x="390" y="14" width="20" height="462" rx="3" fill="#14100e"/>
+    <!-- Thread Stitching Marks down the spine -->
+    <path d="M 395 40 H 405 M 395 80 H 405 M 395 120 H 405 M 395 160 H 405 M 395 200 H 405 M 395 240 H 405 M 395 280 H 405 M 395 320 H 405 M 395 360 H 405 M 395 400 H 405 M 395 440 H 405" stroke="#ff9b78" stroke-width="2.5"/>
+
+    <!-- Left Page Form Fields Schema -->
+    <g transform="translate(55, 50)">
+      <!-- Section Title Rule -->
+      <rect x="0" y="10" width="140" height="12" rx="3" fill="#ff9b78"/>
+      <rect x="0" y="32" width="220" height="6" rx="2" fill="#55545f"/>
+      <line x1="0" y1="52" x2="305" y2="52" stroke="#36322e" stroke-width="1.5"/>
+
+      <!-- Input Field 1: Text Field -->
+      <g transform="translate(0, 75)">
+        <rect x="0" y="0" width="100" height="8" rx="2" fill="#bbb7b1"/>
+        <rect x="0" y="16" width="305" height="38" rx="4" fill="#1c1a18" stroke="#3e3a34" stroke-width="1.5"/>
+        <rect x="14" y="28" width="120" height="12" rx="2" fill="#ff9b78" fill-opacity="0.3"/>
+        <line x1="140" y1="24" x2="140" y2="44" stroke="#ff9b78" stroke-width="2"/>
+      </g>
+
+      <!-- Input Field 2: Dropdown Select -->
+      <g transform="translate(0, 150)">
+        <rect x="0" y="0" width="120" height="8" rx="2" fill="#bbb7b1"/>
+        <rect x="0" y="16" width="305" height="38" rx="4" fill="#1c1a18" stroke="#3e3a34" stroke-width="1.5"/>
+        <rect x="14" y="28" width="90" height="12" rx="2" fill="#888278"/>
+        <!-- Chevron arrow -->
+        <path d="M 275 30 L 285 40 L 295 30" stroke="#ff9b78" stroke-width="2" fill="none"/>
+      </g>
+
+      <!-- Input Field 3: Checkbox / Radio Group -->
+      <g transform="translate(0, 230)">
+        <rect x="0" y="0" width="90" height="8" rx="2" fill="#bbb7b1"/>
+        <!-- Checkbox 1 (Checked) -->
+        <rect x="0" y="18" width="22" height="22" rx="4" fill="#ff9b78"/>
+        <polyline points="5,29 9,34 17,23" stroke="#1c1614" stroke-width="2.5" fill="none"/>
+        <rect x="34" y="24" width="140" height="10" rx="2" fill="#f8f7f5"/>
+
+        <!-- Checkbox 2 (Unchecked) -->
+        <rect x="0" y="52" width="22" height="22" rx="4" fill="#1c1a18" stroke="#3e3a34" stroke-width="1.5"/>
+        <rect x="34" y="58" width="110" height="10" rx="2" fill="#55545f"/>
+      </g>
+    </g>
+
+    <!-- Right Page Form Validation & Status Stamp -->
+    <g transform="translate(440, 50)">
+      <rect x="0" y="10" width="160" height="12" rx="3" fill="#f8f7f5"/>
+      <rect x="0" y="32" width="180" height="6" rx="2" fill="#55545f"/>
+      <line x1="0" y1="52" x2="305" y2="52" stroke="#36322e" stroke-width="1.5"/>
+
+      <!-- Toggle Switch Field (Reactive State) -->
+      <g transform="translate(0, 80)">
+        <rect x="0" y="0" width="130" height="8" rx="2" fill="#bbb7b1"/>
+        <!-- Physical Switch Track -->
+        <rect x="0" y="18" width="60" height="30" rx="15" fill="#ff9b78"/>
+        <!-- Switch Thumb -->
+        <circle cx="44" cy="33" r="11" fill="#f8f7f5"/>
+        <rect x="76" y="26" width="140" height="12" rx="2" fill="#f8f7f5"/>
+      </g>
+
+      <!-- Formal Validation Stamp Seal (Approved Status) -->
+      <g transform="translate(60, 210) rotate(-12)">
+        <rect width="180" height="90" rx="8" fill="#1c1614" stroke="#ff9b78" stroke-width="3" stroke-dasharray="6 3"/>
+        <rect x="6" y="6" width="168" height="78" rx="5" fill="#ff9b78" fill-opacity="0.1" stroke="#ff9b78" stroke-width="1"/>
+        <circle cx="40" cy="51" r="18" fill="#ff9b78"/>
+        <polyline points="32,51 38,57 48,44" stroke="#1c1614" stroke-width="3" fill="none"/>
+        <rect x="70" y="36" width="85" height="12" rx="2" fill="#ff9b78"/>
+        <rect x="70" y="56" width="60" height="8" rx="2" fill="#f8f7f5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Physical Knurled Brass Mechanical Drafting Pencil (Resting across the book) -->
+  <g filter="url(#shadow-pencil-dark)" transform="translate(740, 160) rotate(26)">
+    <!-- Slender Hexagonal Brass Barrel -->
+    <rect x="-8" y="0" width="16" height="420" rx="3" fill="#3a3228" stroke="#5a4e3e" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0" y2="420" stroke="#ff9b78" stroke-width="2"/>
+
+    <!-- Knurled Metal Grip Section -->
+    <rect x="-9" y="300" width="18" height="70" rx="2" fill="#ff9b78" stroke="#1c1614" stroke-width="1"/>
+    <line x1="-9" y1="315" x2="9" y2="315" stroke="#1c1614" stroke-width="1"/>
+    <line x1="-9" y1="330" x2="9" y2="330" stroke="#1c1614" stroke-width="1"/>
+    <line x1="-9" y1="345" x2="9" y2="345" stroke="#1c1614" stroke-width="1"/>
+    <line x1="-9" y1="360" x2="9" y2="360" stroke="#1c1614" stroke-width="1"/>
+
+    <!-- Steel Cone & Graphite Lead Tip -->
+    <polygon points="-8,370 8,370 0,420" fill="#bbb7b1" stroke="#55545f" stroke-width="1"/>
+    <line x1="0" y1="420" x2="0" y2="435" stroke="#111112" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Brass Push Button Cap at Rear -->
+    <rect x="-6" y="-20" width="12" height="20" rx="2" fill="#ff9b78" stroke="#1c1614" stroke-width="1"/>
+    <!-- Pocket Clip -->
+    <rect x="7" y="20" width="5" height="70" rx="2.5" fill="#f8f7f5"/>
+  </g>
 </svg>

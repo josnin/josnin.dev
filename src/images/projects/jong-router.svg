@@ -1,7 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#111713"/>
-<path d="M80 568H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M420 366h166m0 0-75-75m75 75-75 75M586 366h90m0 0-60-60m60 60-60 60M676 366h104" fill="none" stroke="#516457" stroke-width="5"/><circle cx="420" cy="366" r="29" fill="#72d69c"/><circle cx="586" cy="366" r="20" fill="#26382c" stroke="#516457" stroke-width="3"/><circle cx="676" cy="366" r="16" fill="#1b241e" stroke="#516457" stroke-width="3"/><path d="M780 331v70" stroke="#72d69c" stroke-width="8"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#72d69c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-jong-router desc-jong-router">
+  <title id="title-jong-router">jong-router — Navigational Compass &amp; Route Selector</title>
+  <desc id="desc-jong-router">Tangible editorial illustration of a polished brass navigational compass and mechanical track switch lever resting on a folded route chart.</desc>
+
+  <defs>
+    <pattern id="router-grid-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#242426" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-compass-dark" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="shadow-lever-dark" x="-20%" y="-20%" width="140%" height="150%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="12" dy="20" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Warm Studio Canvas -->
+  <rect width="1200" height="700" fill="#111112"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#18181a" stroke="#2e2e32" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#router-grid-dark)"/>
+
+  <!-- Folded Navigational Route Chart Paper (Substrate) -->
+  <g filter="url(#shadow-compass-dark)" transform="translate(180, 100)">
+    <rect width="840" height="480" rx="12" fill="#1b1c20" stroke="#32343c" stroke-width="2"/>
+    
+    <!-- Fold Crease in the Paper -->
+    <line x1="420" y1="0" x2="420" y2="480" stroke="#262830" stroke-width="2"/>
+
+    <!-- Navigational Rhumb Lines / Route Tracks -->
+    <path d="M 120 400 Q 280 340 380 240 T 720 160" stroke="#3e4250" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+    <path d="M 380 240 Q 520 280 740 380" stroke="#ff9b78" stroke-width="3" fill="none"/>
+    
+    <!-- Waypoint Harbors / Route Terminals -->
+    <circle cx="120" cy="400" r="8" fill="#3e4250"/>
+    <circle cx="380" cy="240" r="10" fill="#ff9b78"/>
+    <circle cx="380" cy="240" r="4" fill="#f8f7f5"/>
+    <circle cx="720" cy="160" r="8" fill="#3e4250"/>
+    <circle cx="740" cy="380" r="12" fill="#ff9b78" fill-opacity="0.2" stroke="#ff9b78" stroke-width="2"/>
+    <circle cx="740" cy="380" r="6" fill="#ff9b78"/>
+
+    <!-- Marine Compass Rose / Degree Markings on Chart -->
+    <g transform="translate(380, 240)">
+      <circle cx="0" cy="0" r="140" stroke="#2a2c34" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="0" cy="0" r="100" stroke="#ff9b78" stroke-width="1" stroke-opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- Heavy Polished Brass Navigational Pocket Compass (Left Focal Point) -->
+  <g filter="url(#shadow-compass-dark)" transform="translate(420, 320)">
+    <!-- Outer Heavy Brass Casing -->
+    <circle cx="0" cy="0" r="130" fill="#2a241e" stroke="#5a4c3e" stroke-width="4"/>
+    <circle cx="0" cy="0" r="118" fill="#1a1816" stroke="#44382c" stroke-width="2"/>
+
+    <!-- Engraved Degree Dial Ring (360 Ticks) -->
+    <circle cx="0" cy="0" r="104" fill="#221e1a" stroke="#5a4c3e" stroke-width="1.5"/>
+    <path d="M 0 -104 V -92 M 0 104 V 92 M -104 0 H -92 M 104 0 H 92 M 73 -73 L 64 -64 M -73 73 L -64 64 M -73 -73 L -64 -64 M 73 73 L 64 64" stroke="#ff9b78" stroke-width="2"/>
+
+    <!-- Cardinal Direction Indices -->
+    <polygon points="0,-90 -6,-72 6,-72" fill="#ff9b78"/>
+    <polygon points="0,90 -5,76 5,76" fill="#887c70"/>
+    <polygon points="90,0 76,-5 76,5" fill="#887c70"/>
+    <polygon points="-90,0 -76,-5 -76,5" fill="#887c70"/>
+
+    <!-- Precision Magnetic Needle Pivoted on Center -->
+    <g transform="rotate(38)">
+      <!-- North Pointer (Bold Coral Arrow) -->
+      <polygon points="0,0 -10,-12 0,-84 10,-12" fill="#ff9b78" stroke="#f8f7f5" stroke-width="1"/>
+      <!-- South Pointer (Steel Counter-Weight) -->
+      <polygon points="0,0 -10,12 0,84 10,12" fill="#443c34" stroke="#665c52" stroke-width="1"/>
+      <!-- Brass Central Cap & Gem Pivot -->
+      <circle cx="0" cy="0" r="14" fill="#ff9b78" stroke="#f8f7f5" stroke-width="2"/>
+      <circle cx="0" cy="0" r="5" fill="#1a1816"/>
+    </g>
+
+    <!-- Top Bezel Mounting Ring -->
+    <path d="M -20 -130 C -20 -155, 20 -155, 20 -130" stroke="#5a4c3e" stroke-width="5" fill="none"/>
+  </g>
+
+  <!-- Mechanical Brass Railway Track Switch Lever (Right Focal Point) -->
+  <g filter="url(#shadow-lever-dark)" transform="translate(820, 260)">
+    <!-- Heavy Cast Baseplate -->
+    <rect x="-40" y="100" width="80" height="90" rx="8" fill="#2c2826" stroke="#4a423e" stroke-width="2"/>
+    <circle cx="-20" cy="170" r="4" fill="#ff9b78"/>
+    <circle cx="20" cy="170" r="4" fill="#ff9b78"/>
+
+    <!-- Mechanical Quadrant Sector Arc with Detent Notches -->
+    <path d="M -50 110 A 120 120 0 0 1 50 110" stroke="#ff9b78" stroke-width="6" fill="none"/>
+    <rect x="-8" y="44" width="16" height="12" rx="2" fill="#ff9b78"/>
+
+    <!-- Slender Steel & Brass Lever Arm (Angled along the switched route) -->
+    <g transform="rotate(24)">
+      <line x1="0" y1="120" x2="0" y2="-120" stroke="#e0deda" stroke-width="8" stroke-linecap="round"/>
+      <line x1="0" y1="120" x2="0" y2="-120" stroke="#ff9b78" stroke-width="3" stroke-linecap="round"/>
+      <!-- Counterweight Ball Grip Handle at Top -->
+      <circle cx="0" cy="-120" r="22" fill="#ff9b78" stroke="#f8f7f5" stroke-width="2"/>
+      <circle cx="0" cy="-120" r="8" fill="#a33f2d"/>
+    </g>
+  </g>
 </svg>

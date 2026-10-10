@@ -2,10 +2,19 @@
 layout: layouts/base.njk
 ---
 <article class="post-page">
-  <a class="back-link" href="/blog/">← All posts</a>
-  <h1>{{ title }}</h1>
-  <p class="post-deck">{{ description }}</p>
-  <p class="eyebrow post-meta"><span>{{ tags | join(' / ') | upper }}</span><span aria-hidden="true">/</span><time datetime="{{ date | dateIso }}">{{ date | dateDisplay }}</time></p>
+  <header class="post-header">
+    <a class="back-link" href="/blog/">← Back to field notes</a>
+    <p class="eyebrow post-meta"><span>Field notes</span><span aria-hidden="true">/</span><time datetime="{{ date | dateIso }}">{{ date | dateDisplay }}</time></p>
+    <h1>{{ title }}</h1>
+    <p class="post-deck">{{ description }}</p>
+  </header>
   {% if image %}<img class="post-cover" src="{{ image }}" data-light-src="{{ image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" decoding="async" />{% endif %}
-  <div class="markdown-content">{{ content | safe }}</div>
+  <div class="post-reading-layout">
+    <aside class="post-sidebar" aria-label="Article details">
+      <p class="eyebrow">Filed under</p>
+      <ul>{% for tag in tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+      <a class="post-sidebar-link" href="/blog/">All articles <span aria-hidden="true">↗</span></a>
+    </aside>
+    <div class="markdown-content">{{ content | safe }}</div>
+  </div>
 </article>

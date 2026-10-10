@@ -1,7 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#f1f3ef"/>
-<path d="M80 568H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M410 271h116v116H410zM548 271h116v116H548zM686 271h116v116H686zM479 409h116v116H479zM617 409h116v116H617z" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/><path d="M410 271h116v30H410zM686 271h116v30H686zM479 409h116v30H479z" fill="#087f5b"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#087f5b" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-pyjan-plugins-light desc-pyjan-plugins-light">
+  <title id="title-pyjan-plugins-light">pyjan26-plugins — Modular Dovetail Extension Rig (Light Mode)</title>
+  <desc id="desc-pyjan-plugins-light">Tangible editorial illustration of an artisan's hardwood dovetail joinery block with interchangeable brass module heads and locking pins.</desc>
+
+  <defs>
+    <pattern id="plugin-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#e0deda" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-block-light" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#363432" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-module-light" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="8" dy="16" stdDeviation="14" flood-color="#363432" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Warm Paper Studio Canvas -->
+  <rect width="1200" height="700" fill="#fbfbfa"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#f4f3f0" stroke="#dcd9d4" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#plugin-grid-light)"/>
+
+  <!-- Core Hardwood Master Block (Center Hub) -->
+  <g filter="url(#shadow-block-light)" transform="translate(360, 150)">
+    <rect width="480" height="380" rx="16" fill="#ebdcd0" stroke="#caa890" stroke-width="3"/>
+    <rect x="16" y="16" width="448" height="348" rx="10" fill="#dfcbbe" stroke="#be987c" stroke-width="2"/>
+
+    <!-- Left Dovetail Slot (Engaged) -->
+    <path d="M 16 110 L 70 125 L 70 245 L 16 260 Z" fill="#caa890" stroke="#a33f2d" stroke-width="2"/>
+    <line x1="70" y1="185" x2="16" y2="185" stroke="#a33f2d" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+    <!-- Right Dovetail Slot (Open) -->
+    <path d="M 464 110 L 410 125 L 410 245 L 464 260 Z" fill="#caa890" stroke="#be987c" stroke-width="2"/>
+
+    <!-- Central Engine Core Medallion -->
+    <circle cx="240" cy="185" r="95" fill="#fcf8f4" stroke="#caa890" stroke-width="2"/>
+    <circle cx="240" cy="185" r="75" fill="#ffffff" stroke="#a33f2d" stroke-width="2"/>
+    <circle cx="240" cy="185" r="30" fill="#f4e8e4" stroke="#a33f2d" stroke-width="2"/>
+    <circle cx="240" cy="185" r="10" fill="#a33f2d"/>
+
+    <!-- Fastening Bolt Heads -->
+    <circle cx="240" cy="65" r="12" fill="#d5c8be" stroke="#be987c" stroke-width="2"/>
+    <circle cx="240" cy="65" r="4" fill="#a33f2d"/>
+    <circle cx="240" cy="305" r="12" fill="#d5c8be" stroke="#be987c" stroke-width="2"/>
+    <circle cx="240" cy="305" r="4" fill="#a33f2d"/>
+  </g>
+
+  <!-- Left Modular Plugin Unit (Fully Docked & Locked) -->
+  <g filter="url(#shadow-module-light)" transform="translate(190, 220)">
+    <rect width="210" height="240" rx="10" fill="#f7eee7" stroke="#a33f2d" stroke-width="2.5"/>
+    <rect x="12" y="12" width="186" height="216" rx="6" fill="#ffffff" stroke="#caa890" stroke-width="1.5"/>
+
+    <!-- Dovetail Tenon Key -->
+    <path d="M 210 50 L 250 62 L 250 178 L 210 190 Z" fill="#a33f2d" stroke="#ffffff" stroke-width="1.5"/>
+
+    <!-- Module Functional Mechanism -->
+    <circle cx="105" cy="120" r="54" fill="#f4e8e4" stroke="#a33f2d" stroke-width="2"/>
+    <circle cx="105" cy="120" r="34" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="105" cy="120" r="10" fill="#ffffff"/>
+    <line x1="105" y1="62" x2="105" y2="72" stroke="#a33f2d" stroke-width="3"/>
+    <line x1="105" y1="168" x2="105" y2="178" stroke="#a33f2d" stroke-width="3"/>
+    <line x1="47" y1="120" x2="57" y2="120" stroke="#a33f2d" stroke-width="3"/>
+    <line x1="153" y1="120" x2="163" y2="120" stroke="#a33f2d" stroke-width="3"/>
+
+    <!-- Knurled Locking Thumbscrew Pin -->
+    <rect x="90" y="-20" width="30" height="24" rx="4" fill="#a33f2d" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="105" cy="-8" r="4" fill="#ffffff"/>
+  </g>
+
+  <!-- Right Modular Plugin Unit -->
+  <g filter="url(#shadow-module-light)" transform="translate(850, 190) rotate(8)">
+    <rect width="210" height="240" rx="10" fill="#f4ede6" stroke="#caa890" stroke-width="2"/>
+    <rect x="12" y="12" width="186" height="216" rx="6" fill="#ffffff" stroke="#dcd9d4" stroke-width="1.5"/>
+
+    <!-- Dovetail Tenon Key -->
+    <path d="M 0 50 L -40 62 L -40 178 L 0 190 Z" fill="#a33f2d" fill-opacity="0.6" stroke="#a33f2d" stroke-width="2"/>
+
+    <!-- Sensor Gauge -->
+    <rect x="40" y="50" width="130" height="130" rx="8" fill="#fbfbfa" stroke="#a33f2d" stroke-width="1.5"/>
+    <line x1="55" y1="90" x2="155" y2="90" stroke="#a33f2d" stroke-width="2"/>
+    <line x1="55" y1="115" x2="135" y2="115" stroke="#625e5a" stroke-width="2"/>
+    <line x1="55" y1="140" x2="115" y2="140" stroke="#94908b" stroke-width="2"/>
+    <circle cx="145" cy="140" r="6" fill="#a33f2d"/>
+
+    <rect x="90" y="-20" width="30" height="24" rx="4" fill="#be987c" stroke="#ffffff" stroke-width="1.5"/>
+  </g>
 </svg>

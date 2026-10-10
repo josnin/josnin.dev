@@ -1,8 +1,8 @@
-{% macro projectStatus(project) %}<span class="project-status{% if project.data.readiness == 'production-ready' %} is-ready{% endif %}"><i aria-hidden="true"></i>{{ 'Production ready' if project.data.readiness == 'production-ready' else 'Personal exploration' }}</span>{% endmacro %}
-{% macro projectAction(project) %}{% if project.data.repo %}<a class="project-repo" href="{{ project.data.repo }}" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>{% else %}<span class="project-repo is-unavailable">Repository link not configured</span>{% endif %}{% endmacro %}
-{% macro projectSection(projects, category, number, title, description, compact=false) %}
+{% macro projectStatus(project) %}<span class="project-status{% if project.data.readiness == 'production-ready' %} is-ready{% endif %}"><i aria-hidden="true"></i>{{ 'Production ready' if project.data.readiness == 'production-ready' else 'Lab experiment' }}</span>{% endmacro %}
+{% macro projectAction(project) %}{% if project.data.repo %}<a class="project-repo" href="{{ project.data.repo }}" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>{% endif %}{% endmacro %}
+{% macro projectSection(projects, category, number, title, description, presentation='directory') %}
 {% set sectionProjects = projects | projectCategory(category) %}
-<section class="project-section{% if compact %} compact-section{% endif %}" aria-labelledby="{{ category }}-heading" id="{{ category }}">
+<section class="project-section project-section--{{ presentation }}" aria-labelledby="{{ category }}-heading" id="{{ category }}">
   <div class="section-heading">
     <div><p class="eyebrow"><span>{{ number }}</span> / {{ title | upper }}</p><h2 id="{{ category }}-heading">{{ title }}</h2></div>
     {% if description %}<p class="section-description">{{ description }}</p>{% endif %}

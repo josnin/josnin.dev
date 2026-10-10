@@ -1,7 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#111713"/>
-<path d="M80 568H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M410 271h116v116H410zM548 271h116v116H548zM686 271h116v116H686zM479 409h116v116H479zM617 409h116v116H617z" fill="#1b241e" stroke="#516457" stroke-width="3"/><path d="M410 271h116v30H410zM686 271h116v30H686zM479 409h116v30H479z" fill="#72d69c"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#72d69c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-pyjan-plugins desc-pyjan-plugins">
+  <title id="title-pyjan-plugins">pyjan26-plugins — Modular Dovetail Extension Rig</title>
+  <desc id="desc-pyjan-plugins">Tangible editorial illustration of an artisan's hardwood dovetail joinery block with interchangeable brass module heads and locking pins.</desc>
+
+  <defs>
+    <pattern id="plugin-grid-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#242426" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-block-dark" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="shadow-module-dark" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="8" dy="20" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Warm Studio Canvas -->
+  <rect width="1200" height="700" fill="#111112"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#18181a" stroke="#2e2e32" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#plugin-grid-dark)"/>
+
+  <!-- Core Hardwood Master Block (Center Hub) -->
+  <g filter="url(#shadow-block-dark)" transform="translate(360, 150)">
+    <!-- Main Solid Carved Timber Body -->
+    <rect width="480" height="380" rx="16" fill="#241e1b" stroke="#3e3430" stroke-width="3"/>
+    <rect x="16" y="16" width="448" height="348" rx="10" fill="#1c1614" stroke="#302824" stroke-width="2"/>
+
+    <!-- Precision Machined Dovetail Mortise Slots (Left & Right Flanks) -->
+    <!-- Left Dovetail Slot (Engaged with module) -->
+    <path d="M 16 110 L 70 125 L 70 245 L 16 260 Z" fill="#120e0c" stroke="#ff9b78" stroke-width="2"/>
+    <line x1="70" y1="185" x2="16" y2="185" stroke="#ff9b78" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+    <!-- Right Dovetail Slot (Open receiver slot) -->
+    <path d="M 464 110 L 410 125 L 410 245 L 464 260 Z" fill="#120e0c" stroke="#4a3e38" stroke-width="2"/>
+
+    <!-- Central Engine Core Medallion (Pyjan26 Core Connection) -->
+    <circle cx="240" cy="185" r="95" fill="#28221e" stroke="#483c34" stroke-width="2"/>
+    <circle cx="240" cy="185" r="75" fill="#1e1814" stroke="#ff9b78" stroke-width="2"/>
+    <circle cx="240" cy="185" r="30" fill="#ff9b78" fill-opacity="0.2" stroke="#ff9b78" stroke-width="2"/>
+    <circle cx="240" cy="185" r="10" fill="#ff9b78"/>
+
+    <!-- Fastening Bolt Heads & Knurled Clamp Collars -->
+    <circle cx="240" cy="65" r="12" fill="#3a3028" stroke="#5a4c40" stroke-width="2"/>
+    <circle cx="240" cy="65" r="4" fill="#ff9b78"/>
+    <circle cx="240" cy="305" r="12" fill="#3a3028" stroke="#5a4c40" stroke-width="2"/>
+    <circle cx="240" cy="305" r="4" fill="#ff9b78"/>
+  </g>
+
+  <!-- Left Modular Plugin Unit (Fully Docked & Locked) -->
+  <g filter="url(#shadow-module-dark)" transform="translate(190, 220)">
+    <!-- Module Body (Cast Brass & Hardwood) -->
+    <rect width="210" height="240" rx="10" fill="#322822" stroke="#ff9b78" stroke-width="2.5"/>
+    <rect x="12" y="12" width="186" height="216" rx="6" fill="#241c16" stroke="#4c3c32" stroke-width="1.5"/>
+
+    <!-- Dovetail Tenon Key extending into the core -->
+    <path d="M 210 50 L 250 62 L 250 178 L 210 190 Z" fill="#ff9b78" stroke="#f8f7f5" stroke-width="1.5"/>
+
+    <!-- Module Functional Mechanism: Rotary Index Wheel -->
+    <circle cx="105" cy="120" r="54" fill="#ff9b78" fill-opacity="0.2" stroke="#ff9b78" stroke-width="2"/>
+    <circle cx="105" cy="120" r="34" fill="#ff9b78" stroke="#f8f7f5" stroke-width="2"/>
+    <circle cx="105" cy="120" r="10" fill="#1c1614"/>
+    <!-- Cog notches around perimeter -->
+    <line x1="105" y1="62" x2="105" y2="72" stroke="#ff9b78" stroke-width="3"/>
+    <line x1="105" y1="168" x2="105" y2="178" stroke="#ff9b78" stroke-width="3"/>
+    <line x1="47" y1="120" x2="57" y2="120" stroke="#ff9b78" stroke-width="3"/>
+    <line x1="153" y1="120" x2="163" y2="120" stroke="#ff9b78" stroke-width="3"/>
+
+    <!-- Knurled Brass Locking Thumbscrew Pin at Top -->
+    <rect x="90" y="-20" width="30" height="24" rx="4" fill="#ff9b78" stroke="#1c1614" stroke-width="1.5"/>
+    <circle cx="105" cy="-8" r="4" fill="#1c1614"/>
+  </g>
+
+  <!-- Right Modular Plugin Unit (Sliding into place with guide alignment) -->
+  <g filter="url(#shadow-module-dark)" transform="translate(850, 190) rotate(8)">
+    <rect width="210" height="240" rx="10" fill="#2a221d" stroke="#524238" stroke-width="2"/>
+    <rect x="12" y="12" width="186" height="216" rx="6" fill="#1e1814" stroke="#3c3028" stroke-width="1.5"/>
+
+    <!-- Dovetail Tenon Key (Facing Left towards slot) -->
+    <path d="M 0 50 L -40 62 L -40 178 L 0 190 Z" fill="#ff9b78" fill-opacity="0.6" stroke="#ff9b78" stroke-width="2"/>
+
+    <!-- Sensor Gauge / Analytical Aperture -->
+    <rect x="40" y="50" width="130" height="130" rx="8" fill="#14100d" stroke="#ff9b78" stroke-width="1.5"/>
+    <line x1="55" y1="90" x2="155" y2="90" stroke="#ff9b78" stroke-width="2"/>
+    <line x1="55" y1="115" x2="135" y2="115" stroke="#bbb7b1" stroke-width="2"/>
+    <line x1="55" y1="140" x2="115" y2="140" stroke="#555457" stroke-width="2"/>
+    <circle cx="145" cy="140" r="6" fill="#ff9b78"/>
+
+    <!-- Knurled Locking Pin at Top -->
+    <rect x="90" y="-20" width="30" height="24" rx="4" fill="#4a3e36" stroke="#1c1614" stroke-width="1.5"/>
+  </g>
 </svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" width="320" height="380" fill="none" role="img" aria-labelledby="collage-title-light collage-desc-light">
+  <title id="collage-title-light">Engineering Craftsman Collage Badge (Light Mode)</title>
+  <desc id="collage-desc-light">Tactile mixed-media sticker badge combining the Josnin.Dev hallmark, architectural blueprint fragment, and precision drafting scalpel.</desc>
+
+  <defs>
+    <!-- Multi-Stage Realistic Sticker Drop Shadow -->
+    <filter id="sticker-shadow-light" x="-20%" y="-20%" width="145%" height="150%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#363432" flood-opacity="0.14"/>
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#363432" flood-opacity="0.18"/>
+    </filter>
+
+    <pattern id="collage-grid-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#d2e2ec" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="diecut-shape-light">
+      <path d="M 45 35 
+               C 60 15, 120 18, 145 10 
+               C 175 0, 240 12, 275 35 
+               C 305 55, 315 110, 310 150 
+               C 305 190, 318 240, 295 285 
+               C 275 325, 255 355, 215 368 
+               C 175 380, 105 372, 70 355 
+               C 35 338, 12 300, 10 250 
+               C 8 200, 18 150, 15 105 
+               C 12 65, 30 50, 45 35 Z"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#sticker-shadow-light)">
+    <!-- Thick Die-Cut White Vinyl Sticker Border -->
+    <path d="M 45 35 
+             C 60 15, 120 18, 145 10 
+             C 175 0, 240 12, 275 35 
+             C 305 55, 315 110, 310 150 
+             C 305 190, 318 240, 295 285 
+             C 275 325, 255 355, 215 368 
+             C 175 380, 105 372, 70 355 
+             C 35 338, 12 300, 10 250 
+             C 8 200, 18 150, 15 105 
+             C 12 65, 30 50, 45 35 Z" 
+          fill="#ffffff" 
+          stroke="#dcd9d4" 
+          stroke-width="3"/>
+
+    <g clip-path="url(#diecut-shape-light)">
+      <!-- Layer 1: Architectural Blueprint Base -->
+      <rect x="0" y="0" width="320" height="220" fill="#eaf2f8"/>
+      <rect x="0" y="0" width="320" height="220" fill="url(#collage-grid-light)"/>
+
+      <circle cx="160" cy="90" r="75" stroke="#a8c4d8" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+      <circle cx="160" cy="90" r="45" stroke="#a33f2d" stroke-width="1.5" fill="none"/>
+      <line x1="85" y1="90" x2="235" y2="90" stroke="#a8c4d8" stroke-width="1.5"/>
+      <line x1="160" y1="15" x2="160" y2="165" stroke="#a8c4d8" stroke-width="1.5"/>
+      <path d="M 115 135 L 205 45" stroke="#a33f2d" stroke-width="2"/>
+
+      <!-- Technical Registration Stamp -->
+      <g transform="translate(195, 25) rotate(12)">
+        <rect width="78" height="34" rx="4" fill="#a33f2d" stroke="#ffffff" stroke-width="1.5"/>
+        <text x="39" y="16" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle">SPEC.01</text>
+        <text x="39" y="27" font-family="ui-monospace, monospace" font-size="8" fill="#ffffff" text-anchor="middle">SCALPELJS</text>
+      </g>
+
+      <!-- Layer 2: Ripped Kraft Paper -->
+      <g transform="translate(0, 120)">
+        <path d="M 0 55 Q 40 45, 80 60 T 160 50 T 240 65 T 320 45 L 320 280 L 0 280 Z" fill="#dfcbbe"/>
+        <path d="M 0 55 Q 40 45, 80 60 T 160 50 T 240 65 T 320 45" stroke="#a33f2d" stroke-width="2.5" fill="none"/>
+
+        <circle cx="50" cy="110" r="3" fill="#a33f2d" fill-opacity="0.3"/>
+        <circle cx="70" cy="110" r="3" fill="#a33f2d" fill-opacity="0.3"/>
+        <circle cx="90" cy="110" r="3" fill="#a33f2d" fill-opacity="0.3"/>
+        <circle cx="50" cy="130" r="3" fill="#a33f2d" fill-opacity="0.3"/>
+        <circle cx="70" cy="130" r="3" fill="#a33f2d" fill-opacity="0.3"/>
+        <circle cx="90" cy="130" r="3" fill="#a33f2d" fill-opacity="0.3"/>
+      </g>
+
+      <!-- Layer 3: Central Monolithic Hallmark Emblem -->
+      <g transform="translate(95, 125)">
+        <rect width="130" height="130" rx="28" fill="#ffffff" stroke="#caa890" stroke-width="2.5"/>
+        <rect x="8" y="8" width="114" height="114" rx="20" fill="#fcf8f5" stroke="#dfcbbe" stroke-width="1.5"/>
+
+        <g transform="translate(9, 9)">
+          <path d="M 44 24 V 70 A 18 18 0 0 1 8 70 V 52 H 20 V 70 A 6 6 0 0 0 32 70 V 24 Z" fill="#191817"/>
+          <path d="M 52 24 H 72 A 32 32 0 0 1 72 88 H 52 Z M 64 36 V 76 H 72 A 20 20 0 0 0 72 36 Z" fill-rule="evenodd" fill="#191817"/>
+          <circle cx="74" cy="56" r="6.5" fill="#a33f2d"/>
+        </g>
+      </g>
+
+      <!-- Layer 4: Precision Surgical Scalpel Blade -->
+      <g transform="translate(45, 40) rotate(-34)">
+        <path d="M 10 -40 L 22 -40 L 20 120 L 8 120 Z" fill="#7a7672" stroke="#4a4744" stroke-width="1.5"/>
+        <line x1="10" y1="0" x2="20" y2="0" stroke="#a33f2d" stroke-width="1.5"/>
+        <line x1="10" y1="20" x2="20" y2="20" stroke="#a33f2d" stroke-width="1.5"/>
+        <line x1="10" y1="40" x2="20" y2="40" stroke="#a33f2d" stroke-width="1.5"/>
+
+        <path d="M 12 120 L 20 120 L 20 180 Q 20 230 10 255 L 6 245 L 8 160 Z" fill="#e8e6e3" stroke="#363432" stroke-width="1.5"/>
+        <path d="M 20 180 Q 20 230 10 255" stroke="#191817" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="10" cy="255" r="3.5" fill="#a33f2d"/>
+      </g>
+
+      <!-- Layer 5: Diagonal Hazard / Drafting Tape Strip -->
+      <g transform="translate(30, 310) rotate(-4)">
+        <rect width="260" height="36" rx="4" fill="#ffffff" stroke="#a33f2d" stroke-width="1.5"/>
+        <polygon points="20,0 35,0 15,36 0,36" fill="#a33f2d"/>
+        <polygon points="50,0 65,0 45,36 30,36" fill="#a33f2d"/>
+        <polygon points="80,0 95,0 75,36 60,36" fill="#a33f2d"/>
+        <polygon points="110,0 125,0 105,36 90,36" fill="#a33f2d"/>
+        <polygon points="140,0 155,0 135,36 120,36" fill="#a33f2d"/>
+        <polygon points="170,0 185,0 165,36 150,36" fill="#a33f2d"/>
+        <polygon points="200,0 215,0 195,36 180,36" fill="#a33f2d"/>
+        <polygon points="230,0 245,0 225,36 210,36" fill="#a33f2d"/>
+      </g>
+    </g>
+  </g>
+</svg>

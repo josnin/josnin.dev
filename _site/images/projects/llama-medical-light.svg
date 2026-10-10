@@ -1,7 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#f1f3ef"/>
-<path d="M80 568H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<circle cx="600" cy="350" r="65" fill="#087f5b"/><path d="M600 285V217m65 133h95m-160 65v76m-65-141h-95M646 304l66-66m-112 158-66 66m112-162 67 67m-134-67-66 67" stroke="#8b9c90" stroke-width="5"/><circle cx="600" cy="217" r="19" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/><circle cx="760" cy="350" r="19" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/><circle cx="600" cy="491" r="19" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/><circle cx="440" cy="350" r="19" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#087f5b" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-llama-med-light desc-llama-med-light">
+  <title id="title-llama-med-light">llama-medical — Clinical Diagnostic Exploration (Light Mode)</title>
+  <desc id="desc-llama-med-light">Tangible editorial illustration of a clinical diagnostic chart with a precision stethoscope and magnifying loupe.</desc>
+
+  <defs>
+    <!-- Soft Technical Grid for Clinical Desk -->
+    <pattern id="clinic-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#e0deda" stroke-width="1"/>
+    </pattern>
+
+    <!-- Natural Soft Drop Shadows -->
+    <filter id="shadow-clipboard-light" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#363432" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-instrument-light" x="-20%" y="-20%" width="140%" height="150%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="10" dy="18" stdDeviation="14" flood-color="#363432" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Warm Paper Studio Canvas -->
+  <rect width="1200" height="700" fill="#fbfbfa"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#f4f3f0" stroke="#dcd9d4" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#clinic-grid-light)"/>
+
+  <!-- Physical Clinical Clipboard -->
+  <g filter="url(#shadow-clipboard-light)" transform="translate(330, 90)">
+    <!-- Clipboard Hardboard Backing (Warm tactile composite) -->
+    <rect width="540" height="520" rx="16" fill="#eae8e4" stroke="#d5d1cb" stroke-width="2"/>
+
+    <!-- Spring-Steel Header Clip -->
+    <g transform="translate(195, -18)">
+      <rect width="150" height="42" rx="6" fill="#dcd9d4" stroke="#b8b4ad" stroke-width="1.5"/>
+      <ellipse cx="75" cy="8" rx="16" ry="6" fill="#c8c4bf"/>
+      <rect x="40" y="24" width="70" height="8" rx="2" fill="#b0aca6"/>
+      <!-- Rivets -->
+      <circle cx="20" cy="21" r="3" fill="#625e5a"/>
+      <circle cx="130" cy="21" r="3" fill="#625e5a"/>
+    </g>
+
+    <!-- Clinical Chart Folio Paper (Bright clean sheet) -->
+    <rect x="30" y="38" width="480" height="456" rx="8" fill="#ffffff" stroke="#e4e2df" stroke-width="1.5"/>
+
+    <!-- Clinical Heading Block -->
+    <!-- Embossed Medical Cross -->
+    <g transform="translate(56, 60)">
+      <rect width="36" height="36" rx="6" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+      <path d="M 18 10 V 26 M 10 18 H 26" stroke="#a33f2d" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- Chart Header Lines -->
+    <rect x="106" y="66" width="140" height="10" rx="2" fill="#191817"/>
+    <rect x="106" y="82" width="90" height="8" rx="2" fill="#94908b"/>
+    <rect x="380" y="66" width="100" height="24" rx="4" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1"/>
+    <circle cx="396" cy="78" r="4" fill="#a33f2d"/>
+    <rect x="410" y="74" width="56" height="8" rx="2" fill="#625e5a"/>
+
+    <line x1="56" y1="112" x2="484" y2="112" stroke="#e4e2df" stroke-width="1.5"/>
+
+    <!-- Diagnostic Field & Lined Clinical Grid -->
+    <g transform="translate(56, 128)">
+      <!-- Lined Notebook Rules -->
+      <line x1="0" y1="30" x2="428" y2="30" stroke="#f1f0ee" stroke-width="1"/>
+      <line x1="0" y1="60" x2="428" y2="60" stroke="#f1f0ee" stroke-width="1"/>
+      <line x1="0" y1="90" x2="428" y2="90" stroke="#f1f0ee" stroke-width="1"/>
+      <line x1="0" y1="120" x2="428" y2="120" stroke="#f1f0ee" stroke-width="1"/>
+      <line x1="0" y1="150" x2="428" y2="150" stroke="#f1f0ee" stroke-width="1"/>
+      <line x1="0" y1="180" x2="428" y2="180" stroke="#f1f0ee" stroke-width="1"/>
+      <line x1="0" y1="210" x2="428" y2="210" stroke="#f1f0ee" stroke-width="1"/>
+      <line x1="0" y1="240" x2="428" y2="240" stroke="#f1f0ee" stroke-width="1"/>
+      <line x1="0" y1="270" x2="428" y2="270" stroke="#f1f0ee" stroke-width="1"/>
+
+      <!-- Simulated Clinical Chart Notes -->
+      <rect x="10" y="16" width="110" height="7" rx="1.5" fill="#625e5a"/>
+      <rect x="130" y="16" width="180" height="7" rx="1.5" fill="#c8c4bf"/>
+      <rect x="10" y="46" width="220" height="7" rx="1.5" fill="#c8c4bf"/>
+      <rect x="10" y="76" width="160" height="7" rx="1.5" fill="#c8c4bf"/>
+
+      <!-- Vital Rhythm Wave (ECG Heartbeat line drawn across the chart) -->
+      <path d="M 0 160 L 70 160 L 80 152 L 90 168 L 105 110 L 120 195 L 132 152 L 145 160 L 210 160 L 220 152 L 230 168 L 245 110 L 260 195 L 272 152 L 285 160 L 428 160" stroke="#a33f2d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+      <!-- Summary blocks at bottom -->
+      <rect x="10" y="224" width="140" height="8" rx="2" fill="#625e5a"/>
+      <rect x="10" y="254" width="260" height="8" rx="2" fill="#c8c4bf"/>
+      <rect x="300" y="220" width="118" height="38" rx="4" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1"/>
+      <rect x="314" y="235" width="90" height="8" rx="2" fill="#a33f2d"/>
+    </g>
+  </g>
+
+  <!-- Physical Stethoscope (Acoustic Binaural Tube Framing the Folio) -->
+  <g filter="url(#shadow-instrument-light)">
+    <!-- Heavy Flexible Tube -->
+    <path d="M 170 630 C 130 520, 160 380, 220 320 C 270 270, 310 330, 290 420 C 275 490, 220 540, 260 610" stroke="#363432" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <path d="M 170 630 C 130 520, 160 380, 220 320 C 270 270, 310 330, 290 420 C 275 490, 220 540, 260 610" stroke="#4a4744" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M 170 630 C 130 520, 160 380, 220 320 C 270 270, 310 330, 290 420 C 275 490, 220 540, 260 610" stroke="#7a7672" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+    <!-- Stainless Dual-Head Stethoscope Chest Piece / Diaphragm -->
+    <g transform="translate(260, 480)">
+      <circle cx="0" cy="0" r="52" fill="#dcd9d4" stroke="#b8b4ad" stroke-width="3"/>
+      <circle cx="0" cy="0" r="42" fill="#ffffff" stroke="#c8c4bf" stroke-width="2"/>
+      <circle cx="0" cy="0" r="28" fill="#f4e8e4" stroke="#a33f2d" stroke-width="2"/>
+      <circle cx="0" cy="0" r="10" fill="#a33f2d"/>
+    </g>
+  </g>
+
+  <!-- Precision Optical Loupe / Magnifying Glass -->
+  <g filter="url(#shadow-instrument-light)" transform="translate(680, 340)">
+    <!-- Ergonomic Turned Handle -->
+    <path d="M 90 90 L 190 190" stroke="#625e5a" stroke-width="18" stroke-linecap="round"/>
+    <path d="M 90 90 L 190 190" stroke="#a33f2d" stroke-width="4" stroke-linecap="round"/>
+    <!-- Stainless Ferrule -->
+    <line x1="82" y1="82" x2="98" y2="98" stroke="#363432" stroke-width="22" stroke-linecap="round"/>
+
+    <!-- Magnifier Lens Frame -->
+    <circle cx="0" cy="0" r="105" fill="#ffffff" fill-opacity="0.4" stroke="#7a7672" stroke-width="6"/>
+    <!-- Beveled Lens Edge -->
+    <circle cx="0" cy="0" r="96" fill="#f4e8e4" fill-opacity="0.25" stroke="#a33f2d" stroke-width="2"/>
+    
+    <!-- Magnified Optical Reflection Arc -->
+    <path d="M -70 -50 A 88 88 0 0 1 50 -70" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <path d="M -50 -30 A 70 70 0 0 1 30 -50" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+    <!-- Magnified Vital Pulse View Inside Lens -->
+    <path d="M -80 15 L -45 15 L -35 -40 L -20 60 L -5 -20 L 10 15 L 80 15" stroke="#a33f2d" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="-5" cy="-20" r="5" fill="#a33f2d"/>
+  </g>
 </svg>

@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f1f2ec" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#111713" media="(prefers-color-scheme: dark)" />
-    <meta name="description" content="{{ description or 'Josnin.Dev, Full-Stack Tech Lead building open-source frameworks, systems, and technical writing.' }}" />
-    <title>{{ title or 'Josnin.Dev — Full-Stack Tech Lead' }}</title>
+    <meta name="theme-color" content="#090b0a" />
+    <meta name="description" content="{{ description or 'Josnin.DEV is an independent engineering lab building systems and tools while exploring applied AI and AI-driven development through open-source projects.' }}" />
+    <title>{{ title or 'Josnin.DEV — Engineering Lab for Systems &amp; AI' }}</title>
+    <link rel="icon" href="/images/brand/favicon.svg" type="image/svg+xml" />
     <script>
       try {
         const theme = localStorage.getItem('site-theme');
@@ -20,21 +20,16 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-layout">
       <header class="site-header">
-        <a class="brand" href="/" aria-label="Josnin.Dev, home"><span class="brand-mark" aria-hidden="true">J<span>.</span>D</span><span class="brand-copy"><strong>Josnin.Dev</strong><span>Full-Stack Tech Lead / Engineering Notes</span></span></a>
+        <a class="brand" href="/" aria-label="Josnin.DEV, home"><img class="brand-mark" src="/images/brand/mark.svg" data-light-src="/images/brand/mark-light.svg" alt="" width="48" height="48" /><span class="brand-copy"><strong>Josnin.DEV</strong><span>Independent Engineering Lab</span></span></a>
         <span class="site-status"><i aria-hidden="true"></i>Building in the open</span>
         <nav class="primary-nav" aria-label="Primary navigation">
-          <a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Projects</a>
+          <a href="/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Projects</a>
           <a href="/blog/"{% if navSection == 'blog' %} aria-current="page"{% endif %}>Blog</a>
-          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode"><span data-theme-icon aria-hidden="true">◐</span><span data-theme-label>Theme</span></button>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode"><span data-theme-icon aria-hidden="true">☼</span><span data-theme-label>Dark</span></button>
           <a class="nav-connect" href="#connect">Connect <span aria-hidden="true">↗</span></a>
         </nav>
       </header>
       <main id="main-content" class="main-content">
-        <aside class="notice{% if page.url != '/' %} notice-compact{% endif %}" aria-label="Project notice">
-          <p class="notice-label"><span class="accent">Notice</span> / Project status</p>
-          <p>Notice: The following projects are part of my personal technical exploration to experiment with architecture and stay updated; they are not actively maintained production utilities.</p>
-          <p class="notice-detail">The ScalpelJS &amp; Reactivity Ecosystem and Pyjan26 suite are production-ready.</p>
-        </aside>
         {{ content | safe }}
       </main>
       <footer class="site-footer" id="connect">

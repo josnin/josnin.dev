@@ -1,38 +1,55 @@
 ---
-layout: layouts/page.njk
-title: Josnin.Dev — Full-Stack Tech Lead
-description: Josnin.Dev, Full-Stack Tech Lead building open-source frameworks, systems, and technical writing.
+layout: layouts/home.njk
+title: Josnin.DEV — Engineering Lab for Systems & AI
+description: Josnin.DEV is an independent engineering lab building systems and tools while exploring applied AI and AI-driven development through open-source projects.
 permalink: /index.html
 ---
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-main">
-    <p class="eyebrow">&gt; FULL-STACK TECH LEAD / OPEN SOURCE / 2026 EDITION</p>
-    <h1 class="hero-title" id="hero-title">Staying hands-on.<br /><span>Building to understand.</span></h1>
-    <p class="hero-copy">I’m a Tech Lead who builds alongside teams, exploring architecture through frameworks, tools, and systems.</p>
-    <div class="hero-tags"><span>Plain JavaScript</span><span>/</span><span>Reactive systems</span><span>/</span><span>Architecture in practice</span></div>
-    <a class="hero-cta" href="#scalpel">Explore projects <span aria-hidden="true">↓</span></a>
+<section class="home-masthead" aria-labelledby="hero-title">
+  <div class="masthead-overline">
+    <p class="eyebrow">Independent engineering lab</p>
+    <p class="masthead-edition">Josnin.DEV / 01</p>
   </div>
-  <aside class="hero-index" aria-label="Project areas">
-    <p class="eyebrow">Explore / Index</p>
-    <nav aria-label="Project areas">
-      <a href="#scalpel"><span>01</span><span>ScalpelJS ecosystem</span></a>
-      <a href="#ai"><span>02</span><span>AI exploration</span></a>
-      <a href="#static"><span>03</span><span>Static site generation</span></a>
-      <a href="#systems"><span>04</span><span>E-commerce &amp; systems</span></a>
-    </nav>
+
+  <div class="hero-headline" aria-labelledby="hero-title">
+    <h1 id="hero-title" class="hero-line-2">Building systems</h1>
+    <span class="hero-line-3">Exploring applied AI and AI-driven development through open-source projects.</span>
+  </div>
+
+  <div class="hero-bottom">
+    <div class="hero-cta-group">
+      <a class="btn-pill" href="#work">Explore work <span aria-hidden="true">↓</span></a>
+      <a class="btn-outline-pill" href="/blog/">Field notes <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <nav class="category-index" aria-label="Project categories">
+    <a href="#scalpel"><span>01</span><strong>ScalpelJS ecosystem</strong><span aria-hidden="true">↓</span></a>
+    <a href="#ai"><span>02</span><strong>AI exploration</strong><span aria-hidden="true">↓</span></a>
+    <a href="#static"><span>03</span><strong>Static site generation</strong><span aria-hidden="true">↓</span></a>
+    <a href="#systems"><span>04</span><strong>E-commerce &amp; systems</strong><span aria-hidden="true">↓</span></a>
+  </nav>
+</section>
+
+<section class="work-intro" id="work" aria-labelledby="work-title">
+  <div class="work-intro-heading">
+    <p class="eyebrow">Selected work / 01—04</p>
+    <h2 id="work-title">Ideas tested in<br /><em>practice.</em></h2>
+  </div>
+  <p>Lab projects across reactive systems, applied AI, static generation, and distributed applications.</p>
+  <aside class="project-context" aria-label="Project context">
+    <p><strong>Project context</strong> — These projects are lab experiments in systems, architecture, applied AI, and developer tooling, built to test ideas and stay hands-on; they are not actively maintained production utilities.</p>
+    <p>The ScalpelJS &amp; Reactivity Ecosystem and Pyjan26 suite are production-ready.</p>
   </aside>
 </section>
 
 {% from "components/project-section.njk" import projectSection %}
 {% from "components/post-list.njk" import postList %}
-{{ projectSection(collections.projects, 'scalpel', '01', 'ScalpelJS & Reactivity Ecosystem', 'A cohesive suite of reactive Web Component libraries built around surgical updates and plain JavaScript.') }}
-<div class="dual-grid">
-  {{ projectSection(collections.projects, 'ai', '02', 'AI Exploration', 'Experiments with local models and retrieval augmented generation.', true) }}
-  {{ projectSection(collections.projects, 'static', '03', 'Static Site Generation', 'A Python-based generator and its extensible plugin ecosystem.', true) }}
-</div>
-{{ projectSection(collections.projects, 'systems', '04', 'E-commerce & Distributed Systems', 'Application and backend explorations across commerce, APIs, and realtime messaging.') }}
+{{ projectSection(collections.projects, 'scalpel', '01', 'ScalpelJS & Reactivity Ecosystem', 'A cohesive suite of reactive Web Component libraries built around surgical updates and plain JavaScript.', 'ecosystem') }}
+{{ projectSection(collections.projects, 'ai', '02', 'AI Exploration', 'Experiments with local models and retrieval augmented generation.', 'experiment') }}
+{{ projectSection(collections.projects, 'static', '03', 'Static Site Generation', 'A Python-based generator and its extensible plugin ecosystem.', 'generator') }}
+{{ projectSection(collections.projects, 'systems', '04', 'E-commerce & Distributed Systems', 'Application and backend explorations across commerce, APIs, and realtime messaging.', 'directory') }}
 
 <section class="writing-section" aria-labelledby="writing-title">
   <div class="writing-heading"><div><p class="eyebrow">05 / FIELD NOTES</p><h2 id="writing-title">Writing &amp; Research</h2></div><a class="all-posts" href="/blog/">All posts <span aria-hidden="true">↗</span></a></div>
-  {{ postList(collections.posts) }}
+  {{ postList(collections.posts, false, 'home') }}
 </section>

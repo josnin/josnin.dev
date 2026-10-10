@@ -1,16 +1,40 @@
 ---
-layout: layouts/page.njk
-title: Writing & Research — Josnin.Dev
-description: Technical notes from Josnin.Dev on reactive frameworks, project scaffolding, and static site generation.
+layout: layouts/listing.njk
+title: Field Notes — Josnin.DEV
+description: Engineering notes on systems, architecture, reactive frameworks, project scaffolding, and static site generation.
 navSection: blog
 permalink: /blog/index.html
 ---
 {% from "components/post-list.njk" import postList %}
+{% set leadPost = collections.posts | first %}
 <section class="listing-page" aria-labelledby="blog-title">
-  <header class="publication-header">
-    <p class="eyebrow">Field notes / Writing</p>
-    <div class="publication-intro"><div><h1 id="blog-title">Writing &amp; Research</h1><p>Notes from building frameworks, tools, and production systems.</p></div><a class="all-posts" href="/">← Projects</a></div>
-    <p class="publication-count"><span>{{ collections.posts | length }}</span> articles <i aria-hidden="true"></i> Newest first</p>
+  <header class="blog-masthead">
+    <div class="blog-masthead-copy">
+      <p class="eyebrow">Field notes / Writing</p>
+      <h1 id="blog-title">Ideas from<br /><span>the work.</span></h1>
+      <p>Notes on building frameworks, tools, and production systems.</p>
+    </div>
+    <aside class="archive-index" aria-label="Publication details">
+      <span>Archive</span>
+      <strong>{{ collections.posts | length }}</strong>
+      <span>Articles / Newest first</span>
+      <a href="/">Back to projects <span aria-hidden="true">↗</span></a>
+    </aside>
   </header>
-  {{ postList(collections.posts) }}
+  {% if leadPost %}
+  <article class="lead-story" aria-labelledby="lead-story-title">
+    <div class="lead-story-copy">
+      <p class="eyebrow">Latest / {{ leadPost.date | dateDisplay }}</p>
+      <h2 id="lead-story-title"><a href="{{ leadPost.url }}">{{ leadPost.data.title }}</a></h2>
+      <p>{{ leadPost.data.description }}</p>
+      <a class="publication-action" href="{{ leadPost.url }}">Read the latest <span aria-hidden="true">↗</span></a>
+    </div>
+    {% if leadPost.data.image %}<img src="{{ leadPost.data.image }}" data-light-src="{{ leadPost.data.image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" decoding="async" />{% endif %}
+    <p class="lead-story-tags">{{ leadPost.data.tags | join(' / ') }}</p>
+  </article>
+  {% endif %}
+  <section class="archive-section" aria-labelledby="archive-heading">
+    <header><p class="eyebrow">From the archive</p><h2 id="archive-heading">More field notes</h2></header>
+    {{ postList(collections.posts, true, 'archive') }}
+  </section>
 </section>

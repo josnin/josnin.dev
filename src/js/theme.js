@@ -1,10 +1,8 @@
 const themeButton = document.querySelector('[data-theme-toggle]');
 const themeIcon = themeButton?.querySelector('[data-theme-icon]');
 const themeLabel = themeButton?.querySelector('[data-theme-label]');
-const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
-
 function currentTheme() {
-  return document.documentElement.dataset.theme || (systemTheme.matches ? 'dark' : 'light');
+  return document.documentElement.dataset.theme || 'dark';
 }
 
 function updateThemeButton(theme) {
@@ -39,12 +37,4 @@ themeButton?.addEventListener('click', () => {
   try {
     localStorage.setItem('site-theme', theme);
   } catch {}
-});
-
-systemTheme.addEventListener('change', (event) => {
-  if (!document.documentElement.dataset.theme) {
-    const theme = event.matches ? 'dark' : 'light';
-    updateThemeButton(theme);
-    updateThemeImages(theme);
-  }
 });

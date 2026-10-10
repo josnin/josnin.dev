@@ -1,7 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#111713"/>
-<path d="M80 568H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M392 305h145v164H392zM560 251h145v218H560zM728 326h112v143H728z" fill="#1b241e" stroke="#516457" stroke-width="3"/><path d="M392 305h145v42H392zM560 251h145v42H560zM728 326h112v42H728z" fill="#26382c"/><path d="M420 387h88M588 350h88M751 399h67" stroke="#72d69c" stroke-width="6"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#72d69c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-sfayn desc-sfayn">
+  <title id="title-sfayn">sfayn — Merchant's Scale &amp; Wrapped Trade Parcel</title>
+  <desc id="desc-sfayn">Tangible editorial illustration of an antique brass merchant's balance scale, kraft paper shipping parcel tied with jute twine, and wax seal.</desc>
+
+  <defs>
+    <pattern id="market-grid-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#242426" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-parcel-dark" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="shadow-scale-dark" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="10" dy="20" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Warm Studio Canvas -->
+  <rect width="1200" height="700" fill="#111112"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#18181a" stroke="#2e2e32" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#market-grid-dark)"/>
+
+  <!-- Wrapped Kraft Paper Shipping Parcel (Left / Center Foreground) -->
+  <g filter="url(#shadow-parcel-dark)" transform="translate(180, 180)">
+    <!-- Main Parcel Box (Warm Kraft Paper / Cardboard Box) -->
+    <rect width="440" height="340" rx="12" fill="#2c221a" stroke="#48382c" stroke-width="2.5"/>
+    <!-- Folded Paper Flaps & Creases -->
+    <path d="M 0 0 L 140 100 L 300 100 L 440 0" stroke="#3c2e22" stroke-width="2" fill="none"/>
+    <path d="M 0 340 L 140 240 L 300 240 L 440 340" stroke="#3c2e22" stroke-width="2" fill="none"/>
+
+    <!-- Woven Jute Twine / Packaging String (Cross-Tied) -->
+    <!-- Horizontal Twine -->
+    <line x1="0" y1="170" x2="440" y2="170" stroke="#ff9b78" stroke-width="5"/>
+    <line x1="0" y1="170" x2="440" y2="170" stroke="#f8f7f5" stroke-width="1.5" stroke-dasharray="8 4"/>
+    <!-- Vertical Twine -->
+    <line x1="220" y1="0" x2="220" y2="340" stroke="#ff9b78" stroke-width="5"/>
+    <line x1="220" y1="0" x2="220" y2="340" stroke="#f8f7f5" stroke-width="1.5" stroke-dasharray="8 4"/>
+
+    <!-- Center Tied Bow & Twine Knot -->
+    <ellipse cx="220" cy="170" rx="14" ry="12" fill="#ff9b78"/>
+    <!-- Twine Bow Loops -->
+    <path d="M 220 170 C 180 120, 150 140, 190 170 C 150 200, 180 220, 220 170" stroke="#ff9b78" stroke-width="4" fill="none"/>
+    <path d="M 220 170 C 260 120, 290 140, 250 170 C 290 200, 260 220, 220 170" stroke="#ff9b78" stroke-width="4" fill="none"/>
+
+    <!-- Hanging Shipping Manifest Tag with Wax Seal -->
+    <g transform="translate(240, 185) rotate(14)">
+      <!-- Manila Paper Tag -->
+      <polygon points="0,0 20,-20 160,-20 160,80 20,80 0,60" fill="#3a3026" stroke="#5a4c3c" stroke-width="1.5"/>
+      <!-- Brass Eyelet Hole -->
+      <circle cx="24" cy="30" r="7" fill="#18181a" stroke="#ff9b78" stroke-width="2"/>
+      
+      <!-- Tag Text Lines -->
+      <rect x="42" y="10" width="80" height="8" rx="2" fill="#ff9b78"/>
+      <rect x="42" y="26" width="100" height="6" rx="2" fill="#bbb7b1"/>
+      <rect x="42" y="40" width="70" height="6" rx="2" fill="#555457"/>
+
+      <!-- Red Merchant's Wax Seal Stamp -->
+      <circle cx="120" cy="55" r="18" fill="#a33f2d" stroke="#ff9b78" stroke-width="1.5"/>
+      <circle cx="120" cy="55" r="13" fill="#8b3020"/>
+      <rect x="115" y="47" width="10" height="16" rx="2" fill="#ff9b78"/>
+    </g>
+  </g>
+
+  <!-- Antique Brass Merchant's Dual-Pan Balance Scale (Right Focal Point) -->
+  <g filter="url(#shadow-scale-dark)" transform="translate(820, 140)">
+    <!-- Heavy Turned Brass Central Column -->
+    <rect x="-10" y="40" width="20" height="340" rx="8" fill="#3a3024" stroke="#5c4e3a" stroke-width="2"/>
+    <rect x="-24" y="380" width="48" height="24" rx="4" fill="#2c241c" stroke="#483c2e" stroke-width="2"/>
+    <!-- Heavy Stepped Base Plinth -->
+    <rect x="-60" y="404" width="120" height="30" rx="6" fill="#201a14" stroke="#3e3226" stroke-width="2"/>
+    <circle cx="0" cy="40" r="14" fill="#ff9b78" stroke="#f8f7f5" stroke-width="2"/>
+
+    <!-- Articulated Horizontal Balance Beam (Balanced Pivot) -->
+    <g transform="translate(0, 40) rotate(-4)">
+      <rect x="-180" y="-6" width="360" height="12" rx="4" fill="#ff9b78" stroke="#f8f7f5" stroke-width="1.5"/>
+      <!-- Center Pivot Indicator Needle -->
+      <polygon points="-4,0 4,0 0,60" fill="#ff9b78"/>
+
+      <!-- Left Scale Pan Assembly -->
+      <g transform="translate(-160, 0)">
+        <line x1="0" y1="6" x2="-35" y2="150" stroke="#887864" stroke-width="1.5"/>
+        <line x1="0" y1="6" x2="35" y2="150" stroke="#887864" stroke-width="1.5"/>
+        <!-- Brass Dish Pan -->
+        <ellipse cx="0" cy="150" rx="55" ry="14" fill="#2c241c" stroke="#ff9b78" stroke-width="2"/>
+        <!-- Weight Token Resting on Left Pan -->
+        <rect x="-18" y="118" width="36" height="26" rx="4" fill="#ff9b78" stroke="#f8f7f5" stroke-width="1.5"/>
+        <circle cx="0" cy="118" r="4" fill="#f8f7f5"/>
+      </g>
+
+      <!-- Right Scale Pan Assembly -->
+      <g transform="translate(160, 0)">
+        <line x1="0" y1="6" x2="-35" y2="150" stroke="#887864" stroke-width="1.5"/>
+        <line x1="0" y1="6" x2="35" y2="150" stroke="#887864" stroke-width="1.5"/>
+        <!-- Brass Dish Pan -->
+        <ellipse cx="0" cy="150" rx="55" ry="14" fill="#2c241c" stroke="#ff9b78" stroke-width="2"/>
+        <!-- Cylindrical Metric Counterweight -->
+        <rect x="-14" y="126" width="28" height="20" rx="3" fill="#ff9b78" stroke="#f8f7f5" stroke-width="1.5"/>
+        <circle cx="0" cy="126" r="3" fill="#f8f7f5"/>
+      </g>
+    </g>
+  </g>
 </svg>

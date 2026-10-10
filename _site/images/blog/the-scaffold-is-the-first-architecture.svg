@@ -1,7 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#111713"/>
-<path d="M80 568H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M412 468V279h175V222h175v246H587v-57H412z" fill="#1b241e" stroke="#516457" stroke-width="3"/><path d="M469 411h109V302h128v-27" fill="none" stroke="#72d69c" stroke-width="7"/><circle cx="469" cy="411" r="10" fill="#72d69c"/><circle cx="706" cy="275" r="10" fill="#72d69c"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#72d69c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-blog-scaffold desc-blog-scaffold">
+  <title id="title-blog-scaffold">The Scaffold is the First Architecture — Timber Framing &amp; Plumb Bob</title>
+  <desc id="desc-blog-scaffold">Tangible editorial illustration of a heavy timber construction scaffold frame around a stone foundation plinth with a suspended brass plumb bob.</desc>
+
+  <defs>
+    <pattern id="timber-grid-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#242426" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-timber-dark" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="shadow-plumb-dark" x="-20%" y="-20%" width="140%" height="150%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="10" dy="20" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Warm Studio Canvas -->
+  <rect width="1200" height="700" fill="#111112"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#18181a" stroke="#2e2e32" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#timber-grid-dark)"/>
+
+  <!-- Dressed Stone Foundation Plinth (The Permanent Base) -->
+  <g filter="url(#shadow-timber-dark)" transform="translate(220, 460)">
+    <!-- Base Masonry Stone Blocks -->
+    <rect width="760" height="110" rx="8" fill="#202024" stroke="#36363e" stroke-width="2.5"/>
+    <!-- Mortar joint lines between dressed foundation stones -->
+    <line x1="240" y1="0" x2="240" y2="110" stroke="#161618" stroke-width="2"/>
+    <line x1="520" y1="0" x2="520" y2="110" stroke="#161618" stroke-width="2"/>
+    <line x1="0" y1="55" x2="760" y2="55" stroke="#161618" stroke-width="2"/>
+    <line x1="380" y1="55" x2="380" y2="110" stroke="#161618" stroke-width="2"/>
+    <line x1="640" y1="55" x2="640" y2="110" stroke="#161618" stroke-width="2"/>
+    <line x1="120" y1="55" x2="120" y2="110" stroke="#161618" stroke-width="2"/>
+
+    <!-- Precision Level Reference Line etched into the stone -->
+    <line x1="40" y1="28" x2="720" y2="28" stroke="#ff9b78" stroke-width="1.5" stroke-dasharray="6 4"/>
+  </g>
+
+  <!-- Heavy Hewn Timber Scaffolding Rig (The Structural Framework) -->
+  <g filter="url(#shadow-timber-dark)" transform="translate(260, 110)">
+    <!-- Vertical Support Posts (3 Strong Uprights) -->
+    <!-- Post 1 (Left) -->
+    <rect x="30" y="0" width="36" height="350" rx="4" fill="#32241c" stroke="#4e382c" stroke-width="2"/>
+    <!-- Post 2 (Center) -->
+    <rect x="322" y="0" width="36" height="350" rx="4" fill="#382820" stroke="#563e30" stroke-width="2"/>
+    <!-- Post 3 (Right) -->
+    <rect x="614" y="0" width="36" height="350" rx="4" fill="#32241c" stroke="#4e382c" stroke-width="2"/>
+
+    <!-- Horizontal Scaffolding Ledgers / Cross Beams -->
+    <!-- Tier 1 Ledger (High Header) -->
+    <rect x="0" y="60" width="680" height="28" rx="4" fill="#ff9b78" fill-opacity="0.25" stroke="#ff9b78" stroke-width="2"/>
+    <rect x="0" y="60" width="680" height="8" rx="2" fill="#ff9b78"/>
+
+    <!-- Tier 2 Ledger (Mid Work Platform) -->
+    <rect x="0" y="200" width="680" height="30" rx="4" fill="#3c2a20" stroke="#584032" stroke-width="2"/>
+    <!-- Walkway Planks on Tier 2 -->
+    <rect x="20" y="194" width="640" height="10" rx="2" fill="#ff9b78"/>
+
+    <!-- Diagonal Sway Braces (Structural Stability) -->
+    <!-- Brace Left-to-Center -->
+    <line x1="48" y1="200" x2="340" y2="60" stroke="#f8f7f5" stroke-width="6" stroke-linecap="round"/>
+    <line x1="48" y1="200" x2="340" y2="60" stroke="#ff9b78" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Brace Center-to-Right -->
+    <line x1="340" y1="200" x2="632" y2="60" stroke="#f8f7f5" stroke-width="6" stroke-linecap="round"/>
+    <line x1="340" y1="200" x2="632" y2="60" stroke="#ff9b78" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Wooden Joinery Pegs (Trunnels) at beam intersections -->
+    <circle cx="48" cy="74" r="6" fill="#ff9b78" stroke="#161210" stroke-width="1.5"/>
+    <circle cx="340" cy="74" r="6" fill="#ff9b78" stroke="#161210" stroke-width="1.5"/>
+    <circle cx="632" cy="74" r="6" fill="#ff9b78" stroke="#161210" stroke-width="1.5"/>
+    <circle cx="48" cy="214" r="6" fill="#ff9b78" stroke="#161210" stroke-width="1.5"/>
+    <circle cx="340" cy="214" r="6" fill="#ff9b78" stroke="#161210" stroke-width="1.5"/>
+    <circle cx="632" cy="214" r="6" fill="#ff9b78" stroke="#161210" stroke-width="1.5"/>
+  </g>
+
+  <!-- Hanging Brass Builder's Plumb Bob (Verifying True Alignment) -->
+  <g filter="url(#shadow-plumb-dark)" transform="translate(740, 180)">
+    <!-- Braided String Suspended from Upper Beam -->
+    <line x1="0" y1="-70" x2="0" y2="170" stroke="#f8f7f5" stroke-width="2"/>
+    <line x1="0" y1="-70" x2="0" y2="170" stroke="#ff9b78" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Brass Screw-Cap Reel / Cord Holder -->
+    <rect x="-8" y="-76" width="16" height="12" rx="2" fill="#ff9b78" stroke="#181412" stroke-width="1"/>
+
+    <!-- Heavy Solid Brass Plumb Bob Weight (Conical Body pointing down) -->
+    <g transform="translate(0, 170)">
+      <!-- Knurled Removable Cap -->
+      <rect x="-10" y="0" width="20" height="10" rx="2" fill="#ff9b78" stroke="#f8f7f5" stroke-width="1"/>
+      <!-- Cylindrical Torso -->
+      <circle cx="0" cy="24" r="24" fill="#3e2e22" stroke="#ff9b78" stroke-width="2.5"/>
+      <circle cx="0" cy="24" r="16" fill="#ff9b78" stroke="#f8f7f5" stroke-width="1.5"/>
+      <!-- Inverted Conical Tip pointing straight to foundation datum -->
+      <polygon points="-24,24 24,24 0,90" fill="#3e2e22" stroke="#ff9b78" stroke-width="2.5"/>
+      <polygon points="-12,24 12,24 0,80" fill="#ff9b78"/>
+      <!-- Hardened Steel Needle Tip -->
+      <circle cx="0" cy="90" r="3" fill="#f8f7f5"/>
+    </g>
+  </g>
+
+  <!-- Carpenter's Hand Chisel & Mallet (Resting on Foundation Plinth) -->
+  <g transform="translate(360, 430) rotate(-14)">
+    <!-- Heavy Wooden Mallet Head -->
+    <rect x="-30" y="-20" width="60" height="40" rx="6" fill="#463428" stroke="#684e3c" stroke-width="1.5"/>
+    <!-- Turned Mallet Handle -->
+    <rect x="-8" y="20" width="16" height="100" rx="4" fill="#32241a" stroke="#503a2a" stroke-width="1.5"/>
+    <ellipse cx="0" cy="120" rx="10" ry="6" fill="#ff9b78"/>
+
+    <!-- Chisel lying beside -->
+    <rect x="40" y="-30" width="12" height="120" rx="2" fill="#bbb7b1" stroke="#f8f7f5" stroke-width="1"/>
+    <polygon points="40,90 52,90 46,115" fill="#f8f7f5"/>
+    <rect x="38" y="-70" width="16" height="45" rx="4" fill="#ff9b78" stroke="#181412" stroke-width="1.5"/>
+  </g>
 </svg>

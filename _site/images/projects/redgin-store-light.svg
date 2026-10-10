@@ -1,7 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#f1f3ef"/>
-<path d="M80 568H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M402 256h160v160H402zM540 336h160v160H540zM678 256h120v120H678z" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/><path d="M402 256h160v42H402zM540 336h160v42H540zM678 256h120v34H678z" fill="#dce8df"/><path d="M435 338h86M573 418h86M707 326h62" stroke="#087f5b" stroke-width="7"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#087f5b" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-redgin-store-light desc-redgin-store-light">
+  <title id="title-redgin-store-light">redgin-store — Craftsman's State Index Cabinet (Light Mode)</title>
+  <desc id="desc-redgin-store-light">Tangible editorial illustration of an apothecary specimen multi-drawer cabinet with brass card pulls and an extended state tray.</desc>
+
+  <defs>
+    <pattern id="store-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#e0deda" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-cabinet-light" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#363432" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-drawer-light" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#363432" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Warm Paper Studio Canvas -->
+  <rect width="1200" height="700" fill="#fbfbfa"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#f4f3f0" stroke="#dcd9d4" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#store-grid-light)"/>
+
+  <!-- Physical Hardwood Multi-Drawer Cabinet (Main Frame) -->
+  <g filter="url(#shadow-cabinet-light)" transform="translate(240, 110)">
+    <rect width="720" height="470" rx="16" fill="#ebdcd0" stroke="#caa890" stroke-width="3"/>
+    <rect x="14" y="14" width="692" height="442" rx="10" fill="#dfcbbe" stroke="#be987c" stroke-width="2"/>
+
+    <!-- Cabinet Header Molding -->
+    <rect x="8" y="8" width="704" height="24" rx="4" fill="#eedcd0" stroke="#caa890" stroke-width="1.5"/>
+
+    <!-- 3x3 Grid of Handcrafted Drawers -->
+    <!-- Row 1 -->
+    <rect x="30" y="48" width="200" height="110" rx="6" fill="#f7eee7" stroke="#caa890" stroke-width="1.5"/>
+    <rect x="85" y="88" width="90" height="30" rx="3" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+    <rect x="95" y="94" width="70" height="18" rx="2" fill="#ffffff"/>
+    <circle cx="130" cy="126" r="5" fill="#a33f2d"/>
+
+    <rect x="260" y="48" width="200" height="110" rx="6" fill="#f7eee7" stroke="#caa890" stroke-width="1.5"/>
+    <rect x="315" y="88" width="90" height="30" rx="3" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+    <rect x="325" y="94" width="70" height="18" rx="2" fill="#ffffff"/>
+    <circle cx="360" cy="126" r="5" fill="#a33f2d"/>
+
+    <rect x="490" y="48" width="200" height="110" rx="6" fill="#f7eee7" stroke="#caa890" stroke-width="1.5"/>
+    <rect x="545" y="88" width="90" height="30" rx="3" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+    <rect x="555" y="94" width="70" height="18" rx="2" fill="#ffffff"/>
+    <circle cx="590" cy="126" r="5" fill="#a33f2d"/>
+
+    <!-- Row 2 -->
+    <rect x="30" y="180" width="200" height="110" rx="6" fill="#f7eee7" stroke="#caa890" stroke-width="1.5"/>
+    <rect x="85" y="220" width="90" height="30" rx="3" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+    <rect x="95" y="226" width="70" height="18" rx="2" fill="#ffffff"/>
+    <circle cx="130" cy="258" r="5" fill="#a33f2d"/>
+
+    <!-- Drawer 5 (Cavity) -->
+    <rect x="260" y="180" width="200" height="110" rx="6" fill="#caa890" stroke="#af8a70" stroke-width="1.5"/>
+    <line x1="260" y1="235" x2="460" y2="235" stroke="#9e7c64" stroke-width="2"/>
+
+    <rect x="490" y="180" width="200" height="110" rx="6" fill="#f7eee7" stroke="#caa890" stroke-width="1.5"/>
+    <rect x="545" y="220" width="90" height="30" rx="3" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+    <rect x="555" y="226" width="70" height="18" rx="2" fill="#ffffff"/>
+    <circle cx="590" cy="258" r="5" fill="#a33f2d"/>
+
+    <!-- Row 3 -->
+    <rect x="30" y="312" width="200" height="110" rx="6" fill="#f7eee7" stroke="#caa890" stroke-width="1.5"/>
+    <rect x="85" y="352" width="90" height="30" rx="3" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+    <rect x="95" y="358" width="70" height="18" rx="2" fill="#ffffff"/>
+    <circle cx="130" cy="390" r="5" fill="#a33f2d"/>
+
+    <rect x="260" y="312" width="200" height="110" rx="6" fill="#f7eee7" stroke="#caa890" stroke-width="1.5"/>
+    <rect x="315" y="352" width="90" height="30" rx="3" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+    <rect x="325" y="358" width="70" height="18" rx="2" fill="#ffffff"/>
+    <circle cx="360" cy="390" r="5" fill="#a33f2d"/>
+
+    <rect x="490" y="312" width="200" height="110" rx="6" fill="#f7eee7" stroke="#caa890" stroke-width="1.5"/>
+    <rect x="545" y="352" width="90" height="30" rx="3" fill="#f4e8e4" stroke="#a33f2d" stroke-width="1.5"/>
+    <rect x="555" y="358" width="70" height="18" rx="2" fill="#ffffff"/>
+    <circle cx="590" cy="390" r="5" fill="#a33f2d"/>
+  </g>
+
+  <!-- The Active Extended Drawer -->
+  <g filter="url(#shadow-drawer-light)" transform="translate(470, 240)">
+    <rect width="260" height="160" rx="8" fill="#fcf6f2" stroke="#a33f2d" stroke-width="2"/>
+    <rect x="12" y="12" width="236" height="136" rx="6" fill="#f7eee7" stroke="#dfcbbe" stroke-width="1.5"/>
+
+    <line x1="88" y1="12" x2="88" y2="148" stroke="#caa890" stroke-width="2"/>
+    <line x1="168" y1="12" x2="168" y2="148" stroke="#caa890" stroke-width="2"/>
+
+    <!-- Stored Tokens -->
+    <circle cx="50" cy="80" r="26" fill="#f4e8e4" stroke="#a33f2d" stroke-width="2"/>
+    <circle cx="50" cy="80" r="14" fill="#a33f2d"/>
+    <circle cx="50" cy="80" r="5" fill="#ffffff"/>
+
+    <rect x="100" y="36" width="56" height="88" rx="6" fill="#a33f2d" stroke="#ffffff" stroke-width="1.5"/>
+    <rect x="110" y="48" width="36" height="8" rx="2" fill="#ffffff"/>
+    <rect x="110" y="62" width="24" height="6" rx="2" fill="#ffffff"/>
+    <circle cx="128" cy="98" r="8" fill="#ffffff"/>
+
+    <circle cx="214" cy="80" r="26" fill="#dfcbbe" stroke="#caa890" stroke-width="2"/>
+    <circle cx="214" cy="80" r="14" fill="#caa890"/>
+    <circle cx="214" cy="80" r="5" fill="#ffffff"/>
+
+    <rect x="85" y="152" width="90" height="20" rx="4" fill="#a33f2d" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="130" cy="162" r="4" fill="#ffffff"/>
+  </g>
 </svg>

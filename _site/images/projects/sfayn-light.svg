@@ -1,7 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#f1f3ef"/>
-<path d="M80 568H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M392 305h145v164H392zM560 251h145v218H560zM728 326h112v143H728z" fill="#fcfdfb" stroke="#8b9c90" stroke-width="3"/><path d="M392 305h145v42H392zM560 251h145v42H560zM728 326h112v42H728z" fill="#dce8df"/><path d="M420 387h88M588 350h88M751 399h67" stroke="#087f5b" stroke-width="6"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#087f5b" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-sfayn-light desc-sfayn-light">
+  <title id="title-sfayn-light">sfayn — Merchant's Scale &amp; Wrapped Trade Parcel (Light Mode)</title>
+  <desc id="desc-sfayn-light">Tangible editorial illustration of an antique brass merchant's balance scale, kraft paper shipping parcel tied with jute twine, and wax seal.</desc>
+
+  <defs>
+    <pattern id="market-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#e0deda" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-parcel-light" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#363432" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-scale-light" x="-15%" y="-15%" width="130%" height="135%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="10" dy="16" stdDeviation="14" flood-color="#363432" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Warm Paper Studio Canvas -->
+  <rect width="1200" height="700" fill="#fbfbfa"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#f4f3f0" stroke="#dcd9d4" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#market-grid-light)"/>
+
+  <!-- Wrapped Kraft Paper Shipping Parcel -->
+  <g filter="url(#shadow-parcel-light)" transform="translate(180, 180)">
+    <rect width="440" height="340" rx="12" fill="#e8dacb" stroke="#caa890" stroke-width="2.5"/>
+    <path d="M 0 0 L 140 100 L 300 100 L 440 0" stroke="#d5beaa" stroke-width="2" fill="none"/>
+    <path d="M 0 340 L 140 240 L 300 240 L 440 340" stroke="#d5beaa" stroke-width="2" fill="none"/>
+
+    <!-- Woven Twine -->
+    <line x1="0" y1="170" x2="440" y2="170" stroke="#a33f2d" stroke-width="5"/>
+    <line x1="0" y1="170" x2="440" y2="170" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="8 4"/>
+    <line x1="220" y1="0" x2="220" y2="340" stroke="#a33f2d" stroke-width="5"/>
+    <line x1="220" y1="0" x2="220" y2="340" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="8 4"/>
+
+    <ellipse cx="220" cy="170" rx="14" ry="12" fill="#a33f2d"/>
+    <path d="M 220 170 C 180 120, 150 140, 190 170 C 150 200, 180 220, 220 170" stroke="#a33f2d" stroke-width="4" fill="none"/>
+    <path d="M 220 170 C 260 120, 290 140, 250 170 C 290 200, 260 220, 220 170" stroke="#a33f2d" stroke-width="4" fill="none"/>
+
+    <!-- Shipping Manifest Tag with Wax Seal -->
+    <g transform="translate(240, 185) rotate(14)">
+      <polygon points="0,0 20,-20 160,-20 160,80 20,80 0,60" fill="#fcf6f0" stroke="#caa890" stroke-width="1.5"/>
+      <circle cx="24" cy="30" r="7" fill="#ffffff" stroke="#a33f2d" stroke-width="2"/>
+      
+      <rect x="42" y="10" width="80" height="8" rx="2" fill="#a33f2d"/>
+      <rect x="42" y="26" width="100" height="6" rx="2" fill="#625e5a"/>
+      <rect x="42" y="40" width="70" height="6" rx="2" fill="#94908b"/>
+
+      <!-- Wax Seal -->
+      <circle cx="120" cy="55" r="18" fill="#a33f2d" stroke="#f4e8e4" stroke-width="1.5"/>
+      <circle cx="120" cy="55" r="13" fill="#8b3020"/>
+      <rect x="115" y="47" width="10" height="16" rx="2" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <!-- Antique Brass Merchant's Balance Scale -->
+  <g filter="url(#shadow-scale-light)" transform="translate(820, 140)">
+    <rect x="-10" y="40" width="20" height="340" rx="8" fill="#dfcbbe" stroke="#be987c" stroke-width="2"/>
+    <rect x="-24" y="380" width="48" height="24" rx="4" fill="#d5c0b0" stroke="#b08c72" stroke-width="2"/>
+    <rect x="-60" y="404" width="120" height="30" rx="6" fill="#caa890" stroke="#9e7c64" stroke-width="2"/>
+    <circle cx="0" cy="40" r="14" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+
+    <g transform="translate(0, 40) rotate(-4)">
+      <rect x="-180" y="-6" width="360" height="12" rx="4" fill="#a33f2d" stroke="#ffffff" stroke-width="1.5"/>
+      <polygon points="-4,0 4,0 0,60" fill="#a33f2d"/>
+
+      <!-- Left Scale Pan -->
+      <g transform="translate(-160, 0)">
+        <line x1="0" y1="6" x2="-35" y2="150" stroke="#be987c" stroke-width="1.5"/>
+        <line x1="0" y1="6" x2="35" y2="150" stroke="#be987c" stroke-width="1.5"/>
+        <ellipse cx="0" cy="150" rx="55" ry="14" fill="#fcf6f0" stroke="#a33f2d" stroke-width="2"/>
+        <rect x="-18" y="118" width="36" height="26" rx="4" fill="#a33f2d" stroke="#ffffff" stroke-width="1.5"/>
+        <circle cx="0" cy="118" r="4" fill="#ffffff"/>
+      </g>
+
+      <!-- Right Scale Pan -->
+      <g transform="translate(160, 0)">
+        <line x1="0" y1="6" x2="-35" y2="150" stroke="#be987c" stroke-width="1.5"/>
+        <line x1="0" y1="6" x2="35" y2="150" stroke="#be987c" stroke-width="1.5"/>
+        <ellipse cx="0" cy="150" rx="55" ry="14" fill="#fcf6f0" stroke="#a33f2d" stroke-width="2"/>
+        <rect x="-14" y="126" width="28" height="20" rx="3" fill="#a33f2d" stroke="#ffffff" stroke-width="1.5"/>
+        <circle cx="0" cy="126" r="3" fill="#ffffff"/>
+      </g>
+    </g>
+  </g>
 </svg>

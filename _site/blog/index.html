@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f1f2ec" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#111713" media="(prefers-color-scheme: dark)" />
-    <meta name="description" content="Technical notes from Josnin.Dev on reactive frameworks, project scaffolding, and static site generation." />
-    <title>Writing &amp; Research — Josnin.Dev</title>
+    <meta name="theme-color" content="#090b0a" />
+    <meta name="description" content="Engineering notes on systems, architecture, reactive frameworks, project scaffolding, and static site generation." />
+    <title>Field Notes — Josnin.DEV</title>
+    <link rel="icon" href="/images/brand/favicon.svg" type="image/svg+xml" />
     <script>
       try {
         const theme = localStorage.getItem('site-theme');
@@ -20,44 +20,53 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-layout">
       <header class="site-header">
-        <a class="brand" href="/" aria-label="Josnin.Dev, home"><span class="brand-mark" aria-hidden="true">J<span>.</span>D</span><span class="brand-copy"><strong>Josnin.Dev</strong><span>Full-Stack Tech Lead / Engineering Notes</span></span></a>
+        <a class="brand" href="/" aria-label="Josnin.DEV, home"><img class="brand-mark" src="/images/brand/mark.svg" data-light-src="/images/brand/mark-light.svg" alt="" width="48" height="48" /><span class="brand-copy"><strong>Josnin.DEV</strong><span>Independent Engineering Lab</span></span></a>
         <span class="site-status"><i aria-hidden="true"></i>Building in the open</span>
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="/">Projects</a>
           <a href="/blog/" aria-current="page">Blog</a>
-          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode"><span data-theme-icon aria-hidden="true">◐</span><span data-theme-label>Theme</span></button>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode"><span data-theme-icon aria-hidden="true">☼</span><span data-theme-label>Dark</span></button>
           <a class="nav-connect" href="#connect">Connect <span aria-hidden="true">↗</span></a>
         </nav>
       </header>
       <main id="main-content" class="main-content">
-        <aside class="notice notice-compact" aria-label="Project notice">
-          <p class="notice-label"><span class="accent">Notice</span> / Project status</p>
-          <p>Notice: The following projects are part of my personal technical exploration to experiment with architecture and stay updated; they are not actively maintained production utilities.</p>
-          <p class="notice-detail">The ScalpelJS &amp; Reactivity Ecosystem and Pyjan26 suite are production-ready.</p>
-        </aside>
-        
+        <div class="blog-layout">
+  
+
 <section class="listing-page" aria-labelledby="blog-title">
-  <header class="publication-header">
-    <p class="eyebrow">Field notes / Writing</p>
-    <div class="publication-intro"><div><h1 id="blog-title">Writing &amp; Research</h1><p>Notes from building frameworks, tools, and production systems.</p></div><a class="all-posts" href="/">← Projects</a></div>
-    <p class="publication-count"><span>3</span> articles <i aria-hidden="true"></i> Newest first</p>
+  <header class="blog-masthead">
+    <div class="blog-masthead-copy">
+      <p class="eyebrow">Field notes / Writing</p>
+      <h1 id="blog-title">Ideas from<br /><span>the work.</span></h1>
+      <p>Notes on building frameworks, tools, and production systems.</p>
+    </div>
+    <aside class="archive-index" aria-label="Publication details">
+      <span>Archive</span>
+      <strong>3</strong>
+      <span>Articles / Newest first</span>
+      <a href="/">Back to projects <span aria-hidden="true">↗</span></a>
+    </aside>
   </header>
   
-<div class="publication-list">
+  <article class="lead-story" aria-labelledby="lead-story-title">
+    <div class="lead-story-copy">
+      <p class="eyebrow">Latest / Sep 28, 2026</p>
+      <h2 id="lead-story-title"><a href="/blog/reactivity-without-the-runtime/">Reactivity without the runtime</a></h2>
+      <p>Keeping reactive UI behavior close to the browser and easy to reason about.</p>
+      <a class="publication-action" href="/blog/reactivity-without-the-runtime/">Read the latest <span aria-hidden="true">↗</span></a>
+    </div>
+    <img src="/images/blog/reactivity-without-the-runtime.svg" data-light-src="/images/blog/reactivity-without-the-runtime-light.svg" alt="" width="1200" height="700" decoding="async" />
+    <p class="lead-story-tags">ScalpelJS / Reactivity</p>
+  </article>
   
-    <article class="publication-entry">
-      <div class="publication-meta">
-        <time datetime="2026-09-28">Sep 28, 2026</time>
-        <span>ScalpelJS / Reactivity</span>
-      </div>
-      <div class="publication-copy">
-        <h3><a href="/blog/reactivity-without-the-runtime/">Reactivity without the runtime</a></h3>
-        <p>Keeping reactive UI behavior close to the browser and easy to reason about.</p>
-        <a class="publication-action" href="/blog/reactivity-without-the-runtime/">Read article <span aria-hidden="true">↗</span></a>
-      </div>
-      <img class="publication-image" src="/images/blog/reactivity-without-the-runtime.svg" data-light-src="/images/blog/reactivity-without-the-runtime-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-    </article>
+  <section class="archive-section" aria-labelledby="archive-heading">
+    <header><p class="eyebrow">From the archive</p><h2 id="archive-heading">More field notes</h2></header>
+    
+<div class="publication-list publication-list--archive">
   
+    
+  
+    
     <article class="publication-entry">
       <div class="publication-meta">
         <time datetime="2026-09-21">Sep 21, 2026</time>
@@ -70,7 +79,9 @@
       </div>
       <img class="publication-image" src="/images/blog/the-scaffold-is-the-first-architecture.svg" data-light-src="/images/blog/the-scaffold-is-the-first-architecture-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
     </article>
+    
   
+    
     <article class="publication-entry">
       <div class="publication-meta">
         <time datetime="2026-09-14">Sep 14, 2026</time>
@@ -83,11 +94,14 @@
       </div>
       <img class="publication-image" src="/images/blog/a-static-generator-with-room-to-grow.svg" data-light-src="/images/blog/a-static-generator-with-room-to-grow-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
     </article>
+    
   
 </div>
 
+  </section>
 </section>
 
+</div>
 
       </main>
       <footer class="site-footer" id="connect">

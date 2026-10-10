@@ -1,7 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#f1f3ef"/>
-<path d="M80 568H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#8b9c90" stroke-opacity=".45" stroke-width="2"/>
-<path d="M345 384c76 0 76-120 152-120s76 120 152 120 76-120 152-120 76 120 152 120" fill="none" stroke="#8b9c90" stroke-width="30"/><path d="M345 384c76 0 76-120 152-120s76 120 152 120 76-120 152-120 76 120 152 120" fill="none" stroke="#087f5b" stroke-width="6"/><path d="M497 264v-52m152 172v-58m152-62v-52m152 172v-58" stroke="#6c7b70" stroke-width="3"/><circle cx="649" cy="384" r="17" fill="#fcfdfb" stroke="#087f5b" stroke-width="5"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#087f5b" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-blog-reactivity-light desc-blog-reactivity-light">
+  <title id="title-blog-reactivity-light">Reactivity Without the Runtime — Direct Bell-Crank Linkage (Light Mode)</title>
+  <desc id="desc-blog-reactivity-light">Tangible editorial illustration of a direct mechanical bell-crank linkage transmitting instantaneous motion with zero intermediate gearbox.</desc>
+
+  <defs>
+    <pattern id="link-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#e0deda" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-link-light" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#363432" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Warm Paper Studio Canvas -->
+  <rect width="1200" height="700" fill="#fbfbfa"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#f4f3f0" stroke="#dcd9d4" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#link-grid-light)"/>
+
+  <!-- Solid Oiled Oak Machinery Baseplate -->
+  <g filter="url(#shadow-link-light)" transform="translate(160, 110)">
+    <rect width="880" height="470" rx="16" fill="#ebdcd0" stroke="#caa890" stroke-width="3"/>
+    <rect x="14" y="14" width="852" height="442" rx="10" fill="#f7eee7" stroke="#dfcbbe" stroke-width="2"/>
+
+    <!-- Left: Primary Input Trigger Lever -->
+    <g transform="translate(140, 240)">
+      <rect x="-24" y="-30" width="48" height="60" rx="6" fill="#dfcbbe" stroke="#a33f2d" stroke-width="2"/>
+      <circle cx="0" cy="0" r="14" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="0" cy="0" r="4" fill="#ffffff"/>
+
+      <line x1="0" y1="0" x2="-60" y2="150" stroke="#a33f2d" stroke-width="12" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="-60" y2="150" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="-60" cy="150" r="24" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="-60" cy="150" r="8" fill="#ffffff"/>
+
+      <line x1="0" y1="0" x2="30" y2="-75" stroke="#7a7672" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="30" cy="-75" r="8" fill="#a33f2d"/>
+    </g>
+
+    <!-- Center: Connecting Push-Rod -->
+    <g transform="translate(170, 165)">
+      <line x1="0" y1="0" x2="340" y2="0" stroke="#363432" stroke-width="8" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="340" y2="0" stroke="#a33f2d" stroke-width="2.5" stroke-linecap="round"/>
+
+      <circle cx="0" cy="0" r="12" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="340" cy="0" r="12" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+
+      <rect x="140" y="-18" width="60" height="36" rx="6" fill="#eedcd0" stroke="#caa890" stroke-width="2"/>
+      <circle cx="170" cy="0" r="6" fill="#a33f2d"/>
+    </g>
+
+    <!-- Right: Bell-Crank Rocker Pivot Assembly -->
+    <g transform="translate(510, 165)">
+      <polygon points="0,0 0,90 90,0" fill="#dfcbbe" stroke="#a33f2d" stroke-width="3"/>
+      <circle cx="25" cy="25" r="18" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="25" cy="25" r="6" fill="#ffffff"/>
+
+      <line x1="0" y1="90" x2="0" y2="180" stroke="#363432" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="0" cy="180" r="12" fill="#a33f2d" stroke="#ffffff" stroke-width="2"/>
+    </g>
+
+    <!-- Target Output Indicator -->
+    <g transform="translate(450, 345)">
+      <rect width="240" height="90" rx="10" fill="#ffffff" stroke="#a33f2d" stroke-width="2"/>
+      <rect x="12" y="12" width="216" height="66" rx="6" fill="#fbf8f5" stroke="#caa890" stroke-width="1.5"/>
+
+      <rect x="25" y="24" width="70" height="42" rx="4" fill="#a33f2d"/>
+      <circle cx="60" cy="45" r="10" fill="#ffffff"/>
+      <circle cx="60" cy="45" r="4" fill="#a33f2d"/>
+
+      <rect x="110" y="32" width="115" height="12" rx="3" fill="#191817"/>
+      <rect x="110" y="52" width="80" height="8" rx="2" fill="#a33f2d"/>
+    </g>
+  </g>
 </svg>

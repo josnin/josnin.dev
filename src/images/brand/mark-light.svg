@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" role="img" aria-labelledby="mark-title-light">
+  <title id="mark-title-light">Josnin.DEV engineering lab mark</title>
+  <g stroke="#24342a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 12c8 0 8 9 13 11" />
+    <path d="M8 36c8 0 8-9 13-11" />
+    <path d="M27 24c5 0 4-8 9-8h4" />
+  </g>
+  <circle cx="24" cy="24" r="3.5" fill="#28783c" />
+</svg>

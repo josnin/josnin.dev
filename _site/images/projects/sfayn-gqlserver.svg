@@ -1,7 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none" aria-hidden="true">
-<rect width="1200" height="700" fill="#111713"/>
-<path d="M80 568H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M80 132H1120" stroke="#516457" stroke-opacity=".45" stroke-width="2"/>
-<path d="M405 261h160v208H405zM635 261h160v208H635z" fill="#1b241e" stroke="#516457" stroke-width="3"/><path d="M565 314h70m-70 51h70m-70 51h70" stroke="#72d69c" stroke-width="5"/><path d="M434 303h98M434 354h75M434 405h105M664 303h100M664 354h75M664 405h105" stroke="#829589" stroke-width="4"/>
-<path d="M80 118V82h36M1120 582v36h-36" stroke="#72d69c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" fill="none" role="img" aria-labelledby="title-gqlserver desc-gqlserver">
+  <title id="title-gqlserver">sfayn-gqlserver — Multi-Tenant Manifest Registry &amp; Brass Seal Stamp</title>
+  <desc id="desc-gqlserver">Tangible editorial illustration of a harbor master's partitioned pigeonhole manifest rack, brass security padlock, and engraved wax seal stamp.</desc>
+
+  <defs>
+    <pattern id="tenant-grid-dark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#242426" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-rack-dark" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="shadow-seal-dark" x="-20%" y="-20%" width="140%" height="150%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="12" dy="20" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Warm Studio Canvas -->
+  <rect width="1200" height="700" fill="#111112"/>
+  <rect x="100" y="60" width="1000" height="580" rx="16" fill="#18181a" stroke="#2e2e32" stroke-width="2"/>
+  <rect x="116" y="76" width="968" height="548" rx="12" fill="url(#tenant-grid-dark)"/>
+
+  <!-- Physical Harbor Master's Multi-Tenant Pigeonhole Rack -->
+  <g filter="url(#shadow-rack-dark)" transform="translate(180, 110)">
+    <!-- Heavy Dark Timber Outer Frame -->
+    <rect width="840" height="470" rx="14" fill="#201a18" stroke="#3c302a" stroke-width="3"/>
+    <rect x="16" y="16" width="808" height="438" rx="8" fill="#161210" stroke="#2a221c" stroke-width="2"/>
+
+    <!-- 3 Major Vertical Tenant Domain Partitions (Bounded Contexts) -->
+    <!-- Tenant Column 1: Tenant Alpha -->
+    <rect x="36" y="36" width="230" height="398" rx="6" fill="#241e1a" stroke="#3e322a" stroke-width="1.5"/>
+    <rect x="36" y="36" width="230" height="36" rx="5" fill="#322822"/>
+    <rect x="52" y="48" width="90" height="12" rx="3" fill="#ff9b78"/>
+    <circle cx="240" cy="54" r="5" fill="#ff9b78"/>
+
+    <!-- Tenant Column 2: Tenant Beta (Active Highlighted Context) -->
+    <rect x="305" y="36" width="230" height="398" rx="6" fill="#28201a" stroke="#ff9b78" stroke-width="2"/>
+    <rect x="305" y="36" width="230" height="36" rx="5" fill="#3a2a22"/>
+    <rect x="321" y="48" width="110" height="12" rx="3" fill="#f8f7f5"/>
+    <circle cx="509" cy="54" r="5" fill="#f8f7f5"/>
+
+    <!-- Tenant Column 3: Tenant Gamma -->
+    <rect x="574" y="36" width="230" height="398" rx="6" fill="#241e1a" stroke="#3e322a" stroke-width="1.5"/>
+    <rect x="574" y="36" width="230" height="36" rx="5" fill="#322822"/>
+    <rect x="590" y="48" width="90" height="12" rx="3" fill="#bbb7b1"/>
+    <circle cx="778" cy="54" r="5" fill="#bbb7b1"/>
+
+    <!-- Manifest Pigeonhole Shelves & Order Documents -->
+    <!-- Inside Column 1 -->
+    <g transform="translate(56, 95)">
+      <!-- Shelf 1 Document -->
+      <rect width="190" height="85" rx="4" fill="#1a1614" stroke="#342a24" stroke-width="1"/>
+      <rect x="15" y="18" width="110" height="8" rx="2" fill="#88786a"/>
+      <rect x="15" y="34" width="150" height="6" rx="2" fill="#50443a"/>
+      <!-- Shelf 2 Document -->
+      <rect y="110" width="190" height="85" rx="4" fill="#1a1614" stroke="#342a24" stroke-width="1"/>
+      <rect x="15" y="128" width="80" height="8" rx="2" fill="#88786a"/>
+    </g>
+
+    <!-- Inside Column 2 (Active Dispatch Order Flow) -->
+    <g transform="translate(325, 95)">
+      <rect width="190" height="120" rx="6" fill="#1c1612" stroke="#ff9b78" stroke-width="1.5"/>
+      <rect x="15" y="20" width="140" height="10" rx="2" fill="#ff9b78"/>
+      <rect x="15" y="38" width="160" height="6" rx="2" fill="#bbb7b1"/>
+      <rect x="15" y="50" width="140" height="6" rx="2" fill="#bbb7b1"/>
+      <rect x="15" y="62" width="110" height="6" rx="2" fill="#555457"/>
+      <!-- Wax Verification Seal on Order -->
+      <circle cx="155" cy="88" r="14" fill="#a33f2d" stroke="#ff9b78" stroke-width="1.5"/>
+      <circle cx="155" cy="88" r="5" fill="#ff9b78"/>
+
+      <!-- Lower Pending Shipment Document -->
+      <rect y="145" width="190" height="140" rx="6" fill="#1a1410" stroke="#443228" stroke-width="1.5"/>
+      <rect x="15" y="165" width="90" height="8" rx="2" fill="#ff9b78"/>
+      <line x1="15" y1="190" x2="175" y2="190" stroke="#ff9b78" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <rect x="15" y="208" width="120" height="6" rx="2" fill="#6a584a"/>
+      <rect x="15" y="222" width="80" height="6" rx="2" fill="#6a584a"/>
+    </g>
+
+    <!-- Inside Column 3 -->
+    <g transform="translate(594, 95)">
+      <rect width="190" height="85" rx="4" fill="#1a1614" stroke="#342a24" stroke-width="1"/>
+      <rect x="15" y="18" width="90" height="8" rx="2" fill="#605246"/>
+      <rect y="110" width="190" height="85" rx="4" fill="#1a1614" stroke="#342a24" stroke-width="1"/>
+      <rect x="15" y="128" width="120" height="8" rx="2" fill="#605246"/>
+    </g>
+  </g>
+
+  <!-- Heavy Cast Brass Security Padlock (Representing JWT Gate) -->
+  <g filter="url(#shadow-seal-dark)" transform="translate(240, 410) rotate(-10)">
+    <!-- Hardened Steel Shackle (Arch) -->
+    <path d="M 30 50 V 16 C 30 -16, 80 -16, 80 16 V 50" stroke="#bbb7b1" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M 30 50 V 16 C 30 -16, 80 -16, 80 16 V 50" stroke="#f8f7f5" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Solid Cast Brass Body -->
+    <rect y="40" width="110" height="95" rx="12" fill="#3c3022" stroke="#5e4c34" stroke-width="2.5"/>
+    <rect x="8" y="48" width="94" height="79" rx="8" fill="#2c2216" stroke="#4a3c2a" stroke-width="1.5"/>
+
+    <!-- Keyhole Escutcheon Plate -->
+    <circle cx="55" cy="80" r="16" fill="#ff9b78" stroke="#161210" stroke-width="2"/>
+    <polygon points="52,80 58,80 61,102 49,102" fill="#161210"/>
+  </g>
+
+  <!-- Physical Turned Hardwood & Brass Wax Seal Stamp -->
+  <g filter="url(#shadow-seal-dark)" transform="translate(860, 310) rotate(24)">
+    <!-- Heavy Solid Brass Engraved Die Base -->
+    <ellipse cx="0" cy="180" rx="42" ry="16" fill="#ff9b78" stroke="#f8f7f5" stroke-width="2"/>
+    <rect x="-38" y="150" width="76" height="30" rx="4" fill="#3c3022" stroke="#ff9b78" stroke-width="2"/>
+
+    <!-- Turned Ergonomic Hardwood Handle (Rosewood / Ebony) -->
+    <path d="M -16 150 C -24 90, -40 40, -14 -40 C -8 -60, 8 -60, 14 -40 C 40 40, 24 90, 16 150 Z" fill="#2a1e16" stroke="#443224" stroke-width="2"/>
+    <!-- Brass Finial Ring at Head -->
+    <ellipse cx="0" cy="-45" rx="18" ry="10" fill="#ff9b78" stroke="#f8f7f5" stroke-width="1.5"/>
+  </g>
 </svg>

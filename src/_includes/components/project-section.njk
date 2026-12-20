@@ -7,7 +7,7 @@
     <p class="eyebrow">AREA {{ number }}</p>
     <h2 id="{{ category }}-heading">{{ title }}</h2>
     <p>{{ description }}</p>
-    <img class="section-art" src="/images/illustrations/{{ category }}.svg" alt="" width="720" height="480" loading="lazy" decoding="async" />
+    <span class="section-number" aria-hidden="true">{{ number }}<span>/ 04</span></span>
   </div>
   <div class="project-index">
     {% for project in sectionProjects %}

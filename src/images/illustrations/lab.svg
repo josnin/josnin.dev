@@ -1,12 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" fill="none">
-  <rect width="720" height="600" fill="#dce8df"/>
-  <path d="M92 482H628M92 118H628" stroke="#a9c1b2" stroke-width="2"/>
-  <path d="M148 353L354 230L567 353L359 476L148 353Z" fill="#f3f1e7" stroke="#254b40" stroke-width="3"/>
-  <path d="M148 353V391L359 515V476M567 353V391L359 515" stroke="#254b40" stroke-width="3"/>
-  <path d="M194 273L354 178L523 275L359 372L194 273Z" fill="#abcbb9" stroke="#254b40" stroke-width="3"/>
-  <path d="M194 273V310L359 408V372M523 275V310L359 408" stroke="#254b40" stroke-width="3"/>
-  <path d="M247 198L354 135L466 200L359 263L247 198Z" fill="#315e50" stroke="#254b40" stroke-width="3"/>
-  <path d="M247 198V231L359 297V263M466 200V232L359 297" stroke="#254b40" stroke-width="3"/>
-  <circle cx="552" cy="145" r="31" fill="#df7558"/>
-  <path d="M86 118H140M86 108V128M580 482H634M634 472V492" stroke="#254b40" stroke-width="3"/>
+  <rect width="720" height="600" fill="#e9e9da"/>
+  <path d="M70 494H650" stroke="#92aa97" stroke-width="2"/>
+  <path d="M142 113H493V459H142z" fill="#f9f8ef" stroke="#31594c" stroke-width="3"/>
+  <path d="M142 113H493V154H142z" fill="#31594c"/>
+  <path d="M168 134h64m9 0h18" stroke="#d7e5d7" stroke-width="3"/>
+  <path d="M184 206h133m-133 24h93m-93 24h114" stroke="#b1c7b5" stroke-width="5"/>
+  <path d="M184 309h104m-104 24h72m-72 24h97" stroke="#b1c7b5" stroke-width="5"/>
+  <path d="M341 201h106v105H341z" fill="#bdd5c1"/>
+  <path d="M363 272l19-20 18 11 25-35" stroke="#31594c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="425" cy="228" r="6" fill="#dd8060"/>
+  <path d="M341 337h106m-106 21h82" stroke="#a3bdab" stroke-width="4"/>
+  <path d="M414 399l126-126 43 43-126 126-55 12z" fill="#df8b6a" stroke="#31594c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M530 283l43 43M402 454l22-5-17-17z" stroke="#31594c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M553 101h55M580 74v54" stroke="#adbfad" stroke-width="2"/>
 </svg>

@@ -1,4 +1,4 @@
-{% macro projectStatus(project) %}<span class="project-status{% if project.data.readiness == 'production-ready' %} is-ready{% endif %}">{{ 'Production ready' if project.data.readiness == 'production-ready' else 'Lab experiment' }}</span>{% endmacro %}
+{% macro projectStatus(project) %}<span class="project-status{% if project.data.readiness == 'production-ready' %} is-ready{% endif %}">{{ 'Production ready' if project.data.readiness == 'production-ready' else 'Experiment' }}</span>{% endmacro %}
 {% macro projectAction(project) %}{% if project.data.repo %}<a class="project-repo" href="{{ project.data.repo }}" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>{% endif %}{% endmacro %}
 {% macro projectSection(projects, category, number, title, description) %}
 {% set sectionProjects = projects | projectCategory(category) %}

@@ -2,7 +2,7 @@
 layout: layouts/post.njk
 title: Reactivity without the runtime
 description: Keeping reactive UI behavior close to the browser and easy to reason about.
-image: /images/blog/reactivity-without-the-runtime.svg
+image: /images/illustrations/scalpel.svg
 date: 2026-09-28
 tags:
   - ScalpelJS

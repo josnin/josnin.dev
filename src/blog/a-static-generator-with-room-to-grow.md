@@ -2,7 +2,7 @@
 layout: layouts/post.njk
 title: A static generator with room to grow
 description: Drawing a practical boundary between a generator core and its plugin ecosystem.
-image: /images/blog/a-static-generator-with-room-to-grow.svg
+image: /images/illustrations/static.svg
 date: 2026-09-14
 tags:
   - Pyjan26

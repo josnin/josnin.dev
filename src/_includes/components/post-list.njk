@@ -1,5 +1,5 @@
 {% macro postList(posts, skipFirst=false, presentation='archive') %}
-<div class="publication-list publication-list--{{ presentation }}">
+<div class="publication-list">
   {% for post in posts %}
     {% if not (skipFirst and loop.first) %}
     <article class="publication-entry">
@@ -8,11 +8,9 @@
         <span>{{ post.data.tags | join(' / ') }}</span>
       </div>
       <div class="publication-copy">
-        <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+        <h3><a href="{{ post.url }}">{{ post.data.title }} <span aria-hidden="true">↗</span></a></h3>
         <p>{{ post.data.description }}</p>
-        <a class="publication-action" href="{{ post.url }}">Read article <span aria-hidden="true">↗</span></a>
       </div>
-      {% if post.data.image %}<img class="publication-image" src="{{ post.data.image }}" data-light-src="{{ post.data.image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" loading="lazy" decoding="async" />{% endif %}
     </article>
     {% endif %}
   {% endfor %}

@@ -2,7 +2,7 @@
 layout: layouts/post.njk
 title: The scaffold is the first architecture
 description: "A project generator does more than create files: it introduces a set of defaults."
-image: /images/blog/the-scaffold-is-the-first-architecture.svg
+image: /images/illustrations/systems.svg
 date: 2026-09-21
 tags:
   - Tooling

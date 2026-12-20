@@ -4,60 +4,45 @@ title: Josnin.DEV — Engineering Lab for Systems & AI
 description: Josnin.DEV is an independent engineering lab building systems and tools while exploring applied AI and AI-driven development through open-source projects.
 permalink: /index.html
 ---
-<section class="home-masthead" aria-labelledby="hero-title">
-  <div class="masthead-overline">
-    <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span>Independent engineering lab</p>
-    <p class="masthead-edition">Index 001 / 2027</p>
-  </div>
-
-  <div class="hero-grid">
-    <div class="hero-headline">
-      <p class="hero-kicker">Systems / Tools / Applied AI</p>
-      <h1 id="hero-title">Make the<br /><span>complex</span><br />useful.</h1>
-      <p class="hero-line-3">Josnin is an independent engineering lab exploring software that helps ideas move from rough edge to working system.</p>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Independent engineering lab</p>
+    <h1 id="hero-title">Ideas into<br /><em>working systems.</em></h1>
+    <p class="hero-description">Exploring reactive software, developer tools, and applied AI through open-source projects.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#work">Explore the projects <span aria-hidden="true">↘</span></a>
+      <a class="text-link" href="/blog/">Read field notes <span aria-hidden="true">↗</span></a>
     </div>
-    <figure class="hero-visual">
-      <img src="/images/brand/hero-collage.svg" data-light-src="/images/brand/hero-collage-light.svg" alt="Abstract collage of connected system components" width="1200" height="700" decoding="async" />
-      <figcaption><span>Signal / 01</span> A small lab for large questions</figcaption>
-    </figure>
   </div>
-
-  <div class="hero-bottom">
-    <div class="hero-cta-group">
-      <a class="btn-primary" href="#work">See the work <span aria-hidden="true">↓</span></a>
-      <a class="btn-secondary" href="/blog/">Read the notes <span aria-hidden="true">↗</span></a>
-    </div>
-    <p class="hero-note">Open source<br />Based in the Philippines<br />Working in public</p>
-  </div>
-
-  <nav class="category-index" aria-label="Project categories">
-    <a href="#scalpel"><span>01</span><strong>ScalpelJS ecosystem</strong><span aria-hidden="true">↓</span></a>
-    <a href="#ai"><span>02</span><strong>AI exploration</strong><span aria-hidden="true">↓</span></a>
-    <a href="#static"><span>03</span><strong>Static site generation</strong><span aria-hidden="true">↓</span></a>
-    <a href="#systems"><span>04</span><strong>E-commerce &amp; systems</strong><span aria-hidden="true">↓</span></a>
-  </nav>
+  <figure class="hero-art">
+    <img src="/images/illustrations/lab.svg" alt="" width="720" height="600" />
+    <figcaption><span>THE LAB</span><span>Thoughtful software, built in the open.</span></figcaption>
+  </figure>
 </section>
 
 <section class="work-intro" id="work" aria-labelledby="work-title">
-  <div class="work-intro-heading">
-    <p class="eyebrow">Selected work / 01—04</p>
-    <h2 id="work-title">A working<br /><span>catalogue.</span></h2>
+  <div><p class="eyebrow">01 / THE PROJECTS</p><h2 id="work-title">A closer look<br /><em>at the work.</em></h2></div>
+  <div class="work-intro-copy">
+    <p>Experiments and tools across reactive systems, applied AI, static generation, and distributed applications.</p>
+    <p class="context-note">These projects explore ideas and are not actively maintained production utilities. The ScalpelJS ecosystem and Pyjan26 suite are production-ready.</p>
   </div>
-  <p>Projects across reactive systems, applied AI, static generation, and distributed applications.</p>
-  <aside class="project-context" aria-label="Project context">
-    <p><strong>Project context</strong> — These projects are lab experiments in systems, architecture, applied AI, and developer tooling, built to test ideas and stay hands-on; they are not actively maintained production utilities.</p>
-    <p>The ScalpelJS &amp; Reactivity Ecosystem and Pyjan26 suite are production-ready.</p>
-  </aside>
 </section>
+
+<nav class="category-index" aria-label="Project categories">
+  <a href="#scalpel"><span>01</span> Reactivity <span aria-hidden="true">↗</span></a>
+  <a href="#ai"><span>02</span> Applied AI <span aria-hidden="true">↗</span></a>
+  <a href="#static"><span>03</span> Static generation <span aria-hidden="true">↗</span></a>
+  <a href="#systems"><span>04</span> Distributed systems <span aria-hidden="true">↗</span></a>
+</nav>
 
 {% from "components/project-section.njk" import projectSection %}
 {% from "components/post-list.njk" import postList %}
-{{ projectSection(collections.projects, 'scalpel', '01', 'ScalpelJS & Reactivity Ecosystem', 'A cohesive suite of reactive Web Component libraries built around surgical updates and plain JavaScript.', 'ecosystem') }}
-{{ projectSection(collections.projects, 'ai', '02', 'AI Exploration', 'Experiments with local models and retrieval augmented generation.', 'experiment') }}
-{{ projectSection(collections.projects, 'static', '03', 'Static Site Generation', 'A Python-based generator and its extensible plugin ecosystem.', 'generator') }}
-{{ projectSection(collections.projects, 'systems', '04', 'E-commerce & Distributed Systems', 'Application and backend explorations across commerce, APIs, and realtime messaging.', 'directory') }}
+{{ projectSection(collections.projects, 'scalpel', '01', 'ScalpelJS & Reactivity', 'Reactive Web Component libraries built around surgical updates and plain JavaScript.') }}
+{{ projectSection(collections.projects, 'ai', '02', 'AI Exploration', 'Experiments with local models and retrieval augmented generation.') }}
+{{ projectSection(collections.projects, 'static', '03', 'Static Site Generation', 'A Python-based generator and its extensible plugin ecosystem.') }}
+{{ projectSection(collections.projects, 'systems', '04', 'E-commerce & Distributed Systems', 'Applications and backend explorations across commerce, APIs, and realtime messaging.') }}
 
 <section class="writing-section" aria-labelledby="writing-title">
-  <div class="writing-heading"><div><p class="eyebrow">05 / FIELD NOTES</p><h2 id="writing-title">Writing &amp; Research</h2></div><a class="all-posts" href="/blog/">All posts <span aria-hidden="true">↗</span></a></div>
-  {{ postList(collections.posts, false, 'home') }}
+  <div class="writing-heading"><div><p class="eyebrow">02 / FIELD NOTES</p><h2 id="writing-title">Notes from the work.</h2></div><a class="text-link" href="/blog/">View all articles <span aria-hidden="true">↗</span></a></div>
+  {{ postList(collections.posts) }}
 </section>

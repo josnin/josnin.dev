@@ -8,7 +8,7 @@ layout: layouts/base.njk
     <h1>{{ title }}</h1>
     <p class="post-deck">{{ description }}</p>
   </header>
-  {% if image %}<img class="post-cover" src="{{ image }}" data-light-src="{{ image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" decoding="async" />{% endif %}
+  {% if image %}<img class="post-cover" src="{{ image }}" alt="" width="720" height="480" decoding="async" />{% endif %}
   <div class="post-reading-layout">
     <aside class="post-sidebar" aria-label="Article details">
       <p class="eyebrow">Filed under</p>

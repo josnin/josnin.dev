@@ -29,7 +29,7 @@ permalink: /blog/index.html
       <p>{{ leadPost.data.description }}</p>
       <a class="publication-action" href="{{ leadPost.url }}">Read the latest <span aria-hidden="true">↗</span></a>
     </div>
-    {% if leadPost.data.image %}<img src="{{ leadPost.data.image }}" data-light-src="{{ leadPost.data.image | replace('.svg', '-light.svg') }}" alt="" width="1200" height="700" decoding="async" />{% endif %}
+    {% if leadPost.data.image %}<img src="{{ leadPost.data.image }}" alt="" width="720" height="480" decoding="async" />{% endif %}
     <p class="lead-story-tags">{{ leadPost.data.tags | join(' / ') }}</p>
   </article>
   {% endif %}

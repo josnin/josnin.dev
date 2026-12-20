@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <rect width="800" height="420" fill="#11181c"/>
+  <g transform="translate(45 45) scale(3)" fill="none" stroke-width="8.94427191" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 52 21.11145618 V 59 A 14.47213595 14.47213595 0 0 1 23.05572809 59" stroke="#f3f5ef"/>
+    <path d="M 37.52786405 73.47213595 H 60.94427191" stroke="#a9e5d2"/>
+  </g>
+  <g fill="none" stroke="#78948e" stroke-width="1.5">
+    <circle cx="157.58359215" cy="222" r="43.41640785" stroke-dasharray="4 5"/>
+    <path d="M 245 108.33436854 V 222 M 237 108.33436854 H 253 M 237 222 H 253 M 157.58359215 302 H 227.83281573 M 157.58359215 294 V 310 M 227.83281573 294 V 310 M 114.1671843 222 H 157.58359215"/>
+  </g>
+  <g fill="#a4b8b5" font-family="Arial, sans-serif" font-size="14">
+    <text x="255" y="169">37.889</text>
+    <text x="165" y="327">23.416</text>
+    <text x="70" y="168">r = 14.472</text>
+    <text x="68" y="372">Dimensions shown on the path centerlines.</text>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="365" y="94" fill="#f3f5ef" font-size="27" font-weight="700">Golden-ratio construction</text>
+    <text x="365" y="138" fill="#a4b8b5" font-size="15">Each consecutive measurement is 1.618× the next.</text>
+    <text x="365" y="194" fill="#f3f5ef" font-size="19">Stem / cursor</text>
+    <text x="715" y="194" fill="#a9e5d2" font-size="19" text-anchor="end">1.618</text>
+    <text x="365" y="239" fill="#f3f5ef" font-size="19">Cursor / arc radius</text>
+    <text x="715" y="239" fill="#a9e5d2" font-size="19" text-anchor="end">1.618</text>
+    <text x="365" y="284" fill="#f3f5ef" font-size="19">Arc radius / stroke</text>
+    <text x="715" y="284" fill="#a9e5d2" font-size="19" text-anchor="end">1.618</text>
+    <text x="365" y="344" fill="#a4b8b5" font-size="15">Typography is not constrained by this grid.</text>
+  </g>
+</svg>

@@ -17,10 +17,11 @@ function readGeometry(name) {
 }
 
 test('brand marks share golden-ratio geometry and a tangent cursor', () => {
-  const names = ['josnin-proportioned-dark.svg', 'josnin-proportioned-light.svg', 'josnin-proportioned-icon.svg'];
+  const names = ['josnin-bold-dark.svg', 'josnin-bold-light.svg', 'josnin-bold-icon.svg', 'josnin-golden-construction.svg'];
   const marks = names.map(readGeometry);
   assert.deepEqual(marks[1], marks[0]);
   assert.deepEqual(marks[2], marks[0]);
+  assert.deepEqual(marks[3], marks[0]);
 
   const { x, top, baseline, rx, ry, endX, endY, cursorX, cursorY, cursorEnd, stroke } = marks[0];
   const cursorLength = cursorEnd - cursorX;
@@ -31,7 +32,7 @@ test('brand marks share golden-ratio geometry and a tangent cursor', () => {
   close(cursorY, baseline + rx);
   close(cursorLength / rx, phi);
   close((baseline - top) / cursorLength, phi);
-  close(rx / stroke, phi ** 2);
+  close(rx / stroke, phi);
 
   for (const name of names.slice(0, 2)) {
     const svg = readFileSync(new URL(`../src/images/brand/${name}`, import.meta.url), 'utf8');

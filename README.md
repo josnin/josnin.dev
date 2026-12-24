@@ -76,4 +76,16 @@ The public URL for canonical links and the sitemap is set in `src/_data/site.jso
 Eleventy generates `sitemap.xml`, `robots.txt`, and the search index during the build.
 Field Notes search runs in the browser; project and article pages remain accessible without JavaScript.
 
+The build also creates `_site/404.html`. To serve it for missing pages with Nginx, add this inside the site's existing `server` block, then test and reload Nginx:
+
+```nginx
+error_page 404 /404.html;
+```
+
+```sh
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+Ensure the generated `404.html` is present in Nginx's configured document root. Avoid using it as a `try_files` fallback, which can return a successful HTTP status for missing pages. Verify with `curl -i https://josnin.dev/a-page-that-does-not-exist`; the response should have status `404`.
+
 Shared Nunjucks layouts and components live in `src/_includes/`; global styles are in `src/css/site.css`.

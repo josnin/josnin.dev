@@ -69,6 +69,14 @@ img { display: block; max-width: 100%; }
 .text-link, .publication-action, .back-link, .post-sidebar-link, .project-repo { display: inline-flex; gap: .5rem; align-items: center; color: var(--accent); font-size: .85rem; font-weight: 650; }
 .text-link:hover, .publication-action:hover, .back-link:hover, .post-sidebar-link:hover, .project-repo:hover { text-decoration: underline; text-underline-offset: .25em; }
 
+/* Not found */
+.error-page { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(2rem, 6vw, 6rem); }
+.error-copy { display: grid; justify-items: start; gap: 1.7rem; }
+.error-copy h1 { font-size: clamp(3.2rem, 6.5vw, 6rem); font-weight: 750; letter-spacing: -.075em; line-height: 1; }
+.error-copy h1 span { color: var(--muted); }
+.error-description { max-width: 42ch; color: var(--muted); font-size: 1.05rem; }
+.error-code { color: var(--border); font-family: var(--mono); font-size: clamp(6rem, 18vw, 15rem); font-weight: 700; letter-spacing: -.12em; line-height: 1; }
+
 /* Homepage */
 .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(19rem, .85fr); gap: clamp(3rem, 7vw, 7rem); align-items: center; }
 .hero-copy { display: grid; justify-items: start; gap: 1.7rem; }
@@ -212,7 +220,8 @@ img { display: block; max-width: 100%; }
   .site-header { min-height: 5rem; gap: 1rem; }
   .primary-nav { gap: .9rem; }
   .primary-nav .nav-connect { display: none; }
-  .hero, .work-intro, .project-section { grid-template-columns: 1fr; }
+  .hero, .work-intro, .project-section, .error-page { grid-template-columns: 1fr; }
+  .error-code { font-size: clamp(6rem, 25vw, 10rem); }
   .hero { gap: 2.75rem; }
   .hero-index { max-width: 36rem; width: 100%; }
   .work-intro { gap: 1.5rem; }

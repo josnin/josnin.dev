@@ -137,9 +137,9 @@ img { display: block; max-width: 100%; }
 .archive-index span, .lead-story-tags, .post-sidebar li { color: var(--muted); font-family: var(--mono); font-size: .68rem; }
 .archive-index strong { color: var(--heading); font-size: 3rem; font-weight: 650; letter-spacing: -.07em; line-height: 1; }
 .archive-index a { color: var(--accent); font-size: .8rem; }
-.blog-search-shortcut, .blog-search-form { display: grid; justify-items: start; gap: .75rem; }
+.blog-search-form { display: grid; justify-items: start; gap: .75rem; }
 .blog-search-content:not([hidden]) { display: grid; gap: 2rem; }
-.blog-search-shortcut label, .blog-search-form label { color: var(--muted); font-family: var(--mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
+.blog-search-form label { color: var(--muted); font-family: var(--mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
 .search-controls { display: flex; width: min(100%, 34rem); gap: .5rem; }
 .search-controls input { flex: 1; min-width: 0; padding: .7rem .8rem; border: 1px solid var(--border); border-radius: .3rem; background: var(--surface); color: var(--heading); font: inherit; }
 .search-controls button { padding: .7rem 1rem; border: 1px solid var(--accent); border-radius: .3rem; background: var(--accent); color: var(--accent-ink); font-weight: 650; cursor: pointer; }

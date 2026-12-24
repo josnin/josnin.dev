@@ -1,7 +1,7 @@
 ---
 layout: layouts/post.njk
 title: Keeping AI-assisted work reviewable
-description: Why previews and explicit approval matter when AI suggestions reach a local workspace.
+description: A practical checklist for reviewing AI-proposed edits and commands before they reach your workspace.
 date: 2026-12-24
 tags:
   - AI
@@ -9,18 +9,32 @@ tags:
 navSection: blog
 permalink: /blog/keeping-ai-assisted-work-reviewable/index.html
 ---
-An AI assistant can suggest a useful change quickly. That speed also makes it easy to accept an edit or command before understanding its effect. A good development workflow should make the proposed action visible before it changes the workspace.
+An AI assistant can suggest a useful change quickly. Before allowing it to edit files or run commands, establish what is already in your workspace and review each proposed action.
 
-## Put review before execution
+## 1. Check the starting state
 
-A diff preview helps a developer see what a file edit would change. Showing the actual command before it runs serves the same purpose: it gives the person responsible for the workspace a chance to check the scope and intent.
+In a Git repository, inspect the existing work before starting:
 
-Approval is a checkpoint, not a guarantee of safety. A change can still be incorrect, expose sensitive information, or have consequences outside the part of the project being edited. Reviewing the surrounding code, checking command arguments, and running appropriate tests remain important.
+```sh
+git status --short
+git diff
+git diff --cached
+```
 
-## Two ways to keep a person involved
+`git diff` shows unstaged changes to tracked files; `git diff --cached` shows staged changes. Untracked files appear in `git status`, but not in those diffs. Inspect them separately when relevant, without exposing secrets. Knowing the starting state helps you avoid attributing existing work to the assistant or accidentally including it in a later commit.
 
-[Velocity-Mode](https://github.com/josnin/velocity-mode) is a keyboard-first coding-agent CLI. It supports provider choice and asks for approval before actions such as writes, commands, Git staging, and commits.
+## 2. Start with a narrow request
 
-[Free-hand](https://github.com/josnin/free-hand) takes a manual approach: paste a chat assistant's JSON tool calls into the CLI, review operations that need approval, and return the results to the chat. It does not make AI-provider network requests itself.
+Ask the assistant to inspect the relevant files and explain a small proposed change before asking it to edit. For example: “Read the project README and describe where the configuration lives; do not make changes.” Do not include credentials or private data in a prompt or file sent to a provider.
 
-The interfaces differ, but both make room for a deliberate decision between a suggestion and an action. That boundary is useful whether the task is a small edit or a larger exploration.
+## 3. Review the proposed action
+
+For an edit, read the diff and check that the affected paths and changes match the task. For a command, read the entire command and its arguments, including any network access or changes outside the intended scope. Deny an action you do not understand and ask for an explanation or a narrower proposal.
+
+In [Velocity-Mode](https://github.com/josnin/velocity-mode), writes, commands, Git staging, and commits require approval; press `y` to allow or `n` to deny. [Free-hand](https://github.com/josnin/free-hand) previews edits and new files, or shows the exact command, before operations that require approval. Its chat-to-tool workflow is explained in [How to use Velocity-Mode and Free-hand](/blog/two-ways-to-work-with-ai-in-the-terminal/).
+
+## 4. Verify before finishing
+
+After an approved change, inspect `git status` and the relevant diffs again. Run tests appropriate to the change, review any failures, and select only the intended files if you decide to stage or commit.
+
+Approval is a checkpoint, not a guarantee of safety. A change can still be incorrect or affect something outside the area being edited, and these tools are not a substitute for an operating-system sandbox.

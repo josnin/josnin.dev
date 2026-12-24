@@ -11,7 +11,7 @@ layout: layouts/base.njk
   <div class="post-reading-layout">
     <aside class="post-sidebar" aria-label="Article details">
       <p class="eyebrow">Filed under</p>
-      <ul>{% for tag in tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+      <ul>{% for tag in tags %}<li><a href="{{ tag | blogTagUrl }}">{{ tag }}</a></li>{% endfor %}</ul>
       <a class="post-sidebar-link" href="/blog/">All articles <span aria-hidden="true">↗</span></a>
     </aside>
     <div class="markdown-content">{{ content | safe }}</div>

@@ -3,10 +3,16 @@ layout: layouts/listing.njk
 title: Field Notes — Josnin.DEV
 description: Field notes on AI-assisted development, software systems, reactive frameworks, and developer tools.
 navSection: blog
-permalink: /blog/index.html
+pagination:
+  data: collections.posts
+  size: 3
+  alias: archivePosts
+  generatePageOnEmptyData: true
+permalink: "/blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}index.html"
 ---
 {% from "components/post-list.njk" import postList %}
-{% set leadPost = collections.posts | first %}
+{% from "components/blog-navigation.njk" import tagNavigation, paginationNavigation %}
+{% set leadPost = archivePosts | first if pagination.pageNumber == 0 else false %}
 <section class="listing-page" aria-labelledby="blog-title">
   <header class="blog-masthead">
     <div class="blog-masthead-copy">
@@ -21,6 +27,7 @@ permalink: /blog/index.html
       <a href="/">Back to projects <span aria-hidden="true">↗</span></a>
     </aside>
   </header>
+  {{ tagNavigation(collections.blogTags, collections.posts | length) }}
   {% if leadPost %}
   <article class="lead-story" aria-labelledby="lead-story-title">
     <div class="lead-story-copy">
@@ -30,11 +37,12 @@ permalink: /blog/index.html
       <a class="publication-action" href="{{ leadPost.url }}">Read the latest <span aria-hidden="true">↗</span></a>
     </div>
     <div class="lead-story-index" aria-hidden="true"><span>FIELD NOTES</span><strong>01<span> / {{ collections.posts | length }}</span></strong><span>LATEST ARTICLE</span></div>
-    <p class="lead-story-tags">{{ leadPost.data.tags | join(' / ') }}</p>
+    <p class="lead-story-tags">{% for tag in leadPost.data.tags %}<a href="{{ tag | blogTagUrl }}">{{ tag }}</a>{% if not loop.last %} / {% endif %}{% endfor %}</p>
   </article>
   {% endif %}
   <section class="archive-section" aria-labelledby="archive-heading">
-    <header><p class="eyebrow">From the archive</p><h2 id="archive-heading">More field notes</h2></header>
-    {{ postList(collections.posts, true, 'archive') }}
+    <header><p class="eyebrow">From the archive</p><h2 id="archive-heading">{{ 'More field notes' if leadPost else 'Field notes' }}</h2></header>
+    {% if archivePosts.length %}{{ postList(archivePosts, leadPost) }}{% else %}<p>No field notes yet.</p>{% endif %}
+    {{ paginationNavigation(pagination.hrefs, pagination.pageNumber, pagination.href.previous, pagination.href.next) }}
   </section>
 </section>

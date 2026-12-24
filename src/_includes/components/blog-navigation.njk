@@ -1,0 +1,27 @@
+{% macro tagNavigation(tags, totalPosts, activeTag='') %}
+{% if tags.length %}
+<nav class="tag-browser" aria-label="Browse field notes by tag">
+  <span>Browse by topic</span>
+  <div class="tag-browser-links">
+    <a href="/blog/"{% if not activeTag %} aria-current="page"{% endif %}>All <span>{{ totalPosts }}</span></a>
+    {% for tag in tags %}
+    <a href="{{ tag.name | blogTagUrl }}"{% if activeTag == tag.slug %} aria-current="page"{% endif %}>{{ tag.name }} <span>{{ tag.posts | length }}</span></a>
+    {% endfor %}
+  </div>
+</nav>
+{% endif %}
+{% endmacro %}
+
+{% macro paginationNavigation(hrefs, current, previous, next) %}
+{% if hrefs.length > 1 %}
+<nav class="pagination-nav" aria-label="Field notes pages">
+  {% if previous %}<a href="{{ previous }}" rel="prev">← Previous</a>{% endif %}
+  <div class="pagination-pages">
+    {% for href in hrefs %}
+    <a href="{{ href }}" aria-label="Page {{ loop.index }}"{% if current == loop.index0 %} aria-current="page"{% endif %}>{{ loop.index }}</a>
+    {% endfor %}
+  </div>
+  {% if next %}<a href="{{ next }}" rel="next">Next →</a>{% endif %}
+</nav>
+{% endif %}
+{% endmacro %}

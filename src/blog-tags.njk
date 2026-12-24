@@ -1,0 +1,35 @@
+---
+layout: layouts/listing.njk
+navSection: blog
+pagination:
+  data: collections.blogTagPages
+  size: 1
+  alias: tagPage
+permalink: "{{ tagPage.url }}index.html"
+eleventyComputed:
+  title: "{{ tagPage.name }} — Field Notes — Josnin.DEV"
+  description: "Field notes tagged {{ tagPage.name }}."
+---
+{% from "components/post-list.njk" import postList %}
+{% from "components/blog-navigation.njk" import tagNavigation, paginationNavigation %}
+<section class="listing-page" aria-labelledby="tag-title">
+  <header class="blog-masthead">
+    <div class="blog-masthead-copy">
+      <p class="eyebrow">Field notes / Topic</p>
+      <h1 id="tag-title">{{ tagPage.name }}</h1>
+      <p>Articles about {{ tagPage.name }}.</p>
+    </div>
+    <aside class="archive-index" aria-label="Topic details">
+      <span>Articles</span>
+      <strong>{{ tagPage.total }}</strong>
+      <span>Newest first</span>
+      <a href="/blog/">All field notes <span aria-hidden="true">↗</span></a>
+    </aside>
+  </header>
+  {{ tagNavigation(collections.blogTags, collections.posts | length, tagPage.slug) }}
+  <section class="archive-section" aria-labelledby="tag-articles">
+    <header><p class="eyebrow">Topic archive</p><h2 id="tag-articles">Field notes</h2></header>
+    {{ postList(tagPage.posts) }}
+    {{ paginationNavigation(tagPage.hrefs, tagPage.pageNumber, tagPage.previous, tagPage.next) }}
+  </section>
+</section>

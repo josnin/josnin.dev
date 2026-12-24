@@ -137,6 +137,20 @@ img { display: block; max-width: 100%; }
 .archive-index span, .lead-story-tags, .post-sidebar li { color: var(--muted); font-family: var(--mono); font-size: .68rem; }
 .archive-index strong { color: var(--heading); font-size: 3rem; font-weight: 650; letter-spacing: -.07em; line-height: 1; }
 .archive-index a { color: var(--accent); font-size: .8rem; }
+.tag-browser { display: grid; gap: .8rem; }
+.tag-browser > span { color: var(--muted); font-family: var(--mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
+.tag-browser-links { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tag-browser-links a { padding: .5rem .7rem; border: 1px solid var(--border); border-radius: .3rem; color: var(--text); font-size: .8rem; line-height: 1.2; }
+.tag-browser-links a span { margin-left: .2rem; color: var(--muted); font-family: var(--mono); font-size: .68rem; }
+.tag-browser-links a:hover { border-color: var(--accent); color: var(--heading); }
+.tag-browser-links a[aria-current="page"] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.tag-browser-links a[aria-current="page"] span { color: inherit; }
+.publication-meta a:hover, .lead-story-tags a:hover, .post-sidebar li a:hover { color: var(--accent); }
+.pagination-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; color: var(--text); font-size: .8rem; }
+.pagination-nav > a { padding: .5rem 0; }
+.pagination-pages { display: flex; flex-wrap: wrap; gap: .35rem; }
+.pagination-pages a { display: grid; place-items: center; min-width: 2.25rem; min-height: 2.25rem; border: 1px solid var(--border); border-radius: .3rem; }
+.pagination-pages a[aria-current="page"] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
 .lead-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(13rem, .65fr); grid-template-areas: "copy index" "tags index"; gap: 1rem clamp(2rem, 5vw, 5rem); align-items: center; padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--border); border-radius: .7rem; background: var(--raised); box-shadow: inset 0 1px 0 var(--edge), var(--shadow); }
 .lead-story-copy { grid-area: copy; display: grid; justify-items: start; gap: 1.2rem; }
 .lead-story-copy h2 { max-width: 18ch; font-size: clamp(2rem, 3.7vw, 3.5rem); font-weight: 700; letter-spacing: -.06em; line-height: 1.05; }

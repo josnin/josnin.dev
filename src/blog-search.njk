@@ -1,33 +1,34 @@
 ---
 layout: layouts/listing.njk
-title: Search Field Notes — Josnin.DEV
-description: Search field notes by title, topic, or article content.
-navSection: blog
+title: Search — Josnin.DEV
+description: Search projects and field notes by title, topic, or content.
+navSection: search
+noindex: true
 permalink: /blog/search/index.html
 ---
 <section class="listing-page" aria-labelledby="search-title">
   <header class="blog-masthead">
     <div class="blog-masthead-copy">
-      <p class="eyebrow">Field notes / Search</p>
-      <h1 id="search-title">Search the notes.</h1>
-      <p>Find articles by title, topic, or content.</p>
+      <p class="eyebrow">Projects / Field notes</p>
+      <h1 id="search-title">Search the site.</h1>
+      <p>Find projects and articles by title, topic, or content.</p>
     </div>
     <a class="text-link" href="/blog/">All field notes <span aria-hidden="true">↗</span></a>
   </header>
   <div class="blog-search-content" data-blog-search hidden>
     <form class="blog-search-form" action="/blog/search/" method="get" role="search">
-      <label for="search-query">Search field notes</label>
+      <label for="search-query">Search projects and field notes</label>
       <div class="search-controls">
-        <input id="search-query" type="search" name="q" placeholder="Search articles" autocomplete="off">
+        <input id="search-query" type="search" name="q" placeholder="Search the site" autocomplete="off">
         <button type="submit">Search</button>
       </div>
     </form>
     <section class="archive-section" aria-labelledby="search-results-title">
       <h2 id="search-results-title">Results</h2>
       <p class="search-status" role="status" aria-live="polite" data-search-status>Enter a search term.</p>
-      <div class="publication-list" data-search-results></div>
+      <div class="search-results" data-search-results></div>
     </section>
   </div>
-  <noscript><p>Search requires JavaScript. You can still <a class="text-link" href="/blog/">browse all field notes</a>.</p></noscript>
+  <noscript><p>Search requires JavaScript. You can still browse <a class="text-link" href="/">projects</a> and <a class="text-link" href="/blog/">field notes</a>.</p></noscript>
 </section>
 <script type="module" src="/js/blog-search.js"></script>

@@ -30,20 +30,23 @@ export function initBlogSearch(root) {
     return index
   }
 
-  function showPost(post) {
+  function showResult(post) {
     const article = document.createElement('article')
     article.className = 'publication-entry'
     const meta = document.createElement('div')
     meta.className = 'publication-meta'
-    const time = document.createElement('time')
-    time.dateTime = post.date
-    time.textContent = post.displayDate
+    if (post.date) {
+      const time = document.createElement('time')
+      time.dateTime = post.date
+      time.textContent = post.displayDate
+      meta.append(time)
+    }
     const tags = document.createElement('span')
     tags.textContent = (post.tags || []).join(' / ')
-    meta.append(time, tags)
+    meta.append(tags)
     const copy = document.createElement('div')
     copy.className = 'publication-copy'
-    const heading = document.createElement('h3')
+    const heading = document.createElement('h4')
     const link = document.createElement('a')
     link.href = post.url
     link.textContent = post.title
@@ -53,6 +56,18 @@ export function initBlogSearch(root) {
     copy.append(heading, description)
     article.append(meta, copy)
     return article
+  }
+
+  function showGroup(label, matches) {
+    const section = document.createElement('section')
+    section.className = 'search-result-group'
+    const heading = document.createElement('h3')
+    heading.textContent = label
+    const list = document.createElement('div')
+    list.className = 'publication-list'
+    list.append(...matches.map(showResult))
+    section.append(heading, list)
+    return section
   }
 
   async function update() {
@@ -73,9 +88,14 @@ export function initBlogSearch(root) {
       if (current !== request) return
       const matches = searchPosts(posts, query)
       status.textContent = matches.length
-        ? `${matches.length} ${matches.length === 1 ? 'article' : 'articles'} found.`
-        : 'No articles found. Try different search terms.'
-      results.replaceChildren(...matches.map(showPost))
+        ? `${matches.length} ${matches.length === 1 ? 'result' : 'results'} found.`
+        : 'No results found. Try different search terms.'
+      const groups = [
+        ['Projects', matches.filter((item) => item.type === 'project')],
+        ['Field Notes', matches.filter((item) => item.type === 'post')],
+      ]
+      results.replaceChildren(...groups.filter(([, items]) => items.length)
+        .map(([label, items]) => showGroup(label, items)))
     } catch {
       if (current === request) status.textContent = 'Search could not load. Try again.'
     }

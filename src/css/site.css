@@ -40,8 +40,8 @@
 html { min-width: 320px; background: var(--bg); scroll-behavior: smooth; scroll-padding-top: 2rem; }
 body { margin: 0; background: var(--bg); color: var(--text); font-size: 1rem; line-height: 1.65; }
 ::selection { color: var(--accent-ink); background: var(--accent); }
-h1, h2, h3, p { margin: 0; }
-h1, h2, h3 { color: var(--heading); }
+h1, h2, h3, h4, p { margin: 0; }
+h1, h2, h3, h4 { color: var(--heading); }
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--accent); }
 a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
@@ -122,7 +122,7 @@ img { display: block; max-width: 100%; }
 .publication-entry { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 2rem; padding: 1.7rem 0; border-bottom: 1px solid var(--border); }
 .publication-meta { display: grid; align-content: start; gap: .35rem; color: var(--muted); font-family: var(--mono); font-size: .68rem; }
 .publication-copy { display: grid; gap: .5rem; }
-.publication-copy h3 { font-size: clamp(1.2rem, 2vw, 1.65rem); letter-spacing: -.04em; line-height: 1.2; }
+.publication-copy h3, .publication-copy h4 { font-size: clamp(1.2rem, 2vw, 1.65rem); letter-spacing: -.04em; line-height: 1.2; }
 .publication-copy h3 span { color: var(--accent); font-size: .75em; }
 .publication-copy p { max-width: 56ch; color: var(--muted); font-size: .9rem; }
 
@@ -145,6 +145,8 @@ img { display: block; max-width: 100%; }
 .search-controls button { padding: .7rem 1rem; border: 1px solid var(--accent); border-radius: .3rem; background: var(--accent); color: var(--accent-ink); font-weight: 650; cursor: pointer; }
 .search-controls button:hover { background: var(--heading); border-color: var(--heading); color: var(--bg); }
 .search-status { color: var(--muted); }
+.search-results, .search-result-group { display: grid; gap: 1rem; }
+.search-result-group h3 { font-size: 1.3rem; letter-spacing: -.03em; }
 .tag-browser { display: grid; gap: .8rem; }
 .tag-browser > span { color: var(--muted); font-family: var(--mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
 .tag-browser-links { display: flex; flex-wrap: wrap; gap: .5rem; }

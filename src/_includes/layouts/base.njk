@@ -4,8 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#11181c" />
-    <meta name="description" content="{{ description or 'Software engineering and open-source projects exploring reactive systems, developer tools, and applied AI.' }}" />
-    <title>{{ title or 'Josnin.DEV — Software Engineering & Open Source' }}</title>
+    {% set pageTitle = title or 'Josnin.DEV — Software Engineering & Open Source' %}
+    {% set pageDescription = description or 'Software engineering and open-source projects exploring reactive systems, developer tools, and applied AI.' %}
+    <meta name="description" content="{{ pageDescription }}" />
+    <title>{{ pageTitle }}</title>
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+    {% if noindex %}<meta name="robots" content="noindex, follow" />{% endif %}
+    <meta property="og:site_name" content="{{ site.name }}" />
+    <meta property="og:title" content="{{ pageTitle }}" />
+    <meta property="og:description" content="{{ pageDescription }}" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+    <meta property="og:type" content="{{ ogType or 'website' }}" />
+    {% if ogType == 'article' %}<meta property="article:published_time" content="{{ date | dateIso }}" />{% endif %}
     <link rel="icon" href="/images/brand/josnin-bold-icon.svg" type="image/svg+xml" />
     <script>
       try {
@@ -27,6 +37,7 @@
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Projects</a>
           <a href="/blog/"{% if navSection == 'blog' %} aria-current="page"{% endif %}>Field notes</a>
+          <a href="/blog/search/"{% if navSection == 'search' %} aria-current="page"{% endif %}>Search</a>
           <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode"><span data-theme-icon aria-hidden="true">☼</span><span data-theme-label>Dark</span></button>
           <a class="nav-connect" href="#connect">Connect <span aria-hidden="true">↗</span></a>
         </nav>

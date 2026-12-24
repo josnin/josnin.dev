@@ -3,11 +3,14 @@ layout: layouts/listing.njk
 title: Field Notes — Josnin.DEV
 description: Field notes on AI-assisted development, software systems, reactive frameworks, and developer tools.
 navSection: blog
+eleventyComputed:
+  title: "{% if pagination.pageNumber > 0 %}Field Notes — Page {{ pagination.pageNumber + 1 }} — Josnin.DEV{% else %}Field Notes — Josnin.DEV{% endif %}"
 pagination:
   data: collections.posts
   size: 3
   alias: archivePosts
   generatePageOnEmptyData: true
+  addAllPagesToCollections: true
 permalink: "/blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}index.html"
 ---
 {% from "components/post-list.njk" import postList %}

@@ -11,7 +11,7 @@
   </div>
   <div class="project-index">
     {% for project in sectionProjects %}
-    <article class="project-row">
+    <article class="project-row" id="project-{{ project.fileSlug }}">
       <span class="project-order">{{ project.data.order }}</span>
       <div class="project-copy">
         <h3>{{ project.data.title }}</h3>

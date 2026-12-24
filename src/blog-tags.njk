@@ -5,9 +5,10 @@ pagination:
   data: collections.blogTagPages
   size: 1
   alias: tagPage
+  addAllPagesToCollections: true
 permalink: "{{ tagPage.url }}index.html"
 eleventyComputed:
-  title: "{{ tagPage.name }} — Field Notes — Josnin.DEV"
+  title: "{{ tagPage.name }}{% if tagPage.pageNumber > 0 %} — Page {{ tagPage.pageNumber + 1 }}{% endif %} — Field Notes — Josnin.DEV"
   description: "Field notes tagged {{ tagPage.name }}."
 ---
 {% from "components/post-list.njk" import postList %}

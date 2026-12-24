@@ -3,13 +3,15 @@ import assert from 'node:assert/strict'
 import { initBlogSearch, searchPosts } from '../src/js/blog-search.js'
 
 const posts = [
-  { title: 'Café notes', description: 'Developer tools', tags: ['AI'], content: 'Review every command', url: '/blog/cafe/', date: '2026-01-01', displayDate: '01 Jan 2026' },
-  { title: 'Static sites', description: 'A guide', tags: ['Web'], content: 'Build your blog', url: '/blog/static/', date: '2025-01-01', displayDate: '01 Jan 2025' },
+  { type: 'post', title: 'Café notes', description: 'Developer tools', tags: ['AI'], content: 'Review every command', url: '/blog/cafe/', date: '2026-01-01', displayDate: '01 Jan 2026' },
+  { type: 'post', title: 'Static sites', description: 'A guide', tags: ['Web'], content: 'Build your blog', url: '/blog/static/', date: '2025-01-01', displayDate: '01 Jan 2025' },
+  { type: 'project', title: 'AI tools', description: 'An assistant', tags: ['ai'], url: '/#project-ai-tools' },
 ]
 
 test('searches all fields case-insensitively and requires every term', () => {
   assert.deepEqual(searchPosts(posts, ' CAFe command '), [posts[0]])
   assert.deepEqual(searchPosts(posts, 'ai developer'), [posts[0]])
+  assert.deepEqual(searchPosts(posts, 'assistant'), [posts[2]])
   assert.deepEqual(searchPosts(posts, 'blog'), [posts[1]])
   assert.deepEqual(searchPosts(posts, 'cafe blog'), [])
   assert.deepEqual(searchPosts(posts, '  '), [])
@@ -65,9 +67,21 @@ test('updates results, discards stale searches, and retries failed requests', as
   assert.equal(calls, 1)
   resolveFetch({ ok: true, json: async () => posts })
   await Promise.all([first, second])
-  assert.equal(status.textContent, '1 article found.')
-  assert.equal(results.children[0].children[1].children[0].children[0].textContent, 'Static sites')
+  assert.equal(status.textContent, '1 result found.')
+  assert.equal(results.children[0].children[0].textContent, 'Field Notes')
+  assert.equal(results.children[0].children[1].children[0].children[1].children[0].children[0].textContent, 'Static sites')
   assert.equal(new URL(location.href).searchParams.get('q'), 'blog')
+
+  input.value = 'ai'
+  await input.listeners.input()
+  assert.equal(status.textContent, '2 results found.')
+  assert.deepEqual(results.children.map((group) => group.children[0].textContent), ['Projects', 'Field Notes'])
+  assert.equal(results.children[0].children[1].children[0].children[1].children[0].children[0].href, '/#project-ai-tools')
+
+  input.value = 'missing'
+  await input.listeners.input()
+  assert.match(status.textContent, /No results found/)
+  assert.equal(results.children.length, 0)
 
   input.value = ''
   await input.listeners.input()
@@ -91,5 +105,5 @@ test('updates results, discards stale searches, and retries failed requests', as
   assert.match(failedStatus.textContent, /could not load/)
   globalThis.fetch = async () => ({ ok: true, json: async () => posts })
   await failedInput.listeners.input()
-  assert.equal(failedStatus.textContent, '1 article found.')
+  assert.equal(failedStatus.textContent, '2 results found.')
 })

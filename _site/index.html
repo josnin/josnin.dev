@@ -3,10 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090b0a" />
-    <meta name="description" content="Josnin.DEV is an independent engineering lab building systems and tools while exploring applied AI and AI-driven development through open-source projects." />
-    <title>Josnin.DEV — Engineering Lab for Systems &amp; AI</title>
-    <link rel="icon" href="/images/brand/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#11181c" />
+    
+    
+    <meta name="description" content="Open-source AI experiments and development tools, reactive software, and developer infrastructure." />
+    <title>Josnin.DEV — AI Experiments &amp; Software Engineering</title>
+    <link rel="canonical" href="https://josnin.dev/" />
+    
+    <meta property="og:site_name" content="Josnin.DEV" />
+    <meta property="og:title" content="Josnin.DEV — AI Experiments &amp; Software Engineering" />
+    <meta property="og:description" content="Open-source AI experiments and development tools, reactive software, and developer infrastructure." />
+    <meta property="og:url" content="https://josnin.dev/" />
+    <meta property="og:type" content="website" />
+    
+    <link rel="icon" href="/images/brand/josnin-bold-icon.svg" type="image/svg+xml" />
     <script>
       try {
         const theme = localStorage.getItem('site-theme');
@@ -20,323 +30,274 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-layout">
       <header class="site-header">
-        <a class="brand" href="/" aria-label="Josnin.DEV, home"><img class="brand-mark" src="/images/brand/mark.svg" data-light-src="/images/brand/mark-light.svg" alt="" width="48" height="48" /><span class="brand-copy"><strong>Josnin.DEV</strong><span>Independent Engineering Lab</span></span></a>
+        <div class="header-brand-group">
+          <a class="brand" href="/" aria-label="Josnin.DEV, home"><img class="brand-lockup" src="/images/brand/josnin-bold-dark.svg" data-dark-src="/images/brand/josnin-bold-dark.svg" data-light-src="/images/brand/josnin-bold-light.svg" alt="" width="240" height="148" /></a>
+        </div>
         <span class="site-status"><i aria-hidden="true"></i>Building in the open</span>
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="/" aria-current="page">Projects</a>
-          <a href="/blog/">Blog</a>
+          <a href="/blog/">Field notes</a>
           <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode"><span data-theme-icon aria-hidden="true">☼</span><span data-theme-label>Dark</span></button>
           <a class="nav-connect" href="#connect">Connect <span aria-hidden="true">↗</span></a>
         </nav>
       </header>
       <main id="main-content" class="main-content">
         <div class="home-layout">
-  <section class="home-masthead" aria-labelledby="hero-title">
-  <div class="masthead-overline">
-    <p class="eyebrow">Independent engineering lab</p>
-    <p class="masthead-edition">Josnin.DEV / 01</p>
-  </div>
-
-  <div class="hero-headline" aria-labelledby="hero-title">
-    <h1 id="hero-title" class="hero-line-2">Building systems</h1>
-    <span class="hero-line-3">Exploring applied AI and AI-driven development through open-source projects.</span>
-  </div>
-
-  <div class="hero-bottom">
-    <div class="hero-cta-group">
-      <a class="btn-pill" href="#work">Explore work <span aria-hidden="true">↓</span></a>
-      <a class="btn-outline-pill" href="/blog/">Field notes <span aria-hidden="true">↗</span></a>
+  <section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI experiments &amp; open source</p>
+    <h1 id="hero-title">AI tools.<br /><span>Human control.</span></h1>
+    <p class="hero-description">Exploring AI-assisted development through open-source tools and experiments, alongside reactive systems and developer infrastructure.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#ai">Explore AI experiments <span aria-hidden="true">↘</span></a>
+      <a class="text-link" href="/blog/">Read field notes <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-
-  <nav class="category-index" aria-label="Project categories">
-    <a href="#scalpel"><span>01</span><strong>ScalpelJS ecosystem</strong><span aria-hidden="true">↓</span></a>
-    <a href="#ai"><span>02</span><strong>AI exploration</strong><span aria-hidden="true">↓</span></a>
-    <a href="#static"><span>03</span><strong>Static site generation</strong><span aria-hidden="true">↓</span></a>
-    <a href="#systems"><span>04</span><strong>E-commerce &amp; systems</strong><span aria-hidden="true">↓</span></a>
-  </nav>
+  <section class="hero-index" aria-labelledby="featured-ai-title">
+    <div class="hero-index-header"><h2 id="featured-ai-title">Selected AI projects</h2><span>Open source</span></div>
+    
+    
+    
+    
+    <a class="hero-project" href="https://github.com/josnin/velocity-mode" target="_blank" rel="noreferrer"><span class="index-number">13</span><span><strong>Velocity-Mode</strong><small>A keyboard-first Python coding-agent CLI with Vim-style navigation, provider choice, action approvals, and locally resumable sessions.</small></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+    
+    
+    
+    <a class="hero-project" href="https://github.com/josnin/free-hand" target="_blank" rel="noreferrer"><span class="index-number">14</span><span><strong>Free-hand</strong><small>An AI-agnostic Python CLI for running pasted chat-generated tool calls locally, with previews and approval for risky actions.</small></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+    
+    
+    <nav class="hero-areas" aria-label="Project categories">
+      <span>Explore by area</span>
+      <div><a href="#ai">AI experiments</a><a href="#scalpel">Reactivity</a><a href="#static">Static generation</a><a href="#systems">Distributed systems</a></div>
+    </nav>
+  </section>
 </section>
 
 <section class="work-intro" id="work" aria-labelledby="work-title">
-  <div class="work-intro-heading">
-    <p class="eyebrow">Selected work / 01—04</p>
-    <h2 id="work-title">Ideas tested in<br /><em>practice.</em></h2>
+  <div><p class="eyebrow">01 / THE PROJECTS</p><h2 id="work-title">A closer look<br /><span>at the work.</span></h2></div>
+  <div class="work-intro-copy">
+    <p>Open-source work across applied AI, reactive systems, static generation, and distributed applications.</p>
+    <p class="context-note">Projects range from exploratory work to production-ready utilities, including the ScalpelJS ecosystem and Pyjan26 suite.</p>
   </div>
-  <p>Lab projects across reactive systems, applied AI, static generation, and distributed applications.</p>
-  <aside class="project-context" aria-label="Project context">
-    <p><strong>Project context</strong> — These projects are lab experiments in systems, architecture, applied AI, and developer tooling, built to test ideas and stay hands-on; they are not actively maintained production utilities.</p>
-    <p>The ScalpelJS &amp; Reactivity Ecosystem and Pyjan26 suite are production-ready.</p>
-  </aside>
 </section>
 
 
 
 
 
-<section class="project-section project-section--ecosystem" aria-labelledby="scalpel-heading" id="scalpel">
-  <div class="section-heading">
-    <div><p class="eyebrow"><span>01</span> / SCALPELJS &amp; REACTIVITY ECOSYSTEM</p><h2 id="scalpel-heading">ScalpelJS &amp; Reactivity Ecosystem</h2></div>
-    <p class="section-description">A cohesive suite of reactive Web Component libraries built around surgical updates and plain JavaScript.</p>
-  </div>
-  <div class="project-showcases">
-    
-      
-      <article class="project-feature">
-        <div class="project-feature-copy">
-          <p class="feature-kicker"><span>FEATURED</span><span> / 1</span></p>
-          <h3>ScalpelJS</h3>
-          <p class="project-description">Surgical DOM updates with Vanilla JavaScript. A lightweight ecosystem for building modern Web Component applications while keeping most of your code in plain Vanilla JavaScript.</p>
-          <div class="project-feature-meta"><span class="project-status is-ready"><i aria-hidden="true"></i>Production ready</span></div>
-        </div>
-        <img class="project-image" src="/images/projects/scalpeljs.svg" data-light-src="/images/projects/scalpeljs-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-      </article>
-      
-    
-      
-    
-      
-    
-      
-    
-      
-    
-      
-    
+<section class="project-section" aria-labelledby="ai-heading" id="ai">
+  <div class="section-intro">
+    <p class="eyebrow">AREA 01</p>
+    <h2 id="ai-heading">AI Experiments</h2>
+    <p>Open-source tools and experiments with coding agents, local models, and retrieval.</p>
+    <span class="section-number" aria-hidden="true">01<span>/ 04</span></span>
   </div>
   <div class="project-index">
     
-      
+    <article class="project-row" id="project-07-llama-medical">
+      <span class="project-order">7</span>
+      <div class="project-copy">
+        <h3>llama-medical</h3>
+        <p>Local RAG System for Medical Query Exploration utilizing Ollama and LangChain.</p>
+        <div class="project-meta"><span class="project-status">Experiment</span></div>
+      </div>
+    </article>
     
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/create-scalpeljs.svg" data-light-src="/images/projects/create-scalpeljs-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">2</span><h3>create-scalpeljs</h3></div>
-          <p class="project-description">The official scaffolding tool for the ScalpelJS Framework to quickly bootstrap high-performance Web Component projects.</p>
-          <div class="project-row-meta"><span class="project-status is-ready"><i aria-hidden="true"></i>Production ready</span></div>
-        </div>
-      </article>
-      
+    <article class="project-row" id="project-13-velocity-mode">
+      <span class="project-order">13</span>
+      <div class="project-copy">
+        <h3>Velocity-Mode</h3>
+        <p>A keyboard-first Python coding-agent CLI with Vim-style navigation, provider choice, action approvals, and locally resumable sessions.</p>
+        <div class="project-meta"><a class="project-repo" href="https://github.com/josnin/velocity-mode" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
     
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/redgin.svg" data-light-src="/images/projects/redgin-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">3</span><h3>redgin</h3></div>
-          <p class="project-description">A lightweight (~5.3kb) core reactive engine for building Web Components with surgical updates and fine-grained reactivity.</p>
-          <div class="project-row-meta"><span class="project-status is-ready"><i aria-hidden="true"></i>Production ready</span></div>
-        </div>
-      </article>
-      
-    
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/redgin-store.svg" data-light-src="/images/projects/redgin-store-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">4</span><h3>redgin-store</h3></div>
-          <p class="project-description">A lightweight state management library for web components, built on top of Redgin.</p>
-          <div class="project-row-meta"><span class="project-status is-ready"><i aria-hidden="true"></i>Production ready</span></div>
-        </div>
-      </article>
-      
-    
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/jong-router.svg" data-light-src="/images/projects/jong-router-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">5</span><h3>jong-router</h3></div>
-          <p class="project-description">A lightweight and simple-to-use web components router in Vanilla JavaScript.</p>
-          <div class="project-row-meta"><span class="project-status is-ready"><i aria-hidden="true"></i>Production ready</span></div>
-        </div>
-      </article>
-      
-    
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/pao-form.svg" data-light-src="/images/projects/pao-form-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">6</span><h3>pao-form</h3></div>
-          <p class="project-description">A lightweight form builder library for both TypeScript and plain JavaScript.</p>
-          <div class="project-row-meta"><span class="project-status is-ready"><i aria-hidden="true"></i>Production ready</span></div>
-        </div>
-      </article>
-      
+    <article class="project-row" id="project-14-free-hand">
+      <span class="project-order">14</span>
+      <div class="project-copy">
+        <h3>Free-hand</h3>
+        <p>An AI-agnostic Python CLI for running pasted chat-generated tool calls locally, with previews and approval for risky actions.</p>
+        <div class="project-meta"><a class="project-repo" href="https://github.com/josnin/free-hand" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
     
   </div>
 </section>
 
 
 
-<section class="project-section project-section--experiment" aria-labelledby="ai-heading" id="ai">
-  <div class="section-heading">
-    <div><p class="eyebrow"><span>02</span> / AI EXPLORATION</p><h2 id="ai-heading">AI Exploration</h2></div>
-    <p class="section-description">Experiments with local models and retrieval augmented generation.</p>
-  </div>
-  <div class="project-showcases">
-    
-      
-    
+<section class="project-section" aria-labelledby="scalpel-heading" id="scalpel">
+  <div class="section-intro">
+    <p class="eyebrow">AREA 02</p>
+    <h2 id="scalpel-heading">ScalpelJS &amp; Reactivity</h2>
+    <p>Reactive Web Component libraries built around surgical updates and plain JavaScript.</p>
+    <span class="section-number" aria-hidden="true">02<span>/ 04</span></span>
   </div>
   <div class="project-index">
     
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/llama-medical.svg" data-light-src="/images/projects/llama-medical-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">7</span><h3>llama-medical</h3></div>
-          <p class="project-description">Local RAG System for Medical Query Exploration utilizing Ollama and LangChain.</p>
-          <div class="project-row-meta"><span class="project-status"><i aria-hidden="true"></i>Lab experiment</span></div>
-        </div>
-      </article>
-      
+    <article class="project-row" id="project-01-scalpeljs">
+      <span class="project-order">1</span>
+      <div class="project-copy">
+        <h3>ScalpelJS</h3>
+        <p>Surgical DOM updates with Vanilla JavaScript. A lightweight ecosystem for building modern Web Component applications while keeping most of your code in plain Vanilla JavaScript.</p>
+        <div class="project-meta"><span class="project-status is-ready">Production ready</span></div>
+      </div>
+    </article>
+    
+    <article class="project-row" id="project-02-create-scalpeljs">
+      <span class="project-order">2</span>
+      <div class="project-copy">
+        <h3>create-scalpeljs</h3>
+        <p>The official scaffolding tool for the ScalpelJS Framework to quickly bootstrap high-performance Web Component projects.</p>
+        <div class="project-meta"><span class="project-status is-ready">Production ready</span></div>
+      </div>
+    </article>
+    
+    <article class="project-row" id="project-03-redgin">
+      <span class="project-order">3</span>
+      <div class="project-copy">
+        <h3>redgin</h3>
+        <p>A lightweight (~5.3kb) core reactive engine for building Web Components with surgical updates and fine-grained reactivity.</p>
+        <div class="project-meta"><span class="project-status is-ready">Production ready</span></div>
+      </div>
+    </article>
+    
+    <article class="project-row" id="project-04-redgin-store">
+      <span class="project-order">4</span>
+      <div class="project-copy">
+        <h3>redgin-store</h3>
+        <p>A lightweight state management library for web components, built on top of Redgin.</p>
+        <div class="project-meta"><span class="project-status is-ready">Production ready</span></div>
+      </div>
+    </article>
+    
+    <article class="project-row" id="project-05-jong-router">
+      <span class="project-order">5</span>
+      <div class="project-copy">
+        <h3>jong-router</h3>
+        <p>A lightweight and simple-to-use web components router in Vanilla JavaScript.</p>
+        <div class="project-meta"><span class="project-status is-ready">Production ready</span></div>
+      </div>
+    </article>
+    
+    <article class="project-row" id="project-06-pao-form">
+      <span class="project-order">6</span>
+      <div class="project-copy">
+        <h3>pao-form</h3>
+        <p>A lightweight form builder library for both TypeScript and plain JavaScript.</p>
+        <div class="project-meta"><span class="project-status is-ready">Production ready</span></div>
+      </div>
+    </article>
     
   </div>
 </section>
 
 
 
-<section class="project-section project-section--generator" aria-labelledby="static-heading" id="static">
-  <div class="section-heading">
-    <div><p class="eyebrow"><span>03</span> / STATIC SITE GENERATION</p><h2 id="static-heading">Static Site Generation</h2></div>
-    <p class="section-description">A Python-based generator and its extensible plugin ecosystem.</p>
-  </div>
-  <div class="project-showcases">
-    
-      
-      <article class="project-feature">
-        <div class="project-feature-copy">
-          <p class="feature-kicker"><span>FEATURED</span><span> / 8</span></p>
-          <h3>pyjan26</h3>
-          <p class="project-description">Python-based static site generator.</p>
-          <div class="project-feature-meta"><span class="project-status is-ready"><i aria-hidden="true"></i>Production ready</span></div>
-        </div>
-        <img class="project-image" src="/images/projects/pyjan26.svg" data-light-src="/images/projects/pyjan26-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-      </article>
-      
-    
-      
-    
+<section class="project-section" aria-labelledby="static-heading" id="static">
+  <div class="section-intro">
+    <p class="eyebrow">AREA 03</p>
+    <h2 id="static-heading">Static Site Generation</h2>
+    <p>A Python-based generator and its extensible plugin ecosystem.</p>
+    <span class="section-number" aria-hidden="true">03<span>/ 04</span></span>
   </div>
   <div class="project-index">
     
-      
+    <article class="project-row" id="project-08-pyjan26">
+      <span class="project-order">8</span>
+      <div class="project-copy">
+        <h3>pyjan26</h3>
+        <p>Python-based static site generator.</p>
+        <div class="project-meta"><span class="project-status is-ready">Production ready</span></div>
+      </div>
+    </article>
     
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/pyjan26-plugins.svg" data-light-src="/images/projects/pyjan26-plugins-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">9</span><h3>pyjan26-plugins</h3></div>
-          <p class="project-description">Official list of extensible ecosystem plugins for Pyjan26.</p>
-          <div class="project-row-meta"><span class="project-status is-ready"><i aria-hidden="true"></i>Production ready</span></div>
-        </div>
-      </article>
-      
+    <article class="project-row" id="project-09-pyjan26-plugins">
+      <span class="project-order">9</span>
+      <div class="project-copy">
+        <h3>pyjan26-plugins</h3>
+        <p>Official list of extensible ecosystem plugins for Pyjan26.</p>
+        <div class="project-meta"><span class="project-status is-ready">Production ready</span></div>
+      </div>
+    </article>
     
   </div>
 </section>
 
 
 
-<section class="project-section project-section--directory" aria-labelledby="systems-heading" id="systems">
-  <div class="section-heading">
-    <div><p class="eyebrow"><span>04</span> / E-COMMERCE &amp; DISTRIBUTED SYSTEMS</p><h2 id="systems-heading">E-commerce &amp; Distributed Systems</h2></div>
-    <p class="section-description">Application and backend explorations across commerce, APIs, and realtime messaging.</p>
-  </div>
-  <div class="project-showcases">
-    
-      
-    
-      
-    
-      
-    
+<section class="project-section" aria-labelledby="systems-heading" id="systems">
+  <div class="section-intro">
+    <p class="eyebrow">AREA 04</p>
+    <h2 id="systems-heading">E-commerce &amp; Distributed Systems</h2>
+    <p>Applications and backend explorations across commerce, APIs, and realtime messaging.</p>
+    <span class="section-number" aria-hidden="true">04<span>/ 04</span></span>
   </div>
   <div class="project-index">
     
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/sfayn.svg" data-light-src="/images/projects/sfayn-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">10</span><h3>sfayn2/sfayn</h3></div>
-          <p class="project-description">A full-scale, end-to-end E-commerce Web Application.</p>
-          <div class="project-row-meta"><span class="project-status"><i aria-hidden="true"></i>Lab experiment</span></div>
-        </div>
-      </article>
-      
+    <article class="project-row" id="project-10-sfayn">
+      <span class="project-order">10</span>
+      <div class="project-copy">
+        <h3>sfayn2/sfayn</h3>
+        <p>A full-scale, end-to-end E-commerce Web Application.</p>
+        <div class="project-meta"><span class="project-status">Experiment</span></div>
+      </div>
+    </article>
     
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/sfayn-gqlserver.svg" data-light-src="/images/projects/sfayn-gqlserver-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">11</span><h3>sfayn2/sfayn_gqlserver</h3></div>
-          <p class="project-description">Multi-tenant backend API (TenantOMSAPi) managing orders and shipments built with Domain-Driven Design (DDD), GraphQL, and JWT-secured access.</p>
-          <div class="project-row-meta"><span class="project-status"><i aria-hidden="true"></i>Lab experiment</span></div>
-        </div>
-      </article>
-      
-    
-      
-      <article class="project-row">
-        <img class="project-image" src="/images/projects/django-whatsapp-web-clone.svg" data-light-src="/images/projects/django-whatsapp-web-clone-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-        <div class="project-row-copy">
-          <div class="project-row-heading"><span class="project-order">12</span><h3>codingelle/django-whatsapp-web-clone</h3></div>
-          <p class="project-description">A WhatsApp Web Clone Chat Application utilizing Django Channels for handling asynchronous WebSocket requests.</p>
-          <div class="project-row-meta"><span class="project-status"><i aria-hidden="true"></i>Lab experiment</span></div>
-        </div>
-      </article>
-      
+    <article class="project-row" id="project-11-sfayn-gqlserver">
+      <span class="project-order">11</span>
+      <div class="project-copy">
+        <h3>sfayn2/sfayn_gqlserver</h3>
+        <p>Multi-tenant backend API (TenantOMSAPi) managing orders and shipments built with Domain-Driven Design (DDD), GraphQL, and JWT-secured access.</p>
+        <div class="project-meta"><span class="project-status">Experiment</span></div>
+      </div>
+    </article>
     
   </div>
 </section>
 
 
 <section class="writing-section" aria-labelledby="writing-title">
-  <div class="writing-heading"><div><p class="eyebrow">05 / FIELD NOTES</p><h2 id="writing-title">Writing &amp; Research</h2></div><a class="all-posts" href="/blog/">All posts <span aria-hidden="true">↗</span></a></div>
+  <div class="writing-heading"><div><p class="eyebrow">02 / FIELD NOTES</p><h2 id="writing-title">Notes from the work.</h2></div><a class="text-link" href="/blog/">View all articles <span aria-hidden="true">↗</span></a></div>
   
-<div class="publication-list publication-list--home">
+<div class="publication-list">
+  
+    
+    <article class="publication-entry">
+      <div class="publication-meta">
+        <time datetime="2026-12-24">Dec 24, 2026</time>
+        <span><a href="/blog/tags/ai/">AI</a> / <a href="/blog/tags/developer-tools/">Developer Tools</a></span>
+      </div>
+      <div class="publication-copy">
+        <h3><a href="/blog/keeping-ai-assisted-work-reviewable/">Keeping AI-assisted work reviewable <span aria-hidden="true">↗</span></a></h3>
+        <p>A practical checklist for reviewing AI-proposed edits and commands before they reach your workspace.</p>
+      </div>
+    </article>
+    
+  
+    
+    <article class="publication-entry">
+      <div class="publication-meta">
+        <time datetime="2026-12-24">Dec 24, 2026</time>
+        <span><a href="/blog/tags/ai/">AI</a> / <a href="/blog/tags/terminal/">Terminal</a></span>
+      </div>
+      <div class="publication-copy">
+        <h3><a href="/blog/two-ways-to-work-with-ai-in-the-terminal/">How to use Velocity-Mode and Free-hand <span aria-hidden="true">↗</span></a></h3>
+        <p>Get started with an interactive coding agent or a manual chat-to-local-tools workflow.</p>
+      </div>
+    </article>
+    
   
     
     <article class="publication-entry">
       <div class="publication-meta">
         <time datetime="2026-09-28">Sep 28, 2026</time>
-        <span>ScalpelJS / Reactivity</span>
+        <span><a href="/blog/tags/scalpeljs/">ScalpelJS</a> / <a href="/blog/tags/reactivity/">Reactivity</a></span>
       </div>
       <div class="publication-copy">
-        <h3><a href="/blog/reactivity-without-the-runtime/">Reactivity without the runtime</a></h3>
+        <h3><a href="/blog/reactivity-without-the-runtime/">Reactivity without the runtime <span aria-hidden="true">↗</span></a></h3>
         <p>Keeping reactive UI behavior close to the browser and easy to reason about.</p>
-        <a class="publication-action" href="/blog/reactivity-without-the-runtime/">Read article <span aria-hidden="true">↗</span></a>
       </div>
-      <img class="publication-image" src="/images/blog/reactivity-without-the-runtime.svg" data-light-src="/images/blog/reactivity-without-the-runtime-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-    </article>
-    
-  
-    
-    <article class="publication-entry">
-      <div class="publication-meta">
-        <time datetime="2026-09-21">Sep 21, 2026</time>
-        <span>Tooling / Developer Experience</span>
-      </div>
-      <div class="publication-copy">
-        <h3><a href="/blog/the-scaffold-is-the-first-architecture/">The scaffold is the first architecture</a></h3>
-        <p>A project generator does more than create files: it introduces a set of defaults.</p>
-        <a class="publication-action" href="/blog/the-scaffold-is-the-first-architecture/">Read article <span aria-hidden="true">↗</span></a>
-      </div>
-      <img class="publication-image" src="/images/blog/the-scaffold-is-the-first-architecture.svg" data-light-src="/images/blog/the-scaffold-is-the-first-architecture-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
-    </article>
-    
-  
-    
-    <article class="publication-entry">
-      <div class="publication-meta">
-        <time datetime="2026-09-14">Sep 14, 2026</time>
-        <span>Pyjan26 / Static Sites</span>
-      </div>
-      <div class="publication-copy">
-        <h3><a href="/blog/a-static-generator-with-room-to-grow/">A static generator with room to grow</a></h3>
-        <p>Drawing a practical boundary between a generator core and its plugin ecosystem.</p>
-        <a class="publication-action" href="/blog/a-static-generator-with-room-to-grow/">Read article <span aria-hidden="true">↗</span></a>
-      </div>
-      <img class="publication-image" src="/images/blog/a-static-generator-with-room-to-grow.svg" data-light-src="/images/blog/a-static-generator-with-room-to-grow-light.svg" alt="" width="1200" height="700" loading="lazy" decoding="async" />
     </article>
     
   
@@ -352,7 +313,7 @@
         <nav aria-label="Contact links">
           <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a href="mailto:hello@alexmorgan.dev">Email <span aria-hidden="true">↗</span></a>
+          <a href="mailto:josnin.dev@gmail.com">Email <span aria-hidden="true">↗</span></a>
         </nav>
       </footer>
     </div>

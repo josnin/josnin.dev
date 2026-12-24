@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11181c" />
+    
+    
+    <meta name="description" content="Get started with an interactive coding agent or a manual chat-to-local-tools workflow." />
+    <title>How to use Velocity-Mode and Free-hand</title>
+    <link rel="canonical" href="https://josnin.dev/blog/two-ways-to-work-with-ai-in-the-terminal/" />
+    
+    <meta property="og:site_name" content="Josnin.DEV" />
+    <meta property="og:title" content="How to use Velocity-Mode and Free-hand" />
+    <meta property="og:description" content="Get started with an interactive coding agent or a manual chat-to-local-tools workflow." />
+    <meta property="og:url" content="https://josnin.dev/blog/two-ways-to-work-with-ai-in-the-terminal/" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content="2026-12-24" />
+    <link rel="icon" href="/images/brand/josnin-bold-icon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        const theme = localStorage.getItem('site-theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="/css/site.css" />
+    <script src="/js/theme.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="site-layout">
+      <header class="site-header">
+        <div class="header-brand-group">
+          <a class="brand" href="/" aria-label="Josnin.DEV, home"><img class="brand-lockup" src="/images/brand/josnin-bold-dark.svg" data-dark-src="/images/brand/josnin-bold-dark.svg" data-light-src="/images/brand/josnin-bold-light.svg" alt="" width="240" height="148" /></a>
+        </div>
+        <span class="site-status"><i aria-hidden="true"></i>Building in the open</span>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Projects</a>
+          <a href="/blog/" aria-current="page">Field notes</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode"><span data-theme-icon aria-hidden="true">☼</span><span data-theme-label>Dark</span></button>
+          <a class="nav-connect" href="#connect">Connect <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+      <main id="main-content" class="main-content">
+        <article class="post-page">
+  <header class="post-header">
+    <a class="back-link" href="/blog/">← Back to field notes</a>
+    <p class="eyebrow post-meta"><span>Field notes</span><span aria-hidden="true">/</span><time datetime="2026-12-24">Dec 24, 2026</time></p>
+    <h1>How to use Velocity-Mode and Free-hand</h1>
+    <p class="post-deck">Get started with an interactive coding agent or a manual chat-to-local-tools workflow.</p>
+  </header>
+  <div class="post-reading-layout">
+    <aside class="post-sidebar" aria-label="Article details">
+      <p class="eyebrow">Filed under</p>
+      <ul><li><a href="/blog/tags/ai/">AI</a></li><li><a href="/blog/tags/terminal/">Terminal</a></li></ul>
+      <a class="post-sidebar-link" href="/blog/">All articles <span aria-hidden="true">↗</span></a>
+    </aside>
+    <div class="markdown-content"><p>You can work with an AI assistant inside your terminal or connect an existing chat to local tools manually. These examples start with a small, read-only task so you can get familiar with each workflow.</p>
+<h2>Option 1: Velocity-Mode</h2>
+<p><a href="https://github.com/josnin/velocity-mode">Velocity-Mode</a> is a coding-agent CLI with a Vim-inspired interface. The Linux installer requires Python 3.11 or newer, Git, and ripgrep (<code>rg</code>). Download and review the installer before running it:</p>
+<pre><code class="language-sh">curl -fsSL https://raw.githubusercontent.com/josnin/velocity-mode/main/install.sh -o vmode-install.sh
+less vmode-install.sh
+sh vmode-install.sh
+</code></pre>
+<p>The installer adds <code>vmode</code> to <code>~/.local/bin</code>; add that directory to your <code>PATH</code> if the command is not found. Next, <a href="https://github.com/josnin/velocity-mode/blob/main/docs/USER_MANUAL.md#choose-a-provider">choose a provider and configure its credential</a>. A local Ollama provider does not require an API key; hosted providers may have their own charges or limits.</p>
+<p>From the project directory, start an interactive session:</p>
+<pre><code class="language-sh">vmode --workspace .
+</code></pre>
+<p>Enter a task such as <code>Inspect @README.md and summarize the project without making changes</code>, then press <code>Ctrl+S</code>. Replace <code>README.md</code> with an appropriate file if needed. Explicit <code>@</code> references attach files to the request, so check their contents before sending them to a provider.</p>
+<p>Press <code>Esc</code> for Normal mode, <code>Tab</code> to move between the prompt and results, and <code>[</code> or <code>]</code> to select a response. For actions requiring approval, review the proposal and press <code>y</code> to allow or <code>n</code> to deny. Use <code>:help</code> for more keys and <code>:q</code> to exit.</p>
+<p>To find and resume a saved session later:</p>
+<pre><code class="language-sh">vmode --list-sessions
+vmode --resume
+</code></pre>
+<p>Sessions contain prompts and results, so treat the local session files as sensitive. Start without <code>--exec</code> when a task may require interactive approval. See the <a href="https://github.com/josnin/velocity-mode/blob/main/docs/USER_MANUAL.md">Velocity-Mode manual</a> for provider, workspace, and session details.</p>
+<h2>Option 2: Free-hand</h2>
+<p><a href="https://github.com/josnin/free-hand">Free-hand</a> accepts tool calls pasted from a compatible chat assistant. Its installer requires Python 3.14 or newer and Git. Download and review it first:</p>
+<pre><code class="language-sh">curl -fsSL https://raw.githubusercontent.com/josnin/free-hand/main/install.sh -o free-hand-install.sh
+less free-hand-install.sh
+sh free-hand-install.sh
+</code></pre>
+<p>If <code>fh</code> is not found, add <code>~/.local/bin</code> to your <code>PATH</code>. In the project directory, initialize Free-hand and print the instructions and tool schemas:</p>
+<pre><code class="language-sh">fh init
+fh prompt
+</code></pre>
+<p>Copy the printed instructions into your chat assistant, then ask for a read-only task such as listing the project files. Start a Free-hand session:</p>
+<pre><code class="language-sh">fh run
+</code></pre>
+<p>Paste the assistant's JSON response into the <code>fh&gt;</code> prompt and enter <code>END</code> on a line by itself. Review any proposed file changes or commands before approving them. Free-hand prints and saves the results; copy them back to the chat to continue. Enter <code>exit</code> at an empty prompt when finished. If clipboard copying is unavailable, run <code>fh results</code> from your shell or open <code>.free-hand/last-results.json</code>.</p>
+<p>Free-hand does not make AI-provider network requests itself; the separate chat service still has its own terms and limits. See the <a href="https://github.com/josnin/free-hand#readme">Free-hand README</a> for additional commands and safety details.</p>
+<h2>Choose the workflow</h2>
+<p>Velocity-Mode keeps the conversation in the terminal; Free-hand bridges a separate chat to local tools. In both cases, review proposed actions and avoid sharing secrets in prompts, attached files, or chat responses. For a practical review checklist, see <a href="/blog/keeping-ai-assisted-work-reviewable/">Keeping AI-assisted work reviewable</a>.</p>
+</div>
+  </div>
+</article>
+
+      </main>
+      <footer class="site-footer" id="connect">
+        <div class="footer-intro"><h2>Connect</h2><p>Open to thoughtful engineering conversations.</p></div>
+        <nav aria-label="Contact links">
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="mailto:josnin.dev@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -3,10 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090b0a" />
+    <meta name="theme-color" content="#11181c" />
+    
+    
     <meta name="description" content="Drawing a practical boundary between a generator core and its plugin ecosystem." />
     <title>A static generator with room to grow</title>
-    <link rel="icon" href="/images/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://josnin.dev/blog/a-static-generator-with-room-to-grow/" />
+    
+    <meta property="og:site_name" content="Josnin.DEV" />
+    <meta property="og:title" content="A static generator with room to grow" />
+    <meta property="og:description" content="Drawing a practical boundary between a generator core and its plugin ecosystem." />
+    <meta property="og:url" content="https://josnin.dev/blog/a-static-generator-with-room-to-grow/" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content="2026-09-14" />
+    <link rel="icon" href="/images/brand/josnin-bold-icon.svg" type="image/svg+xml" />
     <script>
       try {
         const theme = localStorage.getItem('site-theme');
@@ -20,11 +30,13 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-layout">
       <header class="site-header">
-        <a class="brand" href="/" aria-label="Josnin.DEV, home"><img class="brand-mark" src="/images/brand/mark.svg" data-light-src="/images/brand/mark-light.svg" alt="" width="48" height="48" /><span class="brand-copy"><strong>Josnin.DEV</strong><span>Independent Engineering Lab</span></span></a>
+        <div class="header-brand-group">
+          <a class="brand" href="/" aria-label="Josnin.DEV, home"><img class="brand-lockup" src="/images/brand/josnin-bold-dark.svg" data-dark-src="/images/brand/josnin-bold-dark.svg" data-light-src="/images/brand/josnin-bold-light.svg" alt="" width="240" height="148" /></a>
+        </div>
         <span class="site-status"><i aria-hidden="true"></i>Building in the open</span>
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="/">Projects</a>
-          <a href="/blog/" aria-current="page">Blog</a>
+          <a href="/blog/" aria-current="page">Field notes</a>
           <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode"><span data-theme-icon aria-hidden="true">☼</span><span data-theme-label>Dark</span></button>
           <a class="nav-connect" href="#connect">Connect <span aria-hidden="true">↗</span></a>
         </nav>
@@ -37,11 +49,10 @@
     <h1>A static generator with room to grow</h1>
     <p class="post-deck">Drawing a practical boundary between a generator core and its plugin ecosystem.</p>
   </header>
-  <img class="post-cover" src="/images/blog/a-static-generator-with-room-to-grow.svg" data-light-src="/images/blog/a-static-generator-with-room-to-grow-light.svg" alt="" width="1200" height="700" decoding="async" />
   <div class="post-reading-layout">
     <aside class="post-sidebar" aria-label="Article details">
       <p class="eyebrow">Filed under</p>
-      <ul><li>Pyjan26</li><li>Static Sites</li></ul>
+      <ul><li><a href="/blog/tags/pyjan26/">Pyjan26</a></li><li><a href="/blog/tags/static-sites/">Static Sites</a></li></ul>
       <a class="post-sidebar-link" href="/blog/">All articles <span aria-hidden="true">↗</span></a>
     </aside>
     <div class="markdown-content"><p>A static site generator has a straightforward job: turn source content and templates into files that can be served efficiently. The harder part is deciding what belongs in the core and what should remain optional.</p>
@@ -61,7 +72,7 @@
         <nav aria-label="Contact links">
           <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a href="mailto:hello@alexmorgan.dev">Email <span aria-hidden="true">↗</span></a>
+          <a href="mailto:josnin.dev@gmail.com">Email <span aria-hidden="true">↗</span></a>
         </nav>
       </footer>
     </div>

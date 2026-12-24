@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <rect width="240" height="190" fill="#0b0d10"/>
+  <g transform="translate(67.5 0) scale(1.25)" fill="none" stroke-width="5.528" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M51.944 21.112V59a14.472 14.472 0 0 1-28.944 0" stroke="#fff"/>
+    <path d="M37.472 73.472h23.416" stroke="#00e5ff"/>
+  </g>
+  <text x="120" y="158" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing=".5" text-anchor="middle">Josnin<tspan fill="#00e5ff" font-family="Consolas, monospace" font-size="25" font-weight="400">.DEV</tspan></text>
+</svg>

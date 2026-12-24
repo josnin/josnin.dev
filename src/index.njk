@@ -1,16 +1,16 @@
 ---
 layout: layouts/home.njk
-title: Josnin.DEV — Open-source AI & Software Engineering
-description: Open-source AI development tools, reactive software, and developer infrastructure.
+title: Josnin.DEV — AI Experiments & Software Engineering
+description: Open-source AI experiments and development tools, reactive software, and developer infrastructure.
 permalink: /index.html
 ---
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Open-source AI &amp; software engineering</p>
+    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI experiments &amp; open source</p>
     <h1 id="hero-title">AI tools.<br /><span>Human control.</span></h1>
-    <p class="hero-description">Building open-source tools for AI-assisted development, alongside reactive systems and developer infrastructure.</p>
+    <p class="hero-description">Exploring AI-assisted development through open-source tools and experiments, alongside reactive systems and developer infrastructure.</p>
     <div class="hero-actions">
-      <a class="button button-primary" href="#ai">Explore AI projects <span aria-hidden="true">↘</span></a>
+      <a class="button button-primary" href="#ai">Explore AI experiments <span aria-hidden="true">↘</span></a>
       <a class="text-link" href="/blog/">Read field notes <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -23,7 +23,7 @@ permalink: /index.html
     {% endfor %}
     <nav class="hero-areas" aria-label="Project categories">
       <span>Explore by area</span>
-      <div><a href="#ai">Applied AI</a><a href="#scalpel">Reactivity</a><a href="#static">Static generation</a><a href="#systems">Distributed systems</a></div>
+      <div><a href="#ai">AI experiments</a><a href="#scalpel">Reactivity</a><a href="#static">Static generation</a><a href="#systems">Distributed systems</a></div>
     </nav>
   </section>
 </section>
@@ -38,7 +38,7 @@ permalink: /index.html
 
 {% from "components/project-section.njk" import projectSection %}
 {% from "components/post-list.njk" import postList %}
-{{ projectSection(collections.projects, 'ai', '01', 'Applied AI', 'Open-source tools and experiments with coding agents, local models, and retrieval.') }}
+{{ projectSection(collections.projects, 'ai', '01', 'AI Experiments', 'Open-source tools and experiments with coding agents, local models, and retrieval.') }}
 {{ projectSection(collections.projects, 'scalpel', '02', 'ScalpelJS & Reactivity', 'Reactive Web Component libraries built around surgical updates and plain JavaScript.') }}
 {{ projectSection(collections.projects, 'static', '03', 'Static Site Generation', 'A Python-based generator and its extensible plugin ecosystem.') }}
 {{ projectSection(collections.projects, 'systems', '04', 'E-commerce & Distributed Systems', 'Applications and backend explorations across commerce, APIs, and realtime messaging.') }}

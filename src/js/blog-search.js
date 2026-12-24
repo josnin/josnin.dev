@@ -14,6 +14,13 @@ export function initBlogSearch(root) {
   const input = form.querySelector('input')
   const status = root.querySelector('[data-search-status]')
   const results = root.querySelector('[data-search-results]')
+  const label = root.querySelector('[data-search-label]')
+  const filters = root.querySelectorAll('[data-search-scope]')
+  const scopes = {
+    all: { label: 'Search projects and field notes', type: null },
+    projects: { label: 'Search projects', type: 'project' },
+    notes: { label: 'Search field notes', type: 'post' },
+  }
   let index
   let request = 0
 
@@ -76,6 +83,17 @@ export function initBlogSearch(root) {
     const url = new URL(window.location.href)
     if (query) url.searchParams.set('q', query)
     else url.searchParams.delete('q')
+    const requestedScope = url.searchParams.get('scope')
+    const scope = Object.hasOwn(scopes, requestedScope) ? requestedScope : 'all'
+    label.textContent = scopes[scope].label
+    for (const filter of filters) {
+      const filterUrl = new URL(url)
+      if (filter.dataset.searchScope === 'all') filterUrl.searchParams.delete('scope')
+      else filterUrl.searchParams.set('scope', filter.dataset.searchScope)
+      filter.href = filterUrl.href
+      if (filter.dataset.searchScope === scope) filter.setAttribute('aria-current', 'page')
+      else filter.removeAttribute('aria-current')
+    }
     window.history.replaceState(null, '', url)
     results.replaceChildren()
     if (!query) {
@@ -87,6 +105,7 @@ export function initBlogSearch(root) {
       const posts = await getIndex()
       if (current !== request) return
       const matches = searchPosts(posts, query)
+        .filter((post) => !scopes[scope].type || post.type === scopes[scope].type)
       status.textContent = matches.length
         ? `${matches.length} ${matches.length === 1 ? 'result' : 'results'} found.`
         : 'No results found. Try different search terms.'
@@ -104,6 +123,18 @@ export function initBlogSearch(root) {
   input.value = new URL(window.location.href).searchParams.get('q') || ''
   root.hidden = false
   input.addEventListener('input', update)
+  for (const filter of filters) {
+    filter.addEventListener('click', (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      window.history.pushState(null, '', filter.href)
+      update()
+    })
+  }
+  window.addEventListener('popstate', () => {
+    input.value = new URL(window.location.href).searchParams.get('q') || ''
+    update()
+  })
   form.addEventListener('submit', (event) => {
     event.preventDefault()
     update()

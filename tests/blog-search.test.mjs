@@ -23,10 +23,13 @@ class Element {
     this.listeners = {}
     this.hidden = true
     this.value = ''
+    this.attributes = {}
   }
   append(...children) { this.children.push(...children) }
   replaceChildren(...children) { this.children = children }
   addEventListener(type, listener) { this.listeners[type] = listener }
+  setAttribute(name, value) { this.attributes[name] = value }
+  removeAttribute(name) { delete this.attributes[name] }
 }
 
 test('updates results, discards stale searches, and retries failed requests', async (t) => {
@@ -43,13 +46,26 @@ test('updates results, discards stale searches, and retries failed requests', as
   form.querySelector = () => input
   const status = new Element()
   const results = new Element()
+  const label = new Element()
+  const filters = ['all', 'projects', 'notes'].map((scope) => {
+    const filter = new Element()
+    filter.dataset = { searchScope: scope }
+    return filter
+  })
   const root = new Element()
   root.querySelector = (selector) => ({
-    form, '[data-search-status]': status, '[data-search-results]': results,
+    form, '[data-search-status]': status, '[data-search-results]': results, '[data-search-label]': label,
   })[selector]
+  root.querySelectorAll = () => filters
   globalThis.document = { createElement: () => new Element() }
   const location = { href: 'https://example.test/blog/search/' }
-  globalThis.window = { location, history: { replaceState: (_, __, url) => { location.href = url.href } } }
+  const listeners = {}
+  const navigate = (_, __, url) => { location.href = new URL(url, location.href).href }
+  globalThis.window = {
+    location,
+    history: { replaceState: navigate, pushState: navigate },
+    addEventListener: (type, listener) => { listeners[type] = listener },
+  }
   let resolveFetch
   let calls = 0
   globalThis.fetch = () => {
@@ -78,6 +94,29 @@ test('updates results, discards stale searches, and retries failed requests', as
   assert.deepEqual(results.children.map((group) => group.children[0].textContent), ['Projects', 'Field Notes'])
   assert.equal(results.children[0].children[1].children[0].children[1].children[0].children[0].href, '/#project-ai-tools')
 
+  const click = (filter) => filter.listeners.click({ button: 0, preventDefault() {} })
+  assert.equal(new URL(filters[1].href).searchParams.get('q'), 'ai')
+  click(filters[1])
+  await new Promise(setImmediate)
+  assert.equal(label.textContent, 'Search projects')
+  assert.equal(filters[1].attributes['aria-current'], 'page')
+  assert.equal(status.textContent, '1 result found.')
+  assert.deepEqual(results.children.map((group) => group.children[0].textContent), ['Projects'])
+  assert.equal(new URL(location.href).searchParams.get('scope'), 'projects')
+  click(filters[2])
+  await new Promise(setImmediate)
+  assert.equal(label.textContent, 'Search field notes')
+  assert.deepEqual(results.children.map((group) => group.children[0].textContent), ['Field Notes'])
+  location.href = 'https://example.test/blog/search/?scope=projects&q=ai'
+  listeners.popstate()
+  await new Promise(setImmediate)
+  assert.equal(input.value, 'ai')
+  assert.equal(label.textContent, 'Search projects')
+  click(filters[0])
+  await new Promise(setImmediate)
+  assert.equal(status.textContent, '2 results found.')
+  assert.equal(new URL(location.href).searchParams.get('scope'), null)
+
   let prevented = false
   form.listeners.submit({ preventDefault: () => { prevented = true } })
   assert.equal(prevented, true)
@@ -98,16 +137,20 @@ test('updates results, discards stale searches, and retries failed requests', as
   failedForm.querySelector = () => failedInput
   const failedStatus = new Element()
   const failedResults = new Element()
+  const failedLabel = new Element()
   failedRoot.querySelector = (selector) => ({
     form: failedForm, '[data-search-status]': failedStatus, '[data-search-results]': failedResults,
+    '[data-search-label]': failedLabel,
   })[selector]
-  location.href = 'https://example.test/blog/search/?q=ai'
+  failedRoot.querySelectorAll = () => []
+  location.href = 'https://example.test/blog/search/?scope=notes&q=ai'
   globalThis.fetch = async () => ({ ok: false })
   initBlogSearch(failedRoot)
   await new Promise(setImmediate)
   assert.equal(failedInput.value, 'ai')
+  assert.equal(failedLabel.textContent, 'Search field notes')
   assert.match(failedStatus.textContent, /could not load/)
   globalThis.fetch = async () => ({ ok: true, json: async () => posts })
   await failedInput.listeners.input()
-  assert.equal(failedStatus.textContent, '2 results found.')
+  assert.equal(failedStatus.textContent, '1 result found.')
 })

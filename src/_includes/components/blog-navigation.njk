@@ -1,4 +1,11 @@
 {% macro tagNavigation(tags, totalPosts, activeTag='') %}
+<form class="blog-search-shortcut" action="/blog/search/" method="get" role="search">
+  <label for="archive-search">Search field notes</label>
+  <div class="search-controls">
+    <input id="archive-search" type="search" name="q" placeholder="Search articles" required>
+    <button type="submit">Search</button>
+  </div>
+</form>
 {% if tags.length %}
 <nav class="tag-browser" aria-label="Browse field notes by tag">
   <span>Browse by topic</span>

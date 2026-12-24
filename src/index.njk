@@ -28,14 +28,14 @@ permalink: /index.html
   <div><p class="eyebrow">01 / THE PROJECTS</p><h2 id="work-title">A closer look<br /><span>at the work.</span></h2></div>
   <div class="work-intro-copy">
     <p>Experiments and tools across reactive systems, applied AI, static generation, and distributed applications.</p>
-    <p class="context-note">These projects explore ideas and are not actively maintained production utilities. The ScalpelJS ecosystem and Pyjan26 suite are production-ready.</p>
+    <p class="context-note">Projects range from exploratory work to production-ready utilities, including the ScalpelJS ecosystem and Pyjan26 suite.</p>
   </div>
 </section>
 
 {% from "components/project-section.njk" import projectSection %}
 {% from "components/post-list.njk" import postList %}
 {{ projectSection(collections.projects, 'scalpel', '01', 'ScalpelJS & Reactivity', 'Reactive Web Component libraries built around surgical updates and plain JavaScript.') }}
-{{ projectSection(collections.projects, 'ai', '02', 'AI Exploration', 'Experiments with local models and retrieval augmented generation.') }}
+{{ projectSection(collections.projects, 'ai', '02', 'AI Exploration', 'Open-source tools and experiments with coding agents, local models, and retrieval.') }}
 {{ projectSection(collections.projects, 'static', '03', 'Static Site Generation', 'A Python-based generator and its extensible plugin ecosystem.') }}
 {{ projectSection(collections.projects, 'systems', '04', 'E-commerce & Distributed Systems', 'Applications and backend explorations across commerce, APIs, and realtime messaging.') }}
 

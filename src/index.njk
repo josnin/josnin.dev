@@ -1,41 +1,45 @@
 ---
 layout: layouts/home.njk
-title: Josnin.DEV — Software Engineering & Open Source
-description: Software engineering and open-source projects exploring reactive systems, developer tools, and applied AI.
+title: Josnin.DEV — Open-source AI & Software Engineering
+description: Open-source AI development tools, reactive software, and developer infrastructure.
 permalink: /index.html
 ---
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Software engineering &amp; open source</p>
-    <h1 id="hero-title">Building systems.<br /><span>Sharing the process.</span></h1>
-    <p class="hero-description">Exploring reactive software, developer tools, and applied AI through open-source projects.</p>
+    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Open-source AI &amp; software engineering</p>
+    <h1 id="hero-title">AI tools.<br /><span>Human control.</span></h1>
+    <p class="hero-description">Building open-source tools for AI-assisted development, alongside reactive systems and developer infrastructure.</p>
     <div class="hero-actions">
-      <a class="button button-primary" href="#work">Explore the projects <span aria-hidden="true">↘</span></a>
+      <a class="button button-primary" href="#ai">Explore AI projects <span aria-hidden="true">↘</span></a>
       <a class="text-link" href="/blog/">Read field notes <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-  <nav class="hero-index" aria-label="Project categories">
-    <div class="hero-index-header"><span>PROJECT INDEX</span><span>01 — 04</span></div>
-    <a href="#scalpel"><span class="index-number">01</span><span><strong>Reactivity</strong><small>Frameworks &amp; components</small></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-    <a href="#ai"><span class="index-number">02</span><span><strong>Applied AI</strong><small>Models &amp; experiments</small></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-    <a href="#static"><span class="index-number">03</span><span><strong>Static generation</strong><small>Publishing &amp; plugins</small></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-    <a href="#systems"><span class="index-number">04</span><span><strong>Distributed systems</strong><small>Applications &amp; APIs</small></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-    <p class="hero-index-footer"><span class="status-dot" aria-hidden="true"></span> Built and shared in the open</p>
-  </nav>
+  <section class="hero-index" aria-labelledby="featured-ai-title">
+    <div class="hero-index-header"><h2 id="featured-ai-title">Selected AI projects</h2><span>Open source</span></div>
+    {% for project in collections.projects | projectCategory('ai') %}
+    {% if project.data.featured and project.data.repo %}
+    <a class="hero-project" href="{{ project.data.repo }}" target="_blank" rel="noreferrer"><span class="index-number">{{ project.data.order }}</span><span><strong>{{ project.data.title }}</strong><small>{{ project.data.description }}</small></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+    {% endif %}
+    {% endfor %}
+    <nav class="hero-areas" aria-label="Project categories">
+      <span>Explore by area</span>
+      <div><a href="#ai">Applied AI</a><a href="#scalpel">Reactivity</a><a href="#static">Static generation</a><a href="#systems">Distributed systems</a></div>
+    </nav>
+  </section>
 </section>
 
 <section class="work-intro" id="work" aria-labelledby="work-title">
   <div><p class="eyebrow">01 / THE PROJECTS</p><h2 id="work-title">A closer look<br /><span>at the work.</span></h2></div>
   <div class="work-intro-copy">
-    <p>Experiments and tools across reactive systems, applied AI, static generation, and distributed applications.</p>
+    <p>Open-source work across applied AI, reactive systems, static generation, and distributed applications.</p>
     <p class="context-note">Projects range from exploratory work to production-ready utilities, including the ScalpelJS ecosystem and Pyjan26 suite.</p>
   </div>
 </section>
 
 {% from "components/project-section.njk" import projectSection %}
 {% from "components/post-list.njk" import postList %}
-{{ projectSection(collections.projects, 'scalpel', '01', 'ScalpelJS & Reactivity', 'Reactive Web Component libraries built around surgical updates and plain JavaScript.') }}
-{{ projectSection(collections.projects, 'ai', '02', 'AI Exploration', 'Open-source tools and experiments with coding agents, local models, and retrieval.') }}
+{{ projectSection(collections.projects, 'ai', '01', 'Applied AI', 'Open-source tools and experiments with coding agents, local models, and retrieval.') }}
+{{ projectSection(collections.projects, 'scalpel', '02', 'ScalpelJS & Reactivity', 'Reactive Web Component libraries built around surgical updates and plain JavaScript.') }}
 {{ projectSection(collections.projects, 'static', '03', 'Static Site Generation', 'A Python-based generator and its extensible plugin ecosystem.') }}
 {{ projectSection(collections.projects, 'systems', '04', 'E-commerce & Distributed Systems', 'Applications and backend explorations across commerce, APIs, and realtime messaging.') }}
 

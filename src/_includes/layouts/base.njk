@@ -37,7 +37,6 @@
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Projects</a>
           <a href="/blog/"{% if navSection == 'blog' %} aria-current="page"{% endif %}>Field notes</a>
-          <a href="/blog/search/{% if page.url == '/' or page.url == '/index.html' %}?scope=projects{% elif navSection == 'blog' %}?scope=notes{% endif %}"{% if navSection == 'search' %} aria-current="page"{% endif %}>Search</a>
           <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode"><span data-theme-icon aria-hidden="true">☼</span><span data-theme-label>Dark</span></button>
           <a class="nav-connect" href="#connect">Connect <span aria-hidden="true">↗</span></a>
         </nav>

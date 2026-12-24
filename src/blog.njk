@@ -30,22 +30,43 @@ permalink: "/blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumbe
       <a href="/">Back to projects <span aria-hidden="true">↗</span></a>
     </aside>
   </header>
-  {{ tagNavigation(collections.blogTags, collections.posts | length) }}
-  {% if leadPost %}
-  <article class="lead-story" aria-labelledby="lead-story-title">
-    <div class="lead-story-copy">
-      <p class="eyebrow">Latest / {{ leadPost.date | dateDisplay }}</p>
-      <h2 id="lead-story-title"><a href="{{ leadPost.url }}">{{ leadPost.data.title }}</a></h2>
-      <p>{{ leadPost.data.description }}</p>
-      <a class="publication-action" href="{{ leadPost.url }}">Read the latest <span aria-hidden="true">↗</span></a>
+  <div class="blog-search-zone" data-blog-search>
+    <div class="blog-search-controls" data-search-controls hidden>
+      <form class="blog-search-form" action="/blog/" method="get" role="search">
+        <label for="search-query">Search field notes</label>
+        <div class="search-input-wrap">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg>
+          <input id="search-query" type="search" name="q" placeholder="Search notes by topic or keyword" autocomplete="off">
+        </div>
+      </form>
     </div>
-    <div class="lead-story-index" aria-hidden="true"><span>FIELD NOTES</span><strong>01<span> / {{ collections.posts | length }}</span></strong><span>LATEST ARTICLE</span></div>
-    <p class="lead-story-tags">{% for tag in leadPost.data.tags %}<a href="{{ tag | blogTagUrl }}">{{ tag }}</a>{% if not loop.last %} / {% endif %}{% endfor %}</p>
-  </article>
-  {% endif %}
-  <section class="archive-section" aria-labelledby="archive-heading">
-    <header><p class="eyebrow">From the archive</p><h2 id="archive-heading">{{ 'More field notes' if leadPost else 'Field notes' }}</h2></header>
-    {% if archivePosts.length %}{{ postList(archivePosts, leadPost) }}{% else %}<p>No field notes yet.</p>{% endif %}
-    {{ paginationNavigation(pagination.hrefs, pagination.pageNumber, pagination.href.previous, pagination.href.next) }}
-  </section>
+    {{ tagNavigation(collections.blogTags, collections.posts | length) }}
+    <div class="blog-archive" data-blog-archive>
+      {% if leadPost %}
+      <article class="lead-story" aria-labelledby="lead-story-title">
+        <div class="lead-story-copy">
+          <p class="eyebrow">Latest / {{ leadPost.date | dateDisplay }}</p>
+          <h2 id="lead-story-title"><a href="{{ leadPost.url }}">{{ leadPost.data.title }}</a></h2>
+          <p>{{ leadPost.data.description }}</p>
+          <a class="publication-action" href="{{ leadPost.url }}">Read the latest <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="lead-story-index" aria-hidden="true"><span>FIELD NOTES</span><strong>01<span> / {{ collections.posts | length }}</span></strong><span>LATEST ARTICLE</span></div>
+        <p class="lead-story-tags">{% for tag in leadPost.data.tags %}<a href="{{ tag | blogTagUrl }}">{{ tag }}</a>{% if not loop.last %} / {% endif %}{% endfor %}</p>
+      </article>
+      {% endif %}
+      <section class="archive-section" aria-labelledby="archive-heading">
+        <header><p class="eyebrow">From the archive</p><h2 id="archive-heading">{{ 'More field notes' if leadPost else 'Field notes' }}</h2></header>
+        {% if archivePosts.length %}{{ postList(archivePosts, leadPost) }}{% else %}<p>No field notes yet.</p>{% endif %}
+        {{ paginationNavigation(pagination.hrefs, pagination.pageNumber, pagination.href.previous, pagination.href.next) }}
+      </section>
+    </div>
+    <section class="search-output" data-search-output aria-labelledby="search-results-title" hidden>
+      <header class="search-output-header">
+        <h2 id="search-results-title">Search results</h2>
+        <p class="search-status" role="status" aria-live="polite" data-search-status></p>
+      </header>
+      <div class="publication-list" data-search-results></div>
+    </section>
+  </div>
 </section>
+<script type="module" src="/js/blog-search.js"></script>

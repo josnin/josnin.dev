@@ -1,49 +1,16 @@
 ---
-layout: layouts/listing.njk
-title: Search — Josnin.DEV
-description: Search projects and field notes by title, topic, or content.
-navSection: search
+layout: false
 noindex: true
 permalink: /blog/search/index.html
 ---
-<section class="search-page" aria-labelledby="search-title">
-  <header class="search-intro">
-    <p class="eyebrow">Explore / The index</p>
-    <h1 id="search-title">Find your <br><span>way in.</span></h1>
-    <p>Search the projects, ideas, and practical notes behind the work.</p>
-    <dl class="search-collection" aria-label="Searchable collection">
-      <div><dt>Projects</dt><dd>{{ collections.projects | length }}</dd></div>
-      <div><dt>Field notes</dt><dd>{{ collections.posts | length }}</dd></div>
-    </dl>
-  </header>
-  <div class="blog-search-content" data-blog-search hidden>
-    <div class="search-panel">
-      <div class="search-panel-header"><span>Search the index</span><span>Projects / Notes</span></div>
-      <form class="blog-search-form" action="/blog/search/" method="get" role="search">
-        <label for="search-query" data-search-label>Search projects and field notes</label>
-        <div class="search-input-wrap">
-          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg>
-          <input id="search-query" type="search" name="q" placeholder="What are you looking for?" autocomplete="off" aria-describedby="search-hint">
-        </div>
-        <p id="search-hint" class="search-hint">Try a project name, topic, or a few words from an article.</p>
-      </form>
-      <nav class="search-filters" aria-label="Search categories">
-        <span>Show</span>
-        <div>
-          <a href="/blog/search/" data-search-scope="all" aria-current="page">All</a>
-          <a href="/blog/search/?scope=projects" data-search-scope="projects">Projects</a>
-          <a href="/blog/search/?scope=notes" data-search-scope="notes">Field Notes</a>
-        </div>
-      </nav>
-    </div>
-    <section class="search-output" aria-labelledby="search-results-title">
-      <header class="search-output-header">
-        <h2 id="search-results-title">Results</h2>
-        <p class="search-status" role="status" aria-live="polite" data-search-status>Enter a search term.</p>
-      </header>
-      <div class="search-results" data-search-results></div>
-    </section>
-  </div>
-  <noscript><p>Search requires JavaScript. You can still browse <a class="text-link" href="/">projects</a> and <a class="text-link" href="/blog/">field notes</a>.</p></noscript>
-</section>
-<script type="module" src="/js/blog-search.js"></script>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Field Notes — Josnin.DEV</title>
+  <script>window.location.replace('/blog/' + window.location.search + window.location.hash)</script>
+  <noscript><meta http-equiv="refresh" content="0;url=/blog/"></noscript>
+</head>
+<body><p>Search has moved to <a href="/blog/">Field Notes</a>.</p></body>
+</html>

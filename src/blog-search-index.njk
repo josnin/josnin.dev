@@ -3,18 +3,8 @@ permalink: /blog/search-index.json
 eleventyExcludeFromCollections: true
 ---
 [
-{%- for project in collections.projects %}
-  {
-    "type": "project",
-    "title": {{ project.data.title | dump | safe }},
-    "description": {{ project.data.description | default('') | dump | safe }},
-    "url": {{ ("/#project-" ~ project.fileSlug) | dump | safe }},
-    "tags": {{ [project.data.category] | dump | safe }}
-  }{{ "," if not loop.last or collections.posts.length }}
-{%- endfor %}
 {%- for post in collections.posts %}
   {
-    "type": "post",
     "title": {{ post.data.title | dump | safe }},
     "description": {{ post.data.description | default('') | dump | safe }},
     "url": {{ post.url | dump | safe }},

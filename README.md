@@ -21,7 +21,7 @@ The generated site is written to `_site/`. Deploy the contents of that directory
 
 The public URL for canonical links and the sitemap is set in `src/_data/site.json`.
 Eleventy generates `sitemap.xml`, `robots.txt`, and the search index during the build.
-Search runs in the browser; project and article pages remain accessible without JavaScript.
+Field Notes search runs in the browser; project and article pages remain accessible without JavaScript.
 
 ## Content and layout
 

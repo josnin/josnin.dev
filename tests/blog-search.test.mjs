@@ -78,6 +78,10 @@ test('updates results, discards stale searches, and retries failed requests', as
   assert.deepEqual(results.children.map((group) => group.children[0].textContent), ['Projects', 'Field Notes'])
   assert.equal(results.children[0].children[1].children[0].children[1].children[0].children[0].href, '/#project-ai-tools')
 
+  let prevented = false
+  form.listeners.submit({ preventDefault: () => { prevented = true } })
+  assert.equal(prevented, true)
+
   input.value = 'missing'
   await input.listeners.input()
   assert.match(status.textContent, /No results found/)

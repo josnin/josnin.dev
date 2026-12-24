@@ -140,10 +140,7 @@ img { display: block; max-width: 100%; }
 .blog-search-form { display: grid; justify-items: start; gap: .75rem; }
 .blog-search-content:not([hidden]) { display: grid; gap: 2rem; }
 .blog-search-form label { color: var(--muted); font-family: var(--mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
-.search-controls { display: flex; width: min(100%, 34rem); gap: .5rem; }
-.search-controls input { flex: 1; min-width: 0; padding: .7rem .8rem; border: 1px solid var(--border); border-radius: .3rem; background: var(--surface); color: var(--heading); font: inherit; }
-.search-controls button { padding: .7rem 1rem; border: 1px solid var(--accent); border-radius: .3rem; background: var(--accent); color: var(--accent-ink); font-weight: 650; cursor: pointer; }
-.search-controls button:hover { background: var(--heading); border-color: var(--heading); color: var(--bg); }
+.blog-search-form input { width: min(100%, 34rem); min-width: 0; padding: .7rem .8rem; border: 1px solid var(--border); border-radius: .3rem; background: var(--surface); color: var(--heading); font: inherit; }
 .search-status { color: var(--muted); }
 .search-results, .search-result-group { display: grid; gap: 1rem; }
 .search-result-group h3 { font-size: 1.3rem; letter-spacing: -.03em; }

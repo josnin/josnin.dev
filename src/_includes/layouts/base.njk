@@ -18,6 +18,15 @@
     {% if ogType == 'article' %}<meta property="article:published_time" content="{{ date | dateIso }}" />{% endif %}
     <link rel="icon" href="/images/brand/josnin-bold-icon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon" />
+    {% if site.googleAnalyticsId %}
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.googleAnalyticsId }}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', '{{ site.googleAnalyticsId }}');
+    </script>
+    {% endif %}
     <script>
       try {
         const theme = localStorage.getItem('site-theme');
